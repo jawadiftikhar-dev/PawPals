@@ -1,78 +1,111 @@
-// src/router.js
+/**
+ * Minimal History API router with pattern matching, per-route metadata,
+ * focus management and mount hooks. Route definitions live in routes.js so
+ * the prerender script can reuse them in Node.
+ */
+import { applySeo } from './lib/seo.js';
+import { watchReveals } from './lib/dom.js';
+import { matchPath } from './routes.js';
 
-const BASE = import.meta.env.BASE_URL; // '/PawPals/' in prod, '/' in dev
-const routes = new Map();
+const BASE = import.meta.env.BASE_URL;
 
-/** Register a route. `path` must start with "/". */
-export function addRoute(path, view) {
-  routes.set(path, view);
-}
-
-/** Convert an absolute URL path into a router-internal path. */
 function toInternalPath(rawPath) {
-  if (rawPath.startsWith(BASE)) {
-    const trimmed = '/' + rawPath.slice(BASE.length);
-    return trimmed.replace(/\/$/, '') || '/';
-  }
-  return rawPath;
+  let path = rawPath;
+  const base = BASE.replace(/\/$/, '');
+  if (base && path.startsWith(base)) path = path.slice(base.length) || '/';
+  path = path.replace(/\/+$/, '');
+  return path || '/';
 }
 
-/** Build a full URL path from an internal route path. */
 function toFullPath(internalPath) {
-  const base = BASE.replace(/\/$/, ''); // strip trailing slash
-  return internalPath === '/' ? base + '/' : base + internalPath;
+  const base = BASE.replace(/\/$/, '');
+  return internalPath === '/' ? `${base}/` : `${base}${internalPath}`;
+}
+
+function updateActiveLinks(path) {
+  document.querySelectorAll('[data-link]').forEach((link) => {
+    if (link.closest('.breadcrumb')) return;
+    const url = new URL(link.href, window.location.origin);
+    const linkPath = toInternalPath(url.pathname);
+    let active;
+    if (url.search) {
+      active = path === linkPath && window.location.search === url.search;
+    } else {
+      active =
+        linkPath === '/' ? path === '/' : path === linkPath || path.startsWith(`${linkPath}/`);
+    }
+    if (active) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  });
+}
+
+let currentPath = null;
+let initial = true;
+
+export function render({ scroll = false } = {}) {
+  const outlet = document.querySelector('#app');
+  if (!outlet) return;
+
+  const path = toInternalPath(window.location.pathname);
+  const { route, params } = matchPath(path);
+  if (!route) return;
+
+  currentPath = path;
+  outlet.innerHTML = route.view(params);
+
+  const meta = typeof route.meta === 'function' ? route.meta(params) : route.meta;
+  applySeo({ ...meta, path });
+
+  updateActiveLinks(path);
+
+  if (route.mount) route.mount(params);
+
+  watchReveals(outlet);
+  document.dispatchEvent(new CustomEvent('route:rendered', { detail: { path, params } }));
+
+  if (scroll) {
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'instant' });
+  }
+
+  if (!initial) {
+    const heading = outlet.querySelector('h1');
+    if (heading) {
+      heading.setAttribute('tabindex', '-1');
+      heading.focus({ preventScroll: true });
+    }
+  }
+  initial = false;
 }
 
 export function navigate(path) {
   const fullPath = toFullPath(path);
   if (fullPath === window.location.pathname) return;
   window.history.pushState({}, '', fullPath);
-  render();
-}
-
-function render() {
-  const outlet = document.querySelector('#app');
-  if (!outlet) return;
-
-  const path = toInternalPath(window.location.pathname);
-  const view = routes.get(path) ?? routes.get('*');
-
-  outlet.innerHTML = view ? view() : '<h1>Page not found</h1>';
-  updateActiveLink(path);
-  document.title = titleFor(path);
-}
-
-function updateActiveLink(path) {
-  document.querySelectorAll('[data-link]').forEach((link) => {
-    const linkPath = toInternalPath(new URL(link.href).pathname);
-    if (linkPath === path) link.setAttribute('aria-current', 'page');
-    else link.removeAttribute('aria-current');
-  });
-}
-
-function titleFor(path) {
-  const map = {
-    '/': 'PawPals Pet Clinic',
-    '/services': 'Services — PawPals',
-    '/appointment': 'Book an Appointment — PawPals',
-  };
-  return map[path] ?? 'Page not found — PawPals';
+  render({ scroll: true });
 }
 
 function interceptLinks() {
-  document.addEventListener('click', (e) => {
-    const link = e.target.closest('a[data-link]');
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest('a[data-link]');
     if (!link) return;
-    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    if (link.target === '_blank') return;
 
-    e.preventDefault();
-    const fullPath = new URL(link.href).pathname;
-    navigate(toInternalPath(fullPath));
+    event.preventDefault();
+    const url = new URL(link.href, window.location.origin);
+    navigate(toInternalPath(url.pathname));
   });
 }
 
 export function startRouter() {
   interceptLinks();
-  window.addEventListener('popstate', render);
+  window.addEventListener('popstate', () => render());
+  window.addEventListener('app:navigate', (event) => navigate(event.detail));
+  window.addEventListener('app:refresh', () => render());
   render();
+}
+
+export function getCurrentPath() {
+  return currentPath;
 }

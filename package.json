@@ -1,13 +1,41 @@
 {
-  "name": "pawpals",
-  "version": "0.0.0",
+  "name": "pawpals-petclinic",
+  "version": "1.0.0",
   "private": true,
   "type": "module",
+  "description": "PawPals — free, open-source multipage pet clinic and shop website template built with Vite, vanilla JavaScript and PWA.",
+  "author": "Jawad Iftikhar (https://www.jawadiftikhar.com)",
+  "license": "MIT",
+  "homepage": "https://jawadiftikhar-dev.github.io/PawPals/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jawadiftikhar-dev/PawPals.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jawadiftikhar-dev/PawPals/issues"
+  },
+  "keywords": [
+    "website-template",
+    "free-website-template",
+    "pet-clinic",
+    "pet-shop",
+    "vite",
+    "vanilla-javascript",
+    "pwa",
+    "seo",
+    "accessible",
+    "responsive",
+    "github-pages",
+    "web-design",
+    "hire-developer"
+  ],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
+    "prerender": "node --input-type=module -e \"import('./scripts/prerender.mjs').then(m => m.prerender())\"",
     "preview": "vite preview",
     "lint": "eslint .",
+    "test": "node --test tests/*.test.mjs",
     "format": "prettier --write .",
     "deploy": "npm run build && gh-pages -d dist"
   },

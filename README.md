@@ -1,109 +1,162 @@
-# PawPals Pet Clinic PWA
+# PawPals — Free Pet Clinic & Shop Website Template
 
-A progressive web app for PawPals Pet Clinic — a small neighbourhood pet clinic
-and shop. Pet owners can browse services, view products, and book appointments
-even when their internet is spotty.
+A complete, open-source **multipage website template for a pet clinic or pet shop**, built with Vite, vanilla JavaScript and a PWA. Download it, change the brand, and ship a fast, accessible, SEO-ready site.
 
-**Live site:** https://pawpals-clinic.netlify.app/
+[**Live demo**](https://jawadiftikhar-dev.github.io/PawPals/) · [**Template details**](https://jawadiftikhar-dev.github.io/PawPals/template) · [**Download ZIP**](https://github.com/jawadiftikhar-dev/PawPals/archive/refs/heads/main.zip) · [**GitHub**](https://github.com/jawadiftikhar-dev/PawPals)
 
-## Overview
+![PawPals website template preview](./public/og-pawpals.png)
 
-PawPals is a fully client-side PWA built with Vite and vanilla JavaScript. It
-uses a Workbox service worker for offline support, Background Sync for queued
-appointment requests, and a small History API router for client-side navigation.
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-111413?style=flat-square)](https://jawadiftikhar-dev.github.io/PawPals/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-111413?style=flat-square)](./LICENSE)
+[![Vite](https://img.shields.io/badge/Vite-8-111413?style=flat-square)](https://vite.dev/)
+[![PWA](https://img.shields.io/badge/PWA-offline--ready-111413?style=flat-square)](https://jawadiftikhar-dev.github.io/PawPals/)
 
-**Key features:**
-- Browse services and product listings (cached for offline use).
-- Book appointments with live validation and offline queueing.
-- Dark mode toggle that persists across sessions.
-- Installable as a home-screen app on mobile and desktop.
+> The clinic, address, prices and people in this demo are fictional. Replace them with real details before launch.
 
-## Install
+## Why this template
 
-Clone the repository and install dependencies:
+- **Free website template** with a premium, custom-designed storefront rather than a generic starter.
+- **Thirteen designed routes**, including a full shop, product pages, basket, checkout, appointment form, team, contact, FAQ and legal pages.
+- **Real interactions**, not placeholders: search, category filters, sorting, wishlist, basket drawer, quantity controls, validated forms and an order confirmation.
+- **SEO-ready**: prerendered HTML for every route, per-page metadata, canonical URLs, Open Graph cards, structured data, sitemap and robots.txt.
+- **Accessible and responsive**: semantic landmarks, keyboard flows, visible focus states, WCAG-minded contrast and layouts tested from 360px to 1440px+.
+- **PWA and offline**: installable, with a service worker, offline fallback and a local-first form queue.
+- **No framework required** — Vite and vanilla ES modules keep the project small and easy to customize.
 
-    git clone https://github.com/jawadiftikhar-dev/PawPals.git
-    cd PawPals
-    npm install
+## Live demo & download
 
-## Build
+- **Live site**: https://jawadiftikhar-dev.github.io/PawPals/
+- **Template landing page**: https://jawadiftikhar-dev.github.io/PawPals/template
+- **Source code**: https://github.com/jawadiftikhar-dev/PawPals
+- **Download ZIP**: https://github.com/jawadiftikhar-dev/PawPals/archive/refs/heads/main.zip
 
-Run a production build:
+If you use this template, a link back to [jawadiftikhar.com](https://www.jawadiftikhar.com) or a star on the repo is appreciated.
 
-    npm run build
+## Tech stack
 
-The output is written to `dist/`. Preview the production build locally:
+- [Vite](https://vite.dev/) for the dev server and production build
+- Vanilla JavaScript (ES modules), no UI framework
+- Hand-written CSS with design tokens
+- `vite-plugin-pwa` (Workbox) for the installable offline experience
+- A tiny History API router with prerendered HTML for every route
+- GitHub Pages for the live demo
 
-    npm run preview
+## Getting started
 
-## Test
+Requires Node 20 or newer.
 
-Run the Jest test suite:
+```bash
+npm install
+npm run dev
+```
 
-    npm test
+Open the printed local URL. The project is configured for the GitHub Pages project path, so the dev URL is:
 
-Tests cover the router (route matching, 404 fallback), form validation (labels,
-ARIA attributes, live error messages), and offline sync (success vs queued
-submissions). The suite runs automatically on every push via GitHub Actions.
+```text
+http://localhost:5173/PawPals/
+```
 
-## Deploy
+## Scripts
 
-This project deploys to Netlify with continuous deployment from the `main`
-branch.
+| Command | What it does |
+| --- | --- |
+| `npm run dev` | Start the Vite dev server at `/PawPals/` |
+| `npm run build` | Build, prerender every route, write the sitemap and generate the service worker |
+| `npm run preview` | Serve the production build locally at `/PawPals/` |
+| `npm run lint` | ESLint over the source |
+| `npm test` | Zero-dependency unit tests with `node --test` |
+| `npm run deploy` | Build and publish `dist` to the `gh-pages` branch |
 
-**Configuration** (`netlify.toml`):
-- Build command: `npm run build`.
-- Publish directory: `dist`.
-- SPA redirect: all unknown paths serve `index.html` (status 200).
+## Pages
 
-**Manual deploy:**
+| Route | Page |
+| --- | --- |
+| `/` | Home: hero, product carousel, collections, clinic band, newsletter |
+| `/services` | Full service catalogue in linked group cards |
+| `/shop` | Shop with category filters, search, sorting and a saved-items filter (URL-addressable) |
+| `/shop/:slug` | Product detail with quantity, wishlist and add-to-basket |
+| `/appointment` | Validated appointment request form |
+| `/checkout` | Basket, fulfilment choice and order placement |
+| `/about` | Story, values, clinic cat and team |
+| `/contact` | Address, hours, phone, emergency line, contact form |
+| `/faq` | Grouped frequently asked questions |
+| `/template` | Template overview, download and custom-development contact |
+| `/privacy`, `/terms` | Legal pages |
+| anything else | A real 404 page |
 
-    npm run deploy
+## Project structure
 
-**Netlify deploy:** connect the repo at [app.netlify.com](https://app.netlify.com),
-and every push to `main` triggers a rebuild automatically.
+```text
+src/
+├── main.js              app entry: nav, basket, wishlist, quick-add, router
+├── router.js            History API router: params, focus, scroll, SEO
+├── routes.js            the route table shared with the prerender script
+├── nav.js               mobile menu with focus handling
+├── install-prompt.js    PWA install button
+├── pages/               one pure template per route (+ its mount logic)
+├── components/          icons and reusable page fragments
+├── data/                services, products, team, FAQs, clinic facts
+├── lib/                 cart, wishlist, form queue, base paths, SEO helpers
+├── ui/                  basket drawer, wishlist, quick-add, forms, toasts
+└── styles/              tokens, base, components, pages
+scripts/
+└── prerender.mjs        renders every route to static HTML + sitemap
+tests/
+└── routes.test.mjs      routing, prerender paths and helpers
+```
 
-## Architecture
+## Customize this template
 
-    pawpals/
-    ├── public/
-    │   ├── pawpals-logo.svg
-    │   ├── offline.html        # fallback page when offline
-    │   └── sw-sync.js          # Background Sync handler
-    ├── src/
-    │   ├── main.js             # entry point
-    │   ├── router.js           # History API router
-    │   ├── theme.js            # dark mode toggle
-    │   ├── install-prompt.js   # PWA install button
-    │   ├── booking-queue.js    # (deprecated, logic moved to appointment.js)
-    │   ├── pages/              # route views
-    │   │   ├── home.js
-    │   │   ├── services.js
-    │   │   ├── appointment.js  # form + validation + sync
-    │   │   ├── products.js
-    │   │   └── notFound.js
-    │   └── styles/
-    │       └── main.css        # light + dark theme variables
-    ├── tests/                  # Jest suite
-    ├── .github/workflows/
-    │   └── test.yml            # CI workflow
-    ├── netlify.toml            # Netlify config + SPA redirect
-    └── vite.config.js          # Vite + VitePWA config
+1. Replace the brand and clinic details in `src/data/site.js`.
+2. Replace the products and prices in `src/data/products.js`.
+3. Swap the product photos in `public/products/` and the social card in `public/og-pawpals.png`.
+4. Update the colours, type and radii in `src/styles/tokens.css`.
+5. Change `basePath` in `src/lib/paths.js` and `base` in `vite.config.js` if you move to a custom domain.
+6. Run `npm run build` and deploy the `dist` folder to any static host.
 
-**Data flow:**
-- The router intercepts `[data-link]` clicks and calls `pushState`.
-- Pages are pure functions returning HTML strings.
-- The service worker precaches all static assets on install.
-- Failed form submissions are written to IndexedDB and replayed on sync.
+## Hire the developer
 
-## Future Work
+Need a **fully customized website**, a **premium design**, **full integrations**, or want to turn this template into your own product? Hire **Jawad Iftikhar**.
 
-- Replace the dummy product API with a real backend.
-- Add email confirmation via a serverless function.
-- Support multiple languages.
-- Add an admin dashboard for managing appointments.
-- Improve test coverage to include the service worker itself.
+- **Start a project**: https://www.jawadiftikhar.com#contact
+- **Email**: [hello@jawadiftikhar.com](mailto:hello@jawadiftikhar.com)
+- **WhatsApp**: [+92 307 6987496](https://wa.me/923076987496)
+- **All projects**: https://www.jawadiftikhar.com/projects
+- **Website**: https://www.jawadiftikhar.com
+
+Available for custom websites, frontend engineering, design systems, e-commerce flows, performance and accessibility work.
+
+## How it works
+
+Page views are pure functions that return HTML strings. The same functions run in the browser router and in `scripts/prerender.mjs` at build time, so every route ships as real, indexable HTML with its own title, description, canonical URL and Open Graph tags. The client router then takes over navigation without a full reload.
+
+The prerender runs as a Vite plugin before the PWA step, so the generated service worker precaches every page.
+
+Forms go through `src/lib/form-queue.js`. With `VITE_FORM_ENDPOINT` set, submissions are POSTed as JSON; if the network fails they are queued in IndexedDB and replayed by background sync. Without an endpoint (the demo default), they are stored on the device so nothing is silently lost.
+
+## SEO
+
+- Prerendered HTML for every route
+- Unique title, description, canonical URL and Open Graph/Twitter tags
+- `VeterinaryCare`, `FAQPage`, `Product` and `SoftwareSourceCode` structured data
+- Generated `sitemap.xml` and `robots.txt`
+- `llms.txt` for AI agents and registries
+- Semantic headings, internal links and descriptive URLs
+
+## Deployment
+
+`npm run deploy` builds the site and publishes the `dist` folder to the `gh-pages` branch. GitHub Pages is configured to serve that branch at:
+
+```text
+https://jawadiftikhar-dev.github.io/PawPals/
+```
+
+The Vite `base` and the `basePath` helper keep every asset and internal link working under the project path. For a custom domain, change both to `/` and add a `CNAME` file to `public/`.
 
 ## License
 
-Released under the MIT License. See [LICENSE](./LICENSE) for the full text.
+MIT. See [LICENSE](./LICENSE).
+
+---
+
+Built with care by [Jawad Iftikhar](https://www.jawadiftikhar.com). If this template helps you, share it or get in touch for a custom build.
