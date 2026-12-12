@@ -46,12 +46,12 @@ export function contactPage() {
           <div class="field-grid">
             <div class="field">
               <label for="contact-name">Your name</label>
-              <input type="text" id="contact-name" name="name" autocomplete="name" required aria-describedby="contact-name-error" />
+              <input type="text" id="contact-name" name="name" autocomplete="name" placeholder="Your name" required aria-describedby="contact-name-error" />
               <span id="contact-name-error" class="field__error" aria-live="polite"></span>
             </div>
             <div class="field">
               <label for="contact-email">Email</label>
-              <input type="email" id="contact-email" name="email" autocomplete="email" required aria-describedby="contact-email-error" />
+              <input type="email" id="contact-email" name="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="contact-email-error" />
               <span id="contact-email-error" class="field__error" aria-live="polite"></span>
             </div>
           </div>
@@ -69,7 +69,7 @@ export function contactPage() {
           </div>
           <div class="field">
             <label for="contact-message">Message</label>
-            <textarea id="contact-message" name="message" rows="6" required aria-describedby="contact-message-error"></textarea>
+            <textarea id="contact-message" name="message" rows="6" placeholder="How can we help?" required aria-describedby="contact-message-error"></textarea>
             <span id="contact-message-error" class="field__error" aria-live="polite"></span>
           </div>
           <button class="btn btn--primary btn--large" type="submit">Send message</button>

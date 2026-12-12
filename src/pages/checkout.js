@@ -89,17 +89,17 @@ export function checkoutPage() {
               <div class="field-grid">
                 <div class="field">
                   <label for="checkout-name">Your name</label>
-                  <input type="text" id="checkout-name" name="name" autocomplete="name" required aria-describedby="checkout-name-error" />
+                  <input type="text" id="checkout-name" name="name" autocomplete="name" placeholder="Your full name" required aria-describedby="checkout-name-error" />
                   <span id="checkout-name-error" class="field__error" aria-live="polite"></span>
                 </div>
                 <div class="field">
                   <label for="checkout-email">Email</label>
-                  <input type="email" id="checkout-email" name="email" autocomplete="email" required aria-describedby="checkout-email-error" />
+                  <input type="email" id="checkout-email" name="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="checkout-email-error" />
                   <span id="checkout-email-error" class="field__error" aria-live="polite"></span>
                 </div>
                 <div class="field">
                   <label for="checkout-phone">Phone</label>
-                  <input type="tel" id="checkout-phone" name="phone" autocomplete="tel" required aria-describedby="checkout-phone-error" />
+                  <input type="tel" id="checkout-phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="Best number to reach you" required aria-describedby="checkout-phone-error" />
                   <span id="checkout-phone-error" class="field__error" aria-live="polite"></span>
                 </div>
               </div>
@@ -111,14 +111,14 @@ export function checkoutPage() {
               <label class="check"><input type="radio" name="fulfilment" value="delivery" /> <span>Local delivery · ${formatPrice(DELIVERY_FEE)}</span></label>
               <div class="field" data-address-field hidden>
                 <label for="checkout-address">Delivery address</label>
-                <textarea id="checkout-address" name="address" rows="3" aria-describedby="checkout-address-error"></textarea>
+                <textarea id="checkout-address" name="address" rows="3" placeholder="Street, city, postcode" aria-describedby="checkout-address-error"></textarea>
                 <span id="checkout-address-error" class="field__error" aria-live="polite"></span>
               </div>
             </fieldset>
 
             <div class="field">
               <label for="checkout-notes">Order notes <span class="field__hint">(optional)</span></label>
-              <textarea id="checkout-notes" name="notes" rows="3"></textarea>
+              <textarea id="checkout-notes" name="notes" rows="3" placeholder="Anything we should know about the order?"></textarea>
             </div>
 
             <div class="field">

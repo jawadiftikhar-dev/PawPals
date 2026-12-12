@@ -61,10 +61,23 @@ export function productPage(params) {
           <p class="product-detail__desc">${product.description}</p>
 
           <ul class="product-meta">
-            <li>${icons.check} In stock at the clinic</li>
-            <li>${icons.truck} Free local pickup · $4 delivery</li>
-            <li>${icons.returns} 30-day returns on unopened items</li>
+            ${
+              product.service
+                ? `<li>${icons.calendar} Booked with the clinic team</li>
+                   <li>${icons.clock} 45-minute appointment</li>
+                   <li>${icons.returns} Free reschedule with 24 hours’ notice</li>`
+                : `<li>${icons.check} In stock at the clinic</li>
+                   <li>${icons.truck} Free local pickup · $4 delivery</li>
+                   <li>${icons.returns} 30-day returns on unopened items</li>`
+            }
           </ul>
+
+          <div class="product-specs">
+            <h2>Details</h2>
+            <ul>
+              ${product.details.map((detail) => `<li>${icons.check}<span>${detail}</span></li>`).join('')}
+            </ul>
+          </div>
 
           <div class="add-to-cart">
             <div class="qty-stepper">
@@ -75,10 +88,23 @@ export function productPage(params) {
             <button class="btn btn--primary btn--large" type="button" data-add-to-cart-detail="${product.slug}">Add to basket</button>
           </div>
 
+          ${product.service ? '<p class="product-service-note">We will email you after checkout to arrange a time that suits you.</p>' : ''}
+
           <p class="product-notes">
             <span>${icons.shield} Vet-approved picks</span>
             <span>${icons.paw} Help choosing? Call the clinic</span>
           </p>
+
+          <div class="accordion product-accordions">
+            <details>
+              <summary>Care &amp; returns<svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+              <p class="accordion__body">${product.service ? 'Appointments can be moved with 24 hours’ notice. If your pet cannot make the visit, call the clinic and we will find another time.' : 'Unopened products can be returned within 30 days with a receipt. Chews and gift cards are final sale; anything faulty is replaced.'}</p>
+            </details>
+            <details>
+              <summary>Pickup &amp; delivery<svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+              <p class="accordion__body">${product.service ? 'The clinic team confirms every appointment by email or phone. If you need a different time, just reply to the confirmation.' : 'Pickup at the front desk is free. Local delivery is $4 and usually arrives the same day around Maplewood.'}</p>
+            </details>
+          </div>
         </div>
       </div>
     </div>

@@ -37,17 +37,17 @@ export function appointmentPage() {
             <div class="field-grid">
               <div class="field">
                 <label for="name">Your name</label>
-                <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error" />
+                <input type="text" id="name" name="name" autocomplete="name" placeholder="Your full name" required aria-describedby="name-error" />
                 <span id="name-error" class="field__error" aria-live="polite"></span>
               </div>
               <div class="field">
                 <label for="email">Email</label>
-                <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error" />
+                <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="email-error" />
                 <span id="email-error" class="field__error" aria-live="polite"></span>
               </div>
               <div class="field">
                 <label for="phone">Phone</label>
-                <input type="tel" id="phone" name="phone" autocomplete="tel" required aria-describedby="phone-error" />
+                <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" placeholder="Best number to reach you" required aria-describedby="phone-error" />
                 <span id="phone-error" class="field__error" aria-live="polite"></span>
               </div>
             </div>
@@ -58,7 +58,7 @@ export function appointmentPage() {
             <div class="field-grid">
               <div class="field">
                 <label for="petName">Pet's name</label>
-                <input type="text" id="petName" name="petName" required aria-describedby="petName-error" />
+                <input type="text" id="petName" name="petName" placeholder="e.g. Miso" required aria-describedby="petName-error" />
                 <span id="petName-error" class="field__error" aria-live="polite"></span>
               </div>
               <div class="field">
@@ -105,7 +105,7 @@ export function appointmentPage() {
               </div>
               <div class="field field--full">
                 <label for="notes">Anything we should know? <span class="field__hint">(optional)</span></label>
-                <textarea id="notes" name="notes" placeholder="Symptoms, nerves, allergies, or a treat your pet would sell us out for."></textarea>
+                <textarea id="notes" name="notes" placeholder="Symptoms, nerves, allergies, or a treat they love."></textarea>
               </div>
             </div>
           </fieldset>

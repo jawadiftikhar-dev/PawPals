@@ -59,11 +59,13 @@ function render() {
   foot.innerHTML = `
     <div class="cart-total"><span>Total</span><span>${cartTotalLabel()}</span></div>
     <a class="btn btn--primary btn--block" href="${withBase('/checkout')}" data-link>Checkout</a>
+    <a class="btn btn--ghost btn--block" href="${withBase('/cart')}" data-link>View basket</a>
     <p class="field__hint">Pickup at the clinic is free. Local delivery is $4.</p>`;
 }
 
 export function openCart() {
   if (!drawer) return;
+  window.dispatchEvent(new CustomEvent('wishlist:close'));
   lastFocused = document.activeElement;
   drawer.classList.add('is-open');
   backdrop.classList.add('is-open');
@@ -144,9 +146,9 @@ export function initCartDrawer() {
     if (removeBtn) removeFromCart(removeBtn.dataset.cartRemove);
   });
 
-  // Close the drawer when an internal link is followed.
+  // Close the drawer when an internal link inside it is followed.
   document.addEventListener('click', (event) => {
-    if (event.target.closest('.cart-drawer a[data-link]')) closeCart();
+    if (event.target.closest('.cart-drawer:not(.wishlist-drawer) a[data-link]')) closeCart();
   });
 
   drawer.addEventListener('keydown', trapFocus);

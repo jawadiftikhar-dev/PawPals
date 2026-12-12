@@ -188,6 +188,14 @@ table {
   max-width: 15ch;
 }
 
+.page-intro--article h1 {
+  max-width: 20ch;
+  font-size: var(--text-3xl);
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  text-transform: none;
+}
+
 .page-intro__aside p {
   color: var(--ink-soft);
   font-size: var(--text-md);

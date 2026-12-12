@@ -7,12 +7,12 @@ const features = [
   {
     num: '01',
     title: 'Complete multi-page site',
-    text: 'Home, shop, product detail, services, appointment, checkout, about, contact, FAQ, legal and a real 404 — all designed and connected.',
+    text: 'Home, shop, product detail, services, appointment, membership, journal, journal articles, basket, checkout, saved items, about, contact, FAQ, legal and a real 404 — all designed and connected.',
   },
   {
     num: '02',
     title: 'Commerce that works',
-    text: 'URL-addressable filters, search and sort, a saved-items wishlist, a basket drawer, quantity controls and a validated checkout flow.',
+    text: 'URL-addressable filters, search and sort, a wishlist drawer and page, a basket drawer and page, quantity controls, 16 products and a validated checkout flow.',
   },
   {
     num: '03',
@@ -70,8 +70,8 @@ export function templatePage() {
         <h2>Take the whole site. Make it yours.</h2>
         <p>This is not a screenshot or a one-page starter. It is the full project behind the live PawPals demo: the design system, the shop, the basket, the booking form, the content, the prerender step and the PWA setup.</p>
         <ul class="template-list">
-          <li>${icons.check} 13 routes, fully designed and linked</li>
-          <li>${icons.check} Local-first basket, wishlist and form queue</li>
+          <li>${icons.check} 30+ routes, fully designed and linked</li>
+          <li>${icons.check} Local-first basket, wishlist, care plan and form queue</li>
           <li>${icons.check} SEO metadata, sitemap, robots.txt and structured data</li>
           <li>${icons.check} Deployed with GitHub Pages, ready to fork</li>
         </ul>
@@ -98,6 +98,20 @@ export function templatePage() {
             </article>`
           )
           .join('')}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div class="section-head__copy">
+          <h2>Extra artwork</h2>
+          <p class="section-head__sub">Gift card and clinic card artwork is included too — repurpose it for print, social or a future service.</p>
+        </div>
+      </div>
+      <div class="template-artwork">
+        <div><img src="${withBase('/artwork/gift-card.svg')}" alt="PawPals gift card artwork" width="900" height="900" loading="lazy" /></div>
+        <div><img src="${withBase('/artwork/puppy-starter.svg')}" alt="PawPals puppy visit card artwork" width="900" height="900" loading="lazy" /></div>
+        <div><img src="${withBase('/artwork/dental-plan.svg')}" alt="PawPals dental plan card artwork" width="900" height="900" loading="lazy" /></div>
       </div>
     </section>
 

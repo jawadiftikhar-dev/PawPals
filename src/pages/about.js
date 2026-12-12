@@ -1,7 +1,6 @@
 import { ctaBand, pageIntro, teamCard } from '../components/templates.js';
 import { clinicCat, team } from '../data/team.js';
 import { withBase } from '../lib/paths.js';
-
 export function aboutPage() {
   return `
   ${pageIntro({
@@ -22,7 +21,7 @@ export function aboutPage() {
 
       <div class="about-media">
         <figure class="about-photo">
-          <img src="${withBase('/pawpals-hero.avif')}" alt="A dog and cat curled up together in the garden" width="800" height="471" loading="lazy" decoding="async" />
+          <img src="${withBase('/journal/first-visit.webp')}" alt="A veterinarian gently examining a golden puppy in a bright clinic room" width="1200" height="780" loading="lazy" decoding="async" />
         </figure>
         <div class="about-note">
           <h2>Miso, front desk supervisor</h2>

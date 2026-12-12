@@ -15,8 +15,13 @@ import { checkoutPage, mountCheckout } from './pages/checkout.js';
 import { privacyPage } from './pages/privacy.js';
 import { termsPage } from './pages/terms.js';
 import { templatePage } from './pages/template.js';
+import { membershipPage } from './pages/membership.js';
+import { journalPage, journalPostPage } from './pages/journal.js';
+import { wishlistPage, mountWishlistPage } from './pages/wishlist.js';
+import { cartPage, mountCartPage } from './pages/cart.js';
 import { notFoundPage } from './pages/notFound.js';
 import { findProduct, products } from './data/products.js';
+import { findPost, journalPosts } from './data/journal.js';
 
 export const routes = [
   {
@@ -45,7 +50,7 @@ export const routes = [
     meta: {
       title: 'Shop',
       description:
-        'A small, considered shelf of beds, toys, walk gear and daily care, chosen by the PawPals clinic team.',
+        'A curated shelf of 16 beds, bowls, toys, food, grooming, walk gear and daily care, chosen by the PawPals clinic team.',
     },
   },
   {
@@ -57,6 +62,54 @@ export const routes = [
       return product
         ? { title: product.name, description: product.blurb }
         : { title: 'Product not found', description: 'That product is no longer on the shelf.', noindex: true };
+    },
+  },
+  {
+    path: '/cart',
+    view: cartPage,
+    mount: mountCartPage,
+    meta: {
+      title: 'Your basket',
+      description: 'A last look at your PawPals basket before checkout.',
+      noindex: true,
+    },
+  },
+  {
+    path: '/wishlist',
+    view: wishlistPage,
+    mount: mountWishlistPage,
+    meta: {
+      title: 'Saved items',
+      description: 'The PawPals products you have saved on this device.',
+      noindex: true,
+    },
+  },
+  {
+    path: '/membership',
+    view: membershipPage,
+    meta: {
+      title: 'The PawPals care plan',
+      description:
+        'A monthly care plan for routine exams, vaccines, dental checks and everyday advice from the PawPals clinic team.',
+    },
+  },
+  {
+    path: '/journal',
+    view: journalPage,
+    meta: {
+      title: 'The care journal',
+      description:
+        'Practical pet-care notes from the PawPals clinic team: first visits, dental care, calmer appointments and everyday prevention.',
+    },
+  },
+  {
+    path: '/journal/:slug',
+    view: journalPostPage,
+    meta: (params) => {
+      const post = findPost(params.slug);
+      return post
+        ? { title: post.title, description: post.excerpt }
+        : { title: 'Journal note not found', description: 'That note is not in the journal.', noindex: true };
     },
   },
   {
@@ -166,11 +219,12 @@ export function matchPath(path) {
   return { route: routes.find((route) => route.path === '*'), params: {} };
 }
 
-/** Every concrete path worth prerendering (static routes + each product). */
+/** Every concrete path worth prerendering (static routes + products + journal notes). */
 export function prerenderPaths() {
   const staticPaths = routes
     .filter((route) => route.path !== '*' && !route.path.includes(':'))
     .map((route) => route.path);
   const productPaths = products.map((product) => `/shop/${product.slug}`);
-  return [...staticPaths, ...productPaths];
+  const journalPaths = journalPosts.map((post) => `/journal/${post.slug}`);
+  return [...staticPaths, ...productPaths, ...journalPaths];
 }

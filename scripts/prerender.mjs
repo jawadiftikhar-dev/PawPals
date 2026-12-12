@@ -89,7 +89,14 @@ export async function prerender() {
     );
   }
 
-  await writeFile(join(dist, 'sitemap.xml'), sitemap(paths.filter((path) => path !== '/checkout')));
+  await writeFile(
+    join(dist, 'sitemap.xml'),
+    sitemap(
+      paths.filter(
+        (path) => !['/checkout', '/cart', '/wishlist'].includes(path)
+      )
+    )
+  );
 }
 
 /** @returns {import('vite').Plugin} */

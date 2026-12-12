@@ -21,6 +21,12 @@ test('matchPath falls back to the wildcard route', () => {
   assert.equal(route.path, '*');
 });
 
+test('matchPath resolves a journal article route', () => {
+  const { route, params } = matchPath('/journal/first-visit');
+  assert.equal(route.path, '/journal/:slug');
+  assert.equal(params.slug, 'first-visit');
+});
+
 test('prerenderPaths covers static routes and every product, never the wildcard', () => {
   const paths = prerenderPaths();
   assert.ok(paths.includes('/'));
@@ -30,6 +36,12 @@ test('prerenderPaths covers static routes and every product, never the wildcard'
   for (const product of products) {
     assert.ok(paths.includes(`/shop/${product.slug}`), product.slug);
   }
+  assert.ok(paths.includes('/membership'));
+  assert.ok(paths.includes('/journal/first-visit'));
+  assert.ok(paths.includes('/journal/play-enrichment'));
+  assert.ok(paths.includes('/template'));
+  assert.ok(paths.includes('/cart'));
+  assert.ok(paths.includes('/wishlist'));
   assert.equal(new Set(paths).size, paths.length, 'paths are unique');
 });
 

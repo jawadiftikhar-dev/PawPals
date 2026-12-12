@@ -43,6 +43,11 @@ export function savedCount() {
   return saved.size;
 }
 
+export function clearSaved() {
+  saved = new Set();
+  persist();
+}
+
 export function subscribe(fn) {
   listeners.add(fn);
   return () => listeners.delete(fn);

@@ -4,7 +4,7 @@ import { site } from '../data/site.js';
 import { formatPrice } from '../data/products.js';
 import { withBase } from '../lib/paths.js';
 
-export function pageIntro({ title, lede = '', crumbs = [], aside = '' }) {
+export function pageIntro({ title, lede = '', crumbs = [], aside = '', variant = '' }) {
   const crumbsHtml = crumbs.length
     ? `<nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="${withBase('/')}" data-link>Home</a>
@@ -22,7 +22,7 @@ export function pageIntro({ title, lede = '', crumbs = [], aside = '' }) {
     : '';
 
   return `<div class="container">
-    <header class="page-intro">
+    <header class="page-intro${variant ? ` page-intro--${variant}` : ''}">
       ${crumbsHtml}
       <div class="page-intro__row">
         <h1>${title}</h1>
@@ -85,6 +85,20 @@ export function teamCard(member) {
     <p class="team-card__role">${member.role}</p>
     <p>${member.bio}</p>
   </article>`;
+}
+
+export function journalCard(post) {
+  return `<a class="journal-card" href="${withBase(`/journal/${post.slug}`)}" data-link>
+    <div class="journal-card__media">
+      <img src="${withBase(post.cover)}" alt="${post.coverAlt}" width="1200" height="800" loading="lazy" decoding="async" />
+    </div>
+    <div class="journal-card__body">
+      <span class="journal-card__meta">${post.category} · ${post.readTime}</span>
+      <h3>${post.title}</h3>
+      <p>${post.excerpt}</p>
+      <span class="journal-card__link">Read the note ${icons.arrowRight}</span>
+    </div>
+  </a>`;
 }
 
 export function hoursList() {

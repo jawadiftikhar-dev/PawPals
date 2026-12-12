@@ -12,12 +12,14 @@ A complete, open-source **multipage website template for a pet clinic or pet sho
 [![PWA](https://img.shields.io/badge/PWA-offline--ready-111413?style=flat-square)](https://jawadiftikhar-dev.github.io/PawPals/)
 
 > The clinic, address, prices and people in this demo are fictional. Replace them with real details before launch.
+>
+> Product and journal photography is original AI-generated demo imagery. Replace it with real product photos before selling anything.
 
 ## Why this template
 
 - **Free website template** with a premium, custom-designed storefront rather than a generic starter.
-- **Thirteen designed routes**, including a full shop, product pages, basket, checkout, appointment form, team, contact, FAQ and legal pages.
-- **Real interactions**, not placeholders: search, category filters, sorting, wishlist, basket drawer, quantity controls, validated forms and an order confirmation.
+- **Thirty-plus routes**, including a full shop, 16 product pages, basket and saved-items pages, checkout, appointment form, membership plan, seven journal articles, team, contact, FAQ and legal pages.
+- **Real interactions**, not placeholders: search, category filters, sorting, a wishlist drawer and page, a basket drawer and page, quantity controls, validated forms and an order confirmation.
 - **SEO-ready**: prerendered HTML for every route, per-page metadata, canonical URLs, Open Graph cards, structured data, sitemap and robots.txt.
 - **Accessible and responsive**: semantic landmarks, keyboard flows, visible focus states, WCAG-minded contrast and layouts tested from 360px to 1440px+.
 - **PWA and offline**: installable, with a service worker, offline fallback and a local-first form queue.
@@ -71,16 +73,21 @@ http://localhost:5173/PawPals/
 
 | Route | Page |
 | --- | --- |
-| `/` | Home: hero, product carousel, collections, clinic band, newsletter |
+| `/` | Home: hero, product carousel, collections, clinic edit, care plan, journal, newsletter |
 | `/services` | Full service catalogue in linked group cards |
-| `/shop` | Shop with category filters, search, sorting and a saved-items filter (URL-addressable) |
-| `/shop/:slug` | Product detail with quantity, wishlist and add-to-basket |
+| `/shop` | Shop with 16 products, category filters, search, sorting and a saved-items filter |
+| `/shop/:slug` | Product detail with specs, accordions, quantity, wishlist and add-to-basket |
+| `/cart` | Standalone basket with quantity controls and order summary |
+| `/wishlist` | Saved-items page with add-all and clear actions |
 | `/appointment` | Validated appointment request form |
+| `/membership` | Care-plan overview, plans and questions |
+| `/journal` | Care journal index |
+| `/journal/:slug` | Seven full journal articles |
 | `/checkout` | Basket, fulfilment choice and order placement |
 | `/about` | Story, values, clinic cat and team |
 | `/contact` | Address, hours, phone, emergency line, contact form |
 | `/faq` | Grouped frequently asked questions |
-| `/template` | Template overview, download and custom-development contact |
+| `/template` | Template overview, included artwork, download and custom-development contact |
 | `/privacy`, `/terms` | Legal pages |
 | anything else | A real 404 page |
 

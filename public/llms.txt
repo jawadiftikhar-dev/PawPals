@@ -8,7 +8,10 @@ PawPals is a fictional demo clinic and shop. The site is prerendered static HTML
 
 - [Home](https://jawadiftikhar-dev.github.io/PawPals/): the clinic, the shop, opening hours and the booking action.
 - [Services](https://jawadiftikhar-dev.github.io/PawPals/services): wellness, dental, diagnostics, surgery, grooming and urgent care.
-- [Shop](https://jawadiftikhar-dev.github.io/PawPals/shop): beds, toys, walk gear, daily care and gift cards, with filters, saved items and a basket.
+- [Shop](https://jawadiftikhar-dev.github.io/PawPals/shop): 16 products across beds, bowls, toys, food, grooming, walk gear and daily care, with filters, saved items and a basket.
+- [Care plan](https://jawadiftikhar-dev.github.io/PawPals/membership): a monthly plan for routine exams, vaccines and dental care.
+- [Journal](https://jawadiftikhar-dev.github.io/PawPals/journal): practical pet-care notes from the clinic team.
+- [Basket](https://jawadiftikhar-dev.github.io/PawPals/cart) and [saved items](https://jawadiftikhar-dev.github.io/PawPals/wishlist): local-first shopping pages.
 - [Free website template](https://jawadiftikhar-dev.github.io/PawPals/template): what is included, download links and custom-build contact details.
 - [Book a visit](https://jawadiftikhar-dev.github.io/PawPals/appointment): appointment request form.
 - [About](https://jawadiftikhar-dev.github.io/PawPals/about): the clinic, its values and the team.
