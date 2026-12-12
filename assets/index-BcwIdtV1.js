@@ -110,9 +110,27 @@
       <p>${e.excerpt}</p>
       <span class="journal-card__link">Read the note ${s.arrowRight}</span>
     </div>
-  </a>`}function je(){return`<dl class="hours-list">
+  </a>`}function je(e){let t=s[e.icon]??s.paw;return`<a class="collection-card" href="${p(e.href)}" data-link>
+    <div class="collection-card__media-wrap">
+      <div class="collection-card__media">
+        <img src="${p(e.image)}" alt="${e.alt}" width="900" height="900" loading="lazy" decoding="async" />
+      </div>
+      <span class="collection-card__icon" aria-hidden="true">${t}</span>
+    </div>
+    <div class="collection-card__body">
+      <h3>${e.title}</h3>
+      <p>${e.desc}</p>
+      <span class="collection-card__link">Shop now ${s.arrowRight}</span>
+    </div>
+  </a>`}function Me(){return`<ol class="visit-steps">
+    ${[{title:`Before you arrive`,text:`Bring records, a favourite blanket and a note of anything that has changed. Tell us if your pet is nervous.`},{title:`In the room`,text:`We start with the story and let your pet settle. Treats, towels and time do most of the work.`},{title:`The check`,text:`A nose-to-tail examination, with any tests explained before they happen. No rushed decisions.`},{title:`The plan`,text:`You leave with a clear plan, a written estimate if needed, and the next step that actually matters.`}].map((e,t)=>`<li>
+          <span class="visit-steps__num" aria-hidden="true">0${t+1}</span>
+          <h3>${e.title}</h3>
+          <p>${e.text}</p>
+        </li>`).join(``)}
+  </ol>`}function V(){return`<dl class="hours-list">
     ${F.hours.map(e=>`<div><dt>${e.days}</dt><dd>${e.time}</dd></div>`).join(``)}
-  </dl>`}function V({title:e=`Ready when your pet is.`,text:t=`Book online in under a minute, or call and we will find you a slot.`,primaryHref:n=`/appointment`,primaryLabel:r=`Book a visit`,secondaryHref:i=F.phoneHref,secondaryLabel:a=`Call ${F.phone}`}={}){return`<section class="section">
+  </dl>`}function H({title:e=`Ready when your pet is.`,text:t=`Book online in under a minute, or call and we will find you a slot.`,primaryHref:n=`/appointment`,primaryLabel:r=`Book a visit`,secondaryHref:i=F.phoneHref,secondaryLabel:a=`Call ${F.phone}`}={}){return`<section class="section">
     <div class="container">
       <div class="cta-band">
         <div>
@@ -125,20 +143,8 @@
         </div>
       </div>
     </div>
-  </section>`}var H=[{slug:`first-visit`,title:`What actually happens at a first visit`,category:`Clinic notes`,date:`12 November 2026`,dateISO:`2026-11-12`,readTime:`4 min read`,author:`Dr. Maya Okafor`,cover:`/journal/first-visit.webp`,coverAlt:`A veterinarian gently examining a golden puppy in a bright clinic room`,excerpt:`A first appointment is mostly conversation and a careful nose-to-tail check. Here is the shape of it, so the unknown feels a little smaller.`,quote:`The goal is not to get through a checklist. It is to understand the animal in front of us.`,sections:[{heading:`Before we touch anything`,paragraphs:[`We start with the story: what your pet eats, how they sleep, what changed, what they are like at home. Previous records and medication go on the table too. This is the part where the useful clues usually appear.`,`If your pet is nervous, tell us. We can book a longer, quieter slot, use treat-first handling and keep the carrier covered until the room is ready.`]},{heading:`The nose-to-tail check`,paragraphs:[`Weight, teeth, gums, ears, eyes, coat, heart and lungs, abdomen and joints. We go slowly and explain what we are doing before we do it. Treats, towels and a little time do most of the work.`,`Most first visits do not need every test. If something needs bloodwork or imaging, we explain why, what it costs and what we expect to learn before we book it.`]},{heading:`The plan you take home`,paragraphs:[`You leave with a clear plan: vaccines and parasite prevention if they are due, a food and weight note, and the next appointment that actually matters. If the best answer is to wait and watch, we will say that too.`,`Bring any previous records, a list of what your pet eats, a carrier or lead, and the treat they would sell you out for.`]}],disclaimer:`This is general information, not veterinary advice. Every pet is different; book a visit if you are worried.`},{slug:`dental-care`,title:`Dental care starts before the bad breath`,category:`Prevention`,date:`28 October 2026`,dateISO:`2026-10-28`,readTime:`5 min read`,author:`Dr. Leo Marchetti`,cover:`/journal/dental-care.webp`,coverAlt:`A happy dog beside a bamboo toothbrush and pet toothpaste on a cream towel`,excerpt:`Bad breath is a symptom, not a personality. Small dental problems are easier to manage when they are still small — and pets are very good at hiding them.`,quote:`By the time a pet stops eating, the problem is rarely new. The earlier check is the kinder one.`,sections:[{heading:`What to look for at home`,paragraphs:[`Tartar along the gum line, red or swollen gums, chewing on one side, dropping food, pawing at the mouth, or a sudden preference for soft food. Bad breath that persists is worth a look.`,`You do not need to open your pet’s mouth wide to check. Lift the lip gently on each side and look at the colour of the gums and the teeth at the back.`]},{heading:`Why small problems matter`,paragraphs:[`Gum inflammation is painful, even when a pet keeps eating. It can also affect the heart, kidneys and other organs over time. Dental disease is one of the most common things we find in a routine exam.`,`A dental check is not a commitment to extractions. It is a chance to chart what is there, decide what can wait and plan the right next step.`]},{heading:`The clinic check`,paragraphs:[`We chart every tooth, assess the gums and take X-rays when they will change the plan. Cleaning happens under sedation with monitoring throughout; if treatment is needed, we quote it before you decide.`,`At home, brushing is still the gold standard. Dental chews and water additives can help, but they work best alongside a check, not instead of one.`]}],disclaimer:`This is general information, not veterinary advice. Dental pain can be subtle; book a check if something looks different.`},{slug:`calm-visits`,title:`A calmer vet visit, in five small steps`,category:`Low-stress care`,date:`9 October 2026`,dateISO:`2026-10-09`,readTime:`4 min read`,author:`Priya Nair`,cover:`/journal/calm-visits.webp`,coverAlt:`A grey tabby cat resting in a soft carrier with a cream blanket`,excerpt:`A vet visit is a big day for a small animal. These five habits make the appointment easier before anyone reaches the clinic door.`,quote:`Calm is not something a pet owes us. It is something we can make room for.`,sections:[{heading:`1. Bring the carrier out early`,paragraphs:[`Leave the carrier in the room for a few days with a familiar blanket inside. A carrier that only appears before the vet becomes a warning sign.`]},{heading:`2. Cover the carrier, or bring the towel`,paragraphs:[`A light towel over the carrier lowers the visual noise in the waiting room. For dogs, a favourite mat or blanket does the same job on the floor.`]},{heading:`3. Practise the small stuff`,paragraphs:[`Touch paws, ears and the mouth gently at home, pair it with a treat and keep it short. A pet who has practised being handled is easier to examine — and often less worried.`]},{heading:`4. Tell us what helps`,paragraphs:[`“He hates the scale.” “She is better if the door is closed.” “He will trade anything for a piece of chicken.” These notes change how we plan the room.`]},{heading:`5. Plan the recovery`,paragraphs:[`A quiet space, water and a small meal after the visit. If your pet is very anxious, ask about calming support before the appointment rather than after.`]}],disclaimer:`This is general information, not veterinary advice. For severe anxiety, ask the clinic for a plan tailored to your pet.`},{slug:`nutrition`,title:`What a good bowl actually looks like`,category:`Nutrition`,date:`21 September 2026`,dateISO:`2026-09-21`,readTime:`4 min read`,author:`Dr. Maya Okafor`,cover:`/journal/nutrition.webp`,coverAlt:`A cream bowl of kibble on a wooden floor with a golden retriever waiting behind`,excerpt:`Feeding is not a contest of expensive bags. It is a daily decision about portions, body condition and what actually suits your pet.`,quote:`The best food is the one your pet does well on, in an amount that keeps them at a healthy weight.`,sections:[{heading:`Start with the body, not the bag`,paragraphs:[`You should be able to feel the ribs under a light cover of fat, see a waist from above and find a tuck from the side. If you cannot, the portion is the first thing we adjust — not necessarily the brand.`,`Weigh the food for a week instead of guessing with a mug. It is the simplest change most households can make.`]},{heading:`Change slowly`,paragraphs:[`A new food introduced over three or four days is kinder on the gut than a sudden switch. If your pet has a sensitive stomach, give it a week and keep a note of what changed.`,`Treats count. Keep them small, break them up, and remember that “just a few” can be a meal for a small dog or cat.`]},{heading:`When to ask`,paragraphs:[`Puppies, seniors, pregnant pets and anyone with a medical condition need a plan rather than a general recommendation. Bring the bag or a photo of the label to your visit and we will look at it together.`]}],disclaimer:`This is general information, not veterinary advice. Ask the clinic before changing a prescription diet.`},{slug:`senior-care`,title:`The senior check-up: what changes after eight`,category:`Senior care`,date:`2 September 2026`,dateISO:`2026-09-02`,readTime:`5 min read`,author:`Dr. Leo Marchetti`,cover:`/journal/senior-care.webp`,coverAlt:`A senior dog with a grey muzzle walking in warm afternoon light`,excerpt:`Ageing is not an illness, but it does change what we look for. The senior visit is slower, broader and more interested in the small changes.`,quote:`The earlier we notice the small things, the longer we can keep the big things comfortable.`,sections:[{heading:`What we look at differently`,paragraphs:[`Mobility, muscle tone, dental health, eyes, hearing, heart and kidneys. Bloodwork gives us a baseline, and repeating it later tells us more than a single snapshot ever can.`,`We also ask about sleep, appetite, toileting and how far your pet is happy to walk. Those everyday details are often the first sign of something.`]},{heading:`Pain is quieter than you think`,paragraphs:[`A dog who still jumps on the sofa is not necessarily pain-free. Reluctance on stairs, a shorter walk, a stiff first few steps or a change in sleeping position can all be clues.`,`We would rather find a manageable problem early than manage a crisis later.`]},{heading:`A plan that fits the pet`,paragraphs:[`The right plan for a twelve-year-old cat is not the same as the right plan for a twelve-year-old retriever. We talk about quality of life, realistic exercise, food, dental care and what you want the year to look like.`]}],disclaimer:`This is general information, not veterinary advice. Senior pets benefit from a check every six to twelve months.`},{slug:`grooming`,title:`Grooming is a health check in disguise`,category:`Grooming`,date:`18 August 2026`,dateISO:`2026-08-18`,readTime:`4 min read`,author:`Priya Nair`,cover:`/journal/grooming.webp`,coverAlt:`A small fluffy dog being gently brushed on a cream towel`,excerpt:`A brush-out is not just vanity. It is how you find lumps, sore ears, matting and skin changes before they become a bigger appointment.`,quote:`The best grooming routine is short, regular and calm enough to repeat tomorrow.`,sections:[{heading:`The five-minute check`,paragraphs:[`Run your hands over the whole body: ears, armpits, belly, tail base and between the toes. You are feeling for new lumps, scabs, heat, tenderness or a change in coat condition.`,`A quick look at the ears and a gentle lift of the lip takes another thirty seconds. If something is new or sore, book a check rather than waiting for the next groom.`]},{heading:`Coat type changes the routine`,paragraphs:[`Short coats need a rubber brush and a quick weekly going-over. Double coats need regular undercoat removal, especially in shedding season. Curly coats need a proper comb-out to the skin, not just a surface brush.`,`Never cut out a mat with scissors. The skin is closer than it looks; book a groom or ask us for help.`]},{heading:`Make it easier`,paragraphs:[`Short sessions, a non-slip towel, treats and a stop before either of you gets frustrated. If your pet hates the brush, start with a hand and a treat, then a soft cloth, then the brush.`]}],disclaimer:`This is general information, not veterinary advice. Persistent itching or skin changes should be examined.`},{slug:`play-enrichment`,title:`Five minutes of play that changes the day`,category:`Everyday care`,date:`4 August 2026`,dateISO:`2026-08-04`,readTime:`3 min read`,author:`Priya Nair`,cover:`/journal/play-enrichment.webp`,coverAlt:`A tabby cat reaching for a feather wand toy in a sunlit room`,excerpt:`Enrichment is not a toy cupboard full of plastic. It is a few minutes of something that lets your pet use their brain and their body.`,quote:`A tired pet is not always a fulfilled pet. A curious one usually is.`,sections:[{heading:`Play like a cat`,paragraphs:[`Feather wands, paper bags and a cardboard box do more than a room full of untouched toys. Move the toy like prey, let the cat win sometimes, and put it away at the end so the game stays interesting.`]},{heading:`Give the dog a job`,paragraphs:[`A scatter feed on the lawn, a treat tucked into a rubber chew, a short training session or a new route on the walk. Ten minutes of sniffing can do more for a dog than another lap of the same pavement.`]},{heading:`Keep it short and easy`,paragraphs:[`Two or three short sessions beat one long one, especially for young or anxious pets. Stop while it is still fun and leave them wanting the next one.`]}],disclaimer:`This is general information, not veterinary advice. Ask the clinic if play seems to cause pain or breathlessness.`}];function Me(e){return H.find(t=>t.slug===e)}var Ne=[{name:`Dr. Maya Okafor`,role:`Veterinarian & clinic owner`,initials:`MO`,bio:`Fifteen years in general practice, and still the person who sits on the floor with the nervous ones.`},{name:`Dr. Leo Marchetti`,role:`Veterinary surgeon`,initials:`LM`,bio:`Soft-tissue surgery and dental work, with the calmest hands in the building.`},{name:`Priya Nair`,role:`Veterinary nurse`,initials:`PN`,bio:`Dentals, lab work, and the clinic treat economy. Ask her anything about nail trims.`}],Pe={name:`Miso`,role:`Front desk supervisor`,bio:`Found in a storm drain in 2021 and now runs the waiting room with a firm paw. Do not let him near your sandwich.`},U=[{id:`visiting`,title:`Visiting PawPals`,faqs:[{q:`Do I need an appointment, or can I walk in?`,a:`Appointments get the shortest wait, but walk-ins are welcome before noon. For anything urgent, call first so we can prepare a room before you arrive.`},{q:`What should I bring to a first visit?`,a:`Any previous records or medication, a list of what your pet eats, and a carrier or leash. If your pet is anxious, bring their favourite blanket and tell us in advance.`},{q:`Is there parking at the clinic?`,a:`Yes: two spaces directly outside and free street parking on Willow Lane. The entrance is step-free and the waiting room has space for large dogs.`},{q:`What happens if it is an emergency?`,a:`Call our emergency line, answered 24/7 at (555) 014-9111. If the clinic is closed, the on-call vet will advise you and meet you at the clinic when the case cannot wait.`},{q:`When are you open?`,a:`Monday to Friday 8:00–18:00, Saturday 9:00–14:00, closed Sunday. The emergency line runs around the clock every day of the year.`}]},{id:`care`,title:`Care & treatment`,faqs:[{q:`Do you treat exotic pets?`,a:`We see rabbits, guinea pigs, hamsters and birds. We do not treat reptiles or fish, but we will happily point you to a specialist we trust.`},{q:`My pet hates the vet. What can you do?`,a:`Tell us when you book. We schedule longer quiet slots, use treat-first handling and can prescribe calming support for the visit itself. No drama, no wrestling.`},{q:`How much does a visit cost?`,a:`An exam starts at $65 and every treatment plan is quoted before we begin. If something can safely wait, we will tell you that too.`},{q:`Can you board or groom my pet while I travel?`,a:`We offer grooming, but not boarding. For holidays we recommend two boarding partners nearby and are glad to share their details at the front desk.`}]},{id:`shop`,title:`Shop & payments`,faqs:[{q:`Can I order shop items online?`,a:`Yes. Add items to your basket, check out, and pick them up at the clinic or have them delivered locally. Orders placed before noon are usually ready the same day.`},{q:`What is your returns policy?`,a:`Unopened products can be returned within 30 days with your receipt. Food and chews are final sale, and anything faulty is replaced regardless.`},{q:`Do you accept pet insurance?`,a:`We bill you directly and give you an itemised invoice to claim from your insurer on the same day. Ask us and we will help you fill in the form.`}]}],Fe=`pawpals-bookings`,W=`bookings`,Ie=``;function Le(){return new Promise((e,t)=>{let n=indexedDB.open(Fe,1);n.onupgradeneeded=()=>{let e=n.result;e.objectStoreNames.contains(W)||e.createObjectStore(W,{keyPath:`id`,autoIncrement:!0})},n.onsuccess=()=>e(n.result),n.onerror=()=>t(n.error)})}function Re(e,t=Ie){return Le().then(n=>new Promise((r,i)=>{let a=n.transaction(W,`readwrite`);a.objectStore(W).add({url:t,data:e,createdAt:new Date().toISOString()}),a.oncomplete=()=>r(),a.onerror=()=>i(a.error)}))}async function G(e){let t={...e,submittedAt:new Date().toISOString()};try{return await Re(t),`saved`}catch{return`failed`}}function ze(e){window.dispatchEvent(new CustomEvent(`app:navigate`,{detail:e}))}function Be(){window.dispatchEvent(new Event(`app:refresh`))}var Ve=l.filter(e=>e.featured),He=`<button class="round-btn" type="button" data-carousel-prev aria-label="Previous products">${s.arrowLeft}</button>
-  <button class="round-btn" type="button" data-carousel-next aria-label="Next products">${s.arrowRight}</button>`,Ue=[{title:`Dogs & cats`,desc:`Everyday essentials for every companion.`,href:`/shop`,image:`/products/carrier.webp`,alt:`Cream canvas PawPals pet carrier with leather handles`,icon:s.paw},{title:`Toys & play`,desc:`Tug, chase and a little gentle chaos.`,href:`/shop?category=toys`,image:`/products/rubber-chew.webp`,alt:`Sage-green natural rubber dog chew toy`,icon:s.sparkle},{title:`Home & comfort`,desc:`Soft places to land at the end of the day.`,href:`/shop?category=home`,image:`/products/cat-cave.webp`,alt:`Soft grey felt cat cave with a cream cushion`,icon:s.bed},{title:`Grooming & care`,desc:`Gentle washes, brushes and daily care.`,href:`/shop?category=grooming`,image:`/products/shampoo.webp`,alt:`Amber glass PawPals pet shampoo bottle with a sage pump`,icon:s.scissors}],We=[{name:`Wellness exams`,desc:`A full check-up and a plan for the year ahead.`,note:`30 min`},{name:`Vaccinations`,desc:`Core and lifestyle vaccines, with gentle reminders.`,note:`15 min`},{name:`Dental care`,desc:`Checks, cleaning and treatment under monitoring.`,note:`Half day`},{name:`Urgent care`,desc:`Same-day visits and a 24/7 emergency line.`,note:`Same day`}];function Ge(e){return`<a class="collection-card" href="${p(e.href)}" data-link>
-    <div class="collection-card__media-wrap">
-      <div class="collection-card__media">
-        <img src="${p(e.image)}" alt="${e.alt}" width="900" height="900" loading="lazy" decoding="async" />
-      </div>
-      <span class="collection-card__icon" aria-hidden="true">${e.icon}</span>
-    </div>
-    <div class="collection-card__body">
-      <h3>${e.title}</h3>
-      <p>${e.desc}</p>
-      <span class="collection-card__link">Shop now ${s.arrowRight}</span>
-    </div>
-  </a>`}function Ke(){return`
+  </section>`}var Ne=[{title:`Dogs & cats`,desc:`Everyday essentials for every companion.`,href:`/shop`,image:`/products/carrier.webp`,alt:`Cream canvas PawPals pet carrier with leather handles`,icon:`paw`},{title:`Toys & play`,desc:`Tug, chase and a little gentle chaos.`,href:`/shop?category=toys`,image:`/products/rubber-chew.webp`,alt:`Sage-green natural rubber dog chew toy`,icon:`sparkle`},{title:`Home & comfort`,desc:`Soft places to land at the end of the day.`,href:`/shop?category=home`,image:`/products/cat-cave.webp`,alt:`Soft grey felt cat cave with a cream cushion`,icon:`bed`},{title:`Grooming & care`,desc:`Gentle washes, brushes and daily care.`,href:`/grooming`,image:`/products/shampoo.webp`,alt:`Amber glass PawPals pet shampoo bottle with a sage pump`,icon:`scissors`}],U=[{slug:`first-visit`,title:`What actually happens at a first visit`,category:`Clinic notes`,date:`12 November 2026`,dateISO:`2026-11-12`,readTime:`4 min read`,author:`Dr. Maya Okafor`,cover:`/journal/first-visit.webp`,coverAlt:`A veterinarian gently examining a golden puppy in a bright clinic room`,excerpt:`A first appointment is mostly conversation and a careful nose-to-tail check. Here is the shape of it, so the unknown feels a little smaller.`,quote:`The goal is not to get through a checklist. It is to understand the animal in front of us.`,sections:[{heading:`Before we touch anything`,paragraphs:[`We start with the story: what your pet eats, how they sleep, what changed, what they are like at home. Previous records and medication go on the table too. This is the part where the useful clues usually appear.`,`If your pet is nervous, tell us. We can book a longer, quieter slot, use treat-first handling and keep the carrier covered until the room is ready.`]},{heading:`The nose-to-tail check`,paragraphs:[`Weight, teeth, gums, ears, eyes, coat, heart and lungs, abdomen and joints. We go slowly and explain what we are doing before we do it. Treats, towels and a little time do most of the work.`,`Most first visits do not need every test. If something needs bloodwork or imaging, we explain why, what it costs and what we expect to learn before we book it.`]},{heading:`The plan you take home`,paragraphs:[`You leave with a clear plan: vaccines and parasite prevention if they are due, a food and weight note, and the next appointment that actually matters. If the best answer is to wait and watch, we will say that too.`,`Bring any previous records, a list of what your pet eats, a carrier or lead, and the treat they would sell you out for.`]}],disclaimer:`This is general information, not veterinary advice. Every pet is different; book a visit if you are worried.`},{slug:`dental-care`,title:`Dental care starts before the bad breath`,category:`Prevention`,date:`28 October 2026`,dateISO:`2026-10-28`,readTime:`5 min read`,author:`Dr. Leo Marchetti`,cover:`/journal/dental-care.webp`,coverAlt:`A happy dog beside a bamboo toothbrush and pet toothpaste on a cream towel`,excerpt:`Bad breath is a symptom, not a personality. Small dental problems are easier to manage when they are still small — and pets are very good at hiding them.`,quote:`By the time a pet stops eating, the problem is rarely new. The earlier check is the kinder one.`,sections:[{heading:`What to look for at home`,paragraphs:[`Tartar along the gum line, red or swollen gums, chewing on one side, dropping food, pawing at the mouth, or a sudden preference for soft food. Bad breath that persists is worth a look.`,`You do not need to open your pet’s mouth wide to check. Lift the lip gently on each side and look at the colour of the gums and the teeth at the back.`]},{heading:`Why small problems matter`,paragraphs:[`Gum inflammation is painful, even when a pet keeps eating. It can also affect the heart, kidneys and other organs over time. Dental disease is one of the most common things we find in a routine exam.`,`A dental check is not a commitment to extractions. It is a chance to chart what is there, decide what can wait and plan the right next step.`]},{heading:`The clinic check`,paragraphs:[`We chart every tooth, assess the gums and take X-rays when they will change the plan. Cleaning happens under sedation with monitoring throughout; if treatment is needed, we quote it before you decide.`,`At home, brushing is still the gold standard. Dental chews and water additives can help, but they work best alongside a check, not instead of one.`]}],disclaimer:`This is general information, not veterinary advice. Dental pain can be subtle; book a check if something looks different.`},{slug:`calm-visits`,title:`A calmer vet visit, in five small steps`,category:`Low-stress care`,date:`9 October 2026`,dateISO:`2026-10-09`,readTime:`4 min read`,author:`Priya Nair`,cover:`/journal/calm-visits.webp`,coverAlt:`A grey tabby cat resting in a soft carrier with a cream blanket`,excerpt:`A vet visit is a big day for a small animal. These five habits make the appointment easier before anyone reaches the clinic door.`,quote:`Calm is not something a pet owes us. It is something we can make room for.`,sections:[{heading:`1. Bring the carrier out early`,paragraphs:[`Leave the carrier in the room for a few days with a familiar blanket inside. A carrier that only appears before the vet becomes a warning sign.`]},{heading:`2. Cover the carrier, or bring the towel`,paragraphs:[`A light towel over the carrier lowers the visual noise in the waiting room. For dogs, a favourite mat or blanket does the same job on the floor.`]},{heading:`3. Practise the small stuff`,paragraphs:[`Touch paws, ears and the mouth gently at home, pair it with a treat and keep it short. A pet who has practised being handled is easier to examine — and often less worried.`]},{heading:`4. Tell us what helps`,paragraphs:[`“He hates the scale.” “She is better if the door is closed.” “He will trade anything for a piece of chicken.” These notes change how we plan the room.`]},{heading:`5. Plan the recovery`,paragraphs:[`A quiet space, water and a small meal after the visit. If your pet is very anxious, ask about calming support before the appointment rather than after.`]}],disclaimer:`This is general information, not veterinary advice. For severe anxiety, ask the clinic for a plan tailored to your pet.`},{slug:`nutrition`,title:`What a good bowl actually looks like`,category:`Nutrition`,date:`21 September 2026`,dateISO:`2026-09-21`,readTime:`4 min read`,author:`Dr. Maya Okafor`,cover:`/journal/nutrition.webp`,coverAlt:`A cream bowl of kibble on a wooden floor with a golden retriever waiting behind`,excerpt:`Feeding is not a contest of expensive bags. It is a daily decision about portions, body condition and what actually suits your pet.`,quote:`The best food is the one your pet does well on, in an amount that keeps them at a healthy weight.`,sections:[{heading:`Start with the body, not the bag`,paragraphs:[`You should be able to feel the ribs under a light cover of fat, see a waist from above and find a tuck from the side. If you cannot, the portion is the first thing we adjust — not necessarily the brand.`,`Weigh the food for a week instead of guessing with a mug. It is the simplest change most households can make.`]},{heading:`Change slowly`,paragraphs:[`A new food introduced over three or four days is kinder on the gut than a sudden switch. If your pet has a sensitive stomach, give it a week and keep a note of what changed.`,`Treats count. Keep them small, break them up, and remember that “just a few” can be a meal for a small dog or cat.`]},{heading:`When to ask`,paragraphs:[`Puppies, seniors, pregnant pets and anyone with a medical condition need a plan rather than a general recommendation. Bring the bag or a photo of the label to your visit and we will look at it together.`]}],disclaimer:`This is general information, not veterinary advice. Ask the clinic before changing a prescription diet.`},{slug:`senior-care`,title:`The senior check-up: what changes after eight`,category:`Senior care`,date:`2 September 2026`,dateISO:`2026-09-02`,readTime:`5 min read`,author:`Dr. Leo Marchetti`,cover:`/journal/senior-care.webp`,coverAlt:`A senior dog with a grey muzzle walking in warm afternoon light`,excerpt:`Ageing is not an illness, but it does change what we look for. The senior visit is slower, broader and more interested in the small changes.`,quote:`The earlier we notice the small things, the longer we can keep the big things comfortable.`,sections:[{heading:`What we look at differently`,paragraphs:[`Mobility, muscle tone, dental health, eyes, hearing, heart and kidneys. Bloodwork gives us a baseline, and repeating it later tells us more than a single snapshot ever can.`,`We also ask about sleep, appetite, toileting and how far your pet is happy to walk. Those everyday details are often the first sign of something.`]},{heading:`Pain is quieter than you think`,paragraphs:[`A dog who still jumps on the sofa is not necessarily pain-free. Reluctance on stairs, a shorter walk, a stiff first few steps or a change in sleeping position can all be clues.`,`We would rather find a manageable problem early than manage a crisis later.`]},{heading:`A plan that fits the pet`,paragraphs:[`The right plan for a twelve-year-old cat is not the same as the right plan for a twelve-year-old retriever. We talk about quality of life, realistic exercise, food, dental care and what you want the year to look like.`]}],disclaimer:`This is general information, not veterinary advice. Senior pets benefit from a check every six to twelve months.`},{slug:`grooming`,title:`Grooming is a health check in disguise`,category:`Grooming`,date:`18 August 2026`,dateISO:`2026-08-18`,readTime:`4 min read`,author:`Priya Nair`,cover:`/journal/grooming.webp`,coverAlt:`A small fluffy dog being gently brushed on a cream towel`,excerpt:`A brush-out is not just vanity. It is how you find lumps, sore ears, matting and skin changes before they become a bigger appointment.`,quote:`The best grooming routine is short, regular and calm enough to repeat tomorrow.`,sections:[{heading:`The five-minute check`,paragraphs:[`Run your hands over the whole body: ears, armpits, belly, tail base and between the toes. You are feeling for new lumps, scabs, heat, tenderness or a change in coat condition.`,`A quick look at the ears and a gentle lift of the lip takes another thirty seconds. If something is new or sore, book a check rather than waiting for the next groom.`]},{heading:`Coat type changes the routine`,paragraphs:[`Short coats need a rubber brush and a quick weekly going-over. Double coats need regular undercoat removal, especially in shedding season. Curly coats need a proper comb-out to the skin, not just a surface brush.`,`Never cut out a mat with scissors. The skin is closer than it looks; book a groom or ask us for help.`]},{heading:`Make it easier`,paragraphs:[`Short sessions, a non-slip towel, treats and a stop before either of you gets frustrated. If your pet hates the brush, start with a hand and a treat, then a soft cloth, then the brush.`]}],disclaimer:`This is general information, not veterinary advice. Persistent itching or skin changes should be examined.`},{slug:`play-enrichment`,title:`Five minutes of play that changes the day`,category:`Everyday care`,date:`4 August 2026`,dateISO:`2026-08-04`,readTime:`3 min read`,author:`Priya Nair`,cover:`/journal/play-enrichment.webp`,coverAlt:`A tabby cat reaching for a feather wand toy in a sunlit room`,excerpt:`Enrichment is not a toy cupboard full of plastic. It is a few minutes of something that lets your pet use their brain and their body.`,quote:`A tired pet is not always a fulfilled pet. A curious one usually is.`,sections:[{heading:`Play like a cat`,paragraphs:[`Feather wands, paper bags and a cardboard box do more than a room full of untouched toys. Move the toy like prey, let the cat win sometimes, and put it away at the end so the game stays interesting.`]},{heading:`Give the dog a job`,paragraphs:[`A scatter feed on the lawn, a treat tucked into a rubber chew, a short training session or a new route on the walk. Ten minutes of sniffing can do more for a dog than another lap of the same pavement.`]},{heading:`Keep it short and easy`,paragraphs:[`Two or three short sessions beat one long one, especially for young or anxious pets. Stop while it is still fun and leave them wanting the next one.`]}],disclaimer:`This is general information, not veterinary advice. Ask the clinic if play seems to cause pain or breathlessness.`}];function Pe(e){return U.find(t=>t.slug===e)}var Fe=[{name:`Dr. Maya Okafor`,role:`Veterinarian & clinic owner`,initials:`MO`,bio:`Fifteen years in general practice, and still the person who sits on the floor with the nervous ones.`},{name:`Dr. Leo Marchetti`,role:`Veterinary surgeon`,initials:`LM`,bio:`Soft-tissue surgery and dental work, with the calmest hands in the building.`},{name:`Priya Nair`,role:`Veterinary nurse`,initials:`PN`,bio:`Dentals, lab work, and the clinic treat economy. Ask her anything about nail trims.`}],Ie={name:`Miso`,role:`Front desk supervisor`,bio:`Found in a storm drain in 2021 and now runs the waiting room with a firm paw. Do not let him near your sandwich.`},W=[{id:`visiting`,title:`Visiting PawPals`,faqs:[{q:`Do I need an appointment, or can I walk in?`,a:`Appointments get the shortest wait, but walk-ins are welcome before noon. For anything urgent, call first so we can prepare a room before you arrive.`},{q:`What should I bring to a first visit?`,a:`Any previous records or medication, a list of what your pet eats, and a carrier or leash. If your pet is anxious, bring their favourite blanket and tell us in advance.`},{q:`Is there parking at the clinic?`,a:`Yes: two spaces directly outside and free street parking on Willow Lane. The entrance is step-free and the waiting room has space for large dogs.`},{q:`What happens if it is an emergency?`,a:`Call our emergency line, answered 24/7 at (555) 014-9111. If the clinic is closed, the on-call vet will advise you and meet you at the clinic when the case cannot wait.`},{q:`When are you open?`,a:`Monday to Friday 8:00–18:00, Saturday 9:00–14:00, closed Sunday. The emergency line runs around the clock every day of the year.`}]},{id:`care`,title:`Care & treatment`,faqs:[{q:`Do you treat exotic pets?`,a:`We see rabbits, guinea pigs, hamsters and birds. We do not treat reptiles or fish, but we will happily point you to a specialist we trust.`},{q:`My pet hates the vet. What can you do?`,a:`Tell us when you book. We schedule longer quiet slots, use treat-first handling and can prescribe calming support for the visit itself. No drama, no wrestling.`},{q:`How much does a visit cost?`,a:`An exam starts at $65 and every treatment plan is quoted before we begin. If something can safely wait, we will tell you that too.`},{q:`Can you board or groom my pet while I travel?`,a:`We offer grooming, but not boarding. For holidays we recommend two boarding partners nearby and are glad to share their details at the front desk.`}]},{id:`shop`,title:`Shop & payments`,faqs:[{q:`Can I order shop items online?`,a:`Yes. Add items to your basket, check out, and pick them up at the clinic or have them delivered locally. Orders placed before noon are usually ready the same day.`},{q:`What is your returns policy?`,a:`Unopened products can be returned within 30 days with your receipt. Food and chews are final sale, and anything faulty is replaced regardless.`},{q:`Do you accept pet insurance?`,a:`We bill you directly and give you an itemised invoice to claim from your insurer on the same day. Ask us and we will help you fill in the form.`}]}],Le=`pawpals-bookings`,G=`bookings`,Re=``;function ze(){return new Promise((e,t)=>{let n=indexedDB.open(Le,1);n.onupgradeneeded=()=>{let e=n.result;e.objectStoreNames.contains(G)||e.createObjectStore(G,{keyPath:`id`,autoIncrement:!0})},n.onsuccess=()=>e(n.result),n.onerror=()=>t(n.error)})}function Be(e,t=Re){return ze().then(n=>new Promise((r,i)=>{let a=n.transaction(G,`readwrite`);a.objectStore(G).add({url:t,data:e,createdAt:new Date().toISOString()}),a.oncomplete=()=>r(),a.onerror=()=>i(a.error)}))}async function K(e){let t={...e,submittedAt:new Date().toISOString()};try{return await Be(t),`saved`}catch{return`failed`}}function Ve(e){window.dispatchEvent(new CustomEvent(`app:navigate`,{detail:e}))}function He(){window.dispatchEvent(new Event(`app:refresh`))}var Ue=l.filter(e=>e.featured),We=[`woven-lead`,`travel-bottle`,`woven-collar`].map(e=>l.find(t=>t.slug===e)).filter(Boolean),Ge=`<button class="round-btn" type="button" data-carousel-prev aria-label="Previous products">${s.arrowLeft}</button>
+  <button class="round-btn" type="button" data-carousel-next aria-label="Next products">${s.arrowRight}</button>`,Ke=[{name:`Wellness exams`,desc:`A full check-up and a plan for the year ahead.`,note:`30 min`},{name:`Vaccinations`,desc:`Core and lifestyle vaccines, with gentle reminders.`,note:`15 min`},{name:`Dental care`,desc:`Checks, cleaning and treatment under monitoring.`,note:`Half day`},{name:`Urgent care`,desc:`Same-day visits and a 24/7 emergency line.`,note:`Same day`}];function qe(){return`
   <section class="hero" aria-labelledby="hero-title">
     <div class="container">
       <div class="hero-panel">
@@ -171,7 +177,7 @@
 
             <a class="team-proof" href="${p(`/about`)}" data-link>
               <span class="avatars" aria-hidden="true">
-                ${Ne.map(e=>`<span>${e.initials}</span>`).join(``)}
+                ${Fe.map(e=>`<span>${e.initials}</span>`).join(``)}
               </span>
               <span class="team-proof__copy">
                 <strong>Your team on Willow Lane</strong>
@@ -223,10 +229,10 @@
 
   <section class="section" aria-labelledby="popular-heading">
     <div class="container">
-      ${R({title:`Popular products`,subtitle:`The team's picks for everyday health and happiness.`,actions:He,id:`popular-heading`})}
+      ${R({title:`Popular products`,subtitle:`The team's picks for everyday health and happiness.`,actions:Ge,id:`popular-heading`})}
       <div class="product-carousel">
         <div class="product-carousel__track" data-carousel-track tabindex="0" role="region" aria-label="Popular products">
-          ${Ve.map(z).join(``)}
+          ${Ue.map(z).join(``)}
         </div>
       </div>
     </div>
@@ -234,9 +240,9 @@
 
   <section class="section section--flush-top" aria-labelledby="collections-heading">
     <div class="container">
-      ${R({title:`Collections`,subtitle:`Shop by the way your pet lives.`,id:`collections-heading`})}
+      ${R({title:`Collections`,subtitle:`Shop by the way your pet lives.`,href:`/collections`,label:`All collections`,id:`collections-heading`})}
       <div class="collection-grid">
-        ${Ue.map(Ge).join(``)}
+        ${Ne.map(je).join(``)}
       </div>
     </div>
   </section>
@@ -287,7 +293,7 @@
           </div>
         </div>
         <ul class="care-list">
-          ${We.map((e,t)=>`<li>
+          ${Ke.map((e,t)=>`<li>
                 <span class="care-list__num" aria-hidden="true">0${t+1}</span>
                 <div>
                   <h3>${e.name}</h3>
@@ -296,6 +302,29 @@
                 <span class="care-list__note">${e.note}</span>
               </li>`).join(``)}
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight" aria-labelledby="visit-home-heading">
+    <div class="container">
+      <div class="visit-section">
+        <div class="visit-section__head">
+          <div>
+            <span class="care-band__kicker">The first visit</span>
+            <h2 id="visit-home-heading">A calmer kind of visit.</h2>
+          </div>
+          <p>No rushed appointments, no surprises at the desk. Here is the shape of a first visit, so the unknown feels a little smaller.</p>
+        </div>
+        ${Me()}
+        <div class="visit-banner">
+          <img src="${p(`/journal/calm-visits.webp`)}" alt="A grey tabby cat resting in a soft carrier with a cream blanket" width="1200" height="780" loading="lazy" decoding="async" />
+          <div class="visit-banner__quote">
+            <span class="tag tag--sage">Low-stress care</span>
+            <p>“Calm is not something a pet owes us. It is something we can make room for.”</p>
+            <a class="section-head__link" href="${p(`/visit`)}" data-link>Plan your visit ${s.arrow}</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -331,11 +360,62 @@
     </div>
   </section>
 
+  <section class="section" aria-labelledby="walk-edit-heading">
+    <div class="container">
+      <div class="walk-edit">
+        <div class="walk-edit__media">
+          <img src="${p(`/products/carrier.webp`)}" alt="Cream canvas PawPals pet carrier with leather handles" width="900" height="900" loading="lazy" decoding="async" />
+          <span class="walk-edit__tag">Walk &amp; travel</span>
+        </div>
+        <div class="walk-edit__copy">
+          <span class="care-band__kicker">The walk edit</span>
+          <h2 id="walk-edit-heading">Better walks, start here.</h2>
+          <p>A better walk is mostly good gear and a little patience. These are the pieces the clinic team reaches for before the lead comes out.</p>
+          <ul class="walk-edit__list">
+            ${We.map(e=>`<li><a href="${p(`/shop/${e.slug}`)}" data-link>
+                  <span class="walk-edit__thumb"><img src="${p(e.image)}" alt="" width="900" height="900" loading="lazy" /></span>
+                  <span class="walk-edit__meta"><strong>${e.name}</strong><small>${e.blurb}</small></span>
+                  <span class="walk-edit__price">${u(e.price)}</span>
+                  <span class="walk-edit__arrow" aria-hidden="true">${s.arrowRight}</span>
+                </a></li>`).join(``)}
+          </ul>
+          <a class="btn btn--primary" href="${p(`/shop?category=walk`)}" data-link>Shop walk &amp; travel</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section" aria-labelledby="journal-heading">
     <div class="container">
       ${R({title:`From the care journal`,subtitle:`Practical notes from the clinic team, written for real life.`,href:`/journal`,label:`Read the journal`,id:`journal-heading`})}
       <div class="journal-grid">
-        ${H.slice(0,3).map(B).join(``)}
+        ${U.slice(0,3).map(B).join(``)}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="find-us-heading">
+    <div class="container">
+      <div class="find-us">
+        <div class="find-us__copy">
+          <span class="care-band__kicker">Find us</span>
+          <h2 id="find-us-heading">48 Willow Lane.</h2>
+          <p>Two parking spaces, a step-free entrance and a waiting room with space for the big dogs. Walk-ins are welcome before noon; the kettle is usually on.</p>
+          ${V()}
+          <div class="find-us__contact">
+            <a href="${F.phoneHref}">${s.phone} ${F.phone}</a>
+            <a href="${F.emailHref}">${s.envelope} ${F.email}</a>
+          </div>
+          <div class="find-us__actions">
+            <a class="btn btn--primary" href="${p(`/visit`)}" data-link>Plan your visit</a>
+            <a class="btn btn--ghost" href="https://www.openstreetmap.org/search?query=Willow%20Lane%20Maplewood%20Oregon" target="_blank" rel="noopener">Get directions</a>
+          </div>
+        </div>
+        <figure class="map-card find-us__map">
+          <span class="map-card__pin" aria-hidden="true">${s.pin}</span>
+          <span class="find-us__map-label">Maplewood, OR<br /><strong>48 Willow Lane</strong></span>
+          <figcaption>Free street parking · <a href="https://www.openstreetmap.org/search?query=Willow%20Lane%20Maplewood%20Oregon" target="_blank" rel="noopener">Open map</a></figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -359,16 +439,16 @@
       </div>
     </div>
   </section>
-  `}function qe(){let e=document.getElementById(`hero-search`);e&&e.addEventListener(`submit`,t=>{t.preventDefault();let n=new FormData(e).get(`q`)?.toString().trim();ze(n?`/shop?q=${encodeURIComponent(n)}`:`/shop`)});let t=document.querySelector(`[data-carousel-track]`),n=document.querySelector(`[data-carousel-prev]`),r=document.querySelector(`[data-carousel-next]`);if(t&&n&&r){let e=window.matchMedia(`(prefers-reduced-motion: reduce)`).matches,i=()=>{let e=t.querySelector(`.product-card`);return e?e.getBoundingClientRect().width+18:320},a=()=>{n.disabled=t.scrollLeft<=4,r.disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-4};n.addEventListener(`click`,()=>{t.scrollBy({left:-i()*2,behavior:e?`auto`:`smooth`})}),r.addEventListener(`click`,()=>{t.scrollBy({left:i()*2,behavior:e?`auto`:`smooth`})}),t.addEventListener(`scroll`,a,{passive:!0}),window.addEventListener(`resize`,a),a()}let i=document.getElementById(`newsletter-form`);if(i){let e=document.querySelector(`.newsletter__status`),t=document.getElementById(`newsletter-email`),n=i.querySelector(`[type="submit"]`);i.addEventListener(`submit`,async r=>{r.preventDefault();let a=t.value.trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(a)){e.textContent=`Please enter a valid email address.`,t.focus();return}if(n.disabled=!0,n.textContent=`Joining…`,await G({type:`newsletter`,email:a})===`failed`){e.textContent=`Something went wrong saving your email. Please try again or call the clinic.`,n.disabled=!1,n.textContent=`Subscribe`;return}i.reset(),e.textContent=`You're on the list. Welcome to PawPals.`,n.textContent=`Subscribed`,window.setTimeout(()=>{n.disabled=!1,n.textContent=`Subscribe`},3200)})}}var K=[{id:`wellness`,title:`Wellness & prevention`,summary:`The routine visits that keep small problems small.`,services:[{name:`Wellness exams`,desc:`A full nose-to-tail check, weight and dental screening, and a plan for the year ahead.`,note:`30 min`},{name:`Vaccinations`,desc:`Core and lifestyle vaccines for dogs, cats and rabbits, with a reminder when the next one is due.`,note:`15 min`},{name:`Parasite prevention`,desc:`Flea, tick, worm and heartworm planning tailored to your pet and your neighbourhood.`,note:`15 min`},{name:`Microchipping`,desc:`A quick chip and registry update so a lost pet finds its way home.`,note:`10 min`},{name:`Nutrition plans`,desc:`Practical feeding and weight guidance for puppies, seniors and everyone in between.`,note:`30 min`}]},{id:`dental`,title:`Dental care`,summary:`Most pets show dental pain late. We look early.`,services:[{name:`Dental check`,desc:`Charting, gum assessment and an honest conversation about what can wait.`,note:`20 min`},{name:`Cleaning & polishing`,desc:`Ultrasonic cleaning under sedation with monitoring throughout.`,note:`Half day`},{name:`Extractions`,desc:`Gentle removal of damaged teeth with pain relief and a soft-diet plan.`,note:`Half day`}]},{id:`diagnostics`,title:`Diagnostics`,summary:`Answers from our own lab, usually the same day.`,services:[{name:`In-house lab`,desc:`Bloodwork, urine and cytology processed in the clinic while you wait.`,note:`Same day`},{name:`Digital X-ray`,desc:`Low-dose imaging for bones, chest and abdomen, reviewed on the spot.`,note:`20 min`},{name:`Ultrasound`,desc:`Soft-tissue imaging for hearts, pregnancies and mysterious tummy aches.`,note:`30 min`}]},{id:`surgery`,title:`Surgery`,summary:`Careful, monitored procedures with a clear recovery plan.`,services:[{name:`Spay & neuter`,desc:`Routine sterilisation with pain management and a same-week check-in.`,note:`Half day`},{name:`Soft-tissue surgery`,desc:`Lumps, hernias and abdominal procedures with dedicated anaesthetic monitoring.`,note:`Half day`},{name:`Orthopaedic consults`,desc:`Limp, joint and injury assessment, with surgical referral when it is the right call.`,note:`30 min`}]},{id:`grooming`,title:`Grooming & extras`,summary:`The part your pet secretly enjoys.`,services:[{name:`Bath & brush`,desc:`Warm bath, coat-appropriate shampoo and a proper dry.`,note:`45 min`},{name:`Nail trims`,desc:`Quick, calm trims with treats and no wrestling.`,note:`15 min`},{name:`Ear cleaning`,desc:`Gentle cleaning and a check for irritation or infection.`,note:`15 min`}]},{id:`urgent`,title:`Urgent care`,summary:`When it cannot wait until Monday.`,services:[{name:`Same-day urgent visits`,desc:`Vomiting, limping, wounds, not-eating and every worried in-between. Call first so we can prepare.`,note:`Same day`},{name:`After-hours line`,desc:`A vet answers our emergency line around the clock and will tell you what to do next.`,note:`24/7`}]}];function Je(){return`
+  `}function Je(){let e=document.getElementById(`hero-search`);e&&e.addEventListener(`submit`,t=>{t.preventDefault();let n=new FormData(e).get(`q`)?.toString().trim();Ve(n?`/shop?q=${encodeURIComponent(n)}`:`/shop`)});let t=document.querySelector(`[data-carousel-track]`),n=document.querySelector(`[data-carousel-prev]`),r=document.querySelector(`[data-carousel-next]`);if(t&&n&&r){let e=window.matchMedia(`(prefers-reduced-motion: reduce)`).matches,i=()=>{let e=t.querySelector(`.product-card`);return e?e.getBoundingClientRect().width+18:320},a=()=>{n.disabled=t.scrollLeft<=4,r.disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-4};n.addEventListener(`click`,()=>{t.scrollBy({left:-i()*2,behavior:e?`auto`:`smooth`})}),r.addEventListener(`click`,()=>{t.scrollBy({left:i()*2,behavior:e?`auto`:`smooth`})}),t.addEventListener(`scroll`,a,{passive:!0}),window.addEventListener(`resize`,a),a()}let i=document.getElementById(`newsletter-form`);if(i){let e=document.querySelector(`.newsletter__status`),t=document.getElementById(`newsletter-email`),n=i.querySelector(`[type="submit"]`);i.addEventListener(`submit`,async r=>{r.preventDefault();let a=t.value.trim();if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(a)){e.textContent=`Please enter a valid email address.`,t.focus();return}if(n.disabled=!0,n.textContent=`Joining…`,await K({type:`newsletter`,email:a})===`failed`){e.textContent=`Something went wrong saving your email. Please try again or call the clinic.`,n.disabled=!1,n.textContent=`Subscribe`;return}i.reset(),e.textContent=`You're on the list. Welcome to PawPals.`,n.textContent=`Subscribed`,window.setTimeout(()=>{n.disabled=!1,n.textContent=`Subscribe`},3200)})}}var q=[{id:`wellness`,title:`Wellness & prevention`,summary:`The routine visits that keep small problems small.`,services:[{name:`Wellness exams`,desc:`A full nose-to-tail check, weight and dental screening, and a plan for the year ahead.`,note:`30 min`},{name:`Vaccinations`,desc:`Core and lifestyle vaccines for dogs, cats and rabbits, with a reminder when the next one is due.`,note:`15 min`},{name:`Parasite prevention`,desc:`Flea, tick, worm and heartworm planning tailored to your pet and your neighbourhood.`,note:`15 min`},{name:`Microchipping`,desc:`A quick chip and registry update so a lost pet finds its way home.`,note:`10 min`},{name:`Nutrition plans`,desc:`Practical feeding and weight guidance for puppies, seniors and everyone in between.`,note:`30 min`}]},{id:`dental`,title:`Dental care`,summary:`Most pets show dental pain late. We look early.`,services:[{name:`Dental check`,desc:`Charting, gum assessment and an honest conversation about what can wait.`,note:`20 min`},{name:`Cleaning & polishing`,desc:`Ultrasonic cleaning under sedation with monitoring throughout.`,note:`Half day`},{name:`Extractions`,desc:`Gentle removal of damaged teeth with pain relief and a soft-diet plan.`,note:`Half day`}]},{id:`diagnostics`,title:`Diagnostics`,summary:`Answers from our own lab, usually the same day.`,services:[{name:`In-house lab`,desc:`Bloodwork, urine and cytology processed in the clinic while you wait.`,note:`Same day`},{name:`Digital X-ray`,desc:`Low-dose imaging for bones, chest and abdomen, reviewed on the spot.`,note:`20 min`},{name:`Ultrasound`,desc:`Soft-tissue imaging for hearts, pregnancies and mysterious tummy aches.`,note:`30 min`}]},{id:`surgery`,title:`Surgery`,summary:`Careful, monitored procedures with a clear recovery plan.`,services:[{name:`Spay & neuter`,desc:`Routine sterilisation with pain management and a same-week check-in.`,note:`Half day`},{name:`Soft-tissue surgery`,desc:`Lumps, hernias and abdominal procedures with dedicated anaesthetic monitoring.`,note:`Half day`},{name:`Orthopaedic consults`,desc:`Limp, joint and injury assessment, with surgical referral when it is the right call.`,note:`30 min`}]},{id:`grooming`,title:`Grooming & extras`,summary:`The part your pet secretly enjoys.`,services:[{name:`Bath & brush`,desc:`Warm bath, coat-appropriate shampoo and a proper dry.`,note:`45 min`},{name:`Nail trims`,desc:`Quick, calm trims with treats and no wrestling.`,note:`15 min`},{name:`Ear cleaning`,desc:`Gentle cleaning and a check for irritation or infection.`,note:`15 min`}]},{id:`urgent`,title:`Urgent care`,summary:`When it cannot wait until Monday.`,services:[{name:`Same-day urgent visits`,desc:`Vomiting, limping, wounds, not-eating and every worried in-between. Call first so we can prepare.`,note:`Same day`},{name:`After-hours line`,desc:`A vet answers our emergency line around the clock and will tell you what to do next.`,note:`24/7`}]}];function Ye(){return`
   ${L({title:`Care for the whole animal`,lede:`From a first puppy check to a quiet dental clean, everything we do lives under one roof. If you are not sure which visit you need, start with a wellness exam and we will figure it out together.`,crumbs:[{label:`Services`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Same-day urgent visits · In-house lab · 24/7 emergency line</p>`})}
 
   <div class="container">
     <nav class="service-jump" aria-label="Service groups">
-      ${K.map(e=>`<a class="pill pill--outline" href="#${e.id}">${e.title}</a>`).join(``)}
+      ${q.map(e=>`<a class="pill pill--outline" href="#${e.id}">${e.title}</a>`).join(``)}
     </nav>
 
     <div class="services-grid">
-      ${K.map(e=>`<section class="service-group" id="${e.id}" aria-labelledby="${e.id}-title">
+      ${q.map(e=>`<section class="service-group" id="${e.id}" aria-labelledby="${e.id}-title">
             <div class="service-group__head">
               <h2 id="${e.id}-title">${e.title}</h2>
               <p>${e.summary}</p>
@@ -394,8 +474,8 @@
     </div>
   </div>
 
-  ${V({title:`Not sure what to book?`,text:`Start with a wellness exam. We will check everything and plan the rest with you.`})}
-  `}function Ye(){let e=c.map(e=>`<button class="filter-pill" type="button" data-filter="${e.id}" aria-pressed="${e.id===`all`}">${e.label}</button>`).join(``);return`
+  ${H({title:`Not sure what to book?`,text:`Start with a wellness exam. We will check everything and plan the rest with you.`})}
+  `}function Xe(){let e=c.map(e=>`<button class="filter-pill" type="button" data-filter="${e.id}" aria-pressed="${e.id===`all`}">${e.label}</button>`).join(``);return`
   ${L({title:`The shop shelf`,lede:`A small, considered shelf. Every item is chosen by the clinic team — nothing we would not use on our own pets. Pickup at the front desk is free.`,crumbs:[{label:`Shop`}],aside:`<p style="margin-top: 10px; font-size: 0.78125rem;">Free local pickup · $4 delivery · 30-day returns</p>`})}
 
   <div class="shop-toolbar">
@@ -426,7 +506,7 @@
     <p class="shop-count" id="shop-count" role="status" aria-live="polite"></p>
     <div class="product-grid" id="product-grid">${l.map(z).join(``)}</div>
   </div>
-  `}function Xe(){let e=document.getElementById(`product-grid`),t=document.getElementById(`shop-count`),n=document.getElementById(`shop-search`),r=document.getElementById(`shop-sort`),i=[...document.querySelectorAll(`[data-filter]`)],a=document.querySelector(`[data-saved-filter]`),o=document.querySelector(`[data-saved-count]`);if(!e)return;let s=new URLSearchParams(window.location.search),u={category:s.get(`category`)??`all`,query:s.get(`q`)??``,sort:s.get(`sort`)??`featured`,saved:s.get(`saved`)===`1`};c.some(e=>e.id===u.category)||(u.category=`all`),n.value=u.query,r.value=u.sort;function d(){let e=new URLSearchParams;u.category!==`all`&&e.set(`category`,u.category),u.query&&e.set(`q`,u.query),u.sort!==`featured`&&e.set(`sort`,u.sort),u.saved&&e.set(`saved`,`1`);let t=e.toString();window.history.replaceState({},``,`${window.location.pathname}${t?`?${t}`:``}`)}function f(){let n=u.query.trim().toLowerCase(),r=new Set(k()),s=l.filter(e=>{let t=u.category===`all`||e.category===u.category,i=!u.saved||r.has(e.slug),a=!n||`${e.name} ${e.blurb} ${e.categoryLabel}`.toLowerCase().includes(n);return t&&i&&a});u.sort===`price-asc`&&s.sort((e,t)=>e.price-t.price),u.sort===`price-desc`&&s.sort((e,t)=>t.price-e.price),u.sort===`name`&&s.sort((e,t)=>e.name.localeCompare(t.name)),i.forEach(e=>e.setAttribute(`aria-pressed`,String(e.dataset.filter===u.category))),a.setAttribute(`aria-pressed`,String(u.saved)),o.textContent=String(r.size),t.textContent=u.saved?`${s.length} saved ${s.length===1?`item`:`items`}`:`${s.length} ${s.length===1?`item`:`items`} on the shelf`,s.length?e.innerHTML=s.map(z).join(``):u.saved?e.innerHTML=`<div class="empty-state" style="grid-column: 1 / -1">
+  `}function Ze(){let e=document.getElementById(`product-grid`),t=document.getElementById(`shop-count`),n=document.getElementById(`shop-search`),r=document.getElementById(`shop-sort`),i=[...document.querySelectorAll(`[data-filter]`)],a=document.querySelector(`[data-saved-filter]`),o=document.querySelector(`[data-saved-count]`);if(!e)return;let s=new URLSearchParams(window.location.search),u={category:s.get(`category`)??`all`,query:s.get(`q`)??``,sort:s.get(`sort`)??`featured`,saved:s.get(`saved`)===`1`};c.some(e=>e.id===u.category)||(u.category=`all`),n.value=u.query,r.value=u.sort;function d(){let e=new URLSearchParams;u.category!==`all`&&e.set(`category`,u.category),u.query&&e.set(`q`,u.query),u.sort!==`featured`&&e.set(`sort`,u.sort),u.saved&&e.set(`saved`,`1`);let t=e.toString();window.history.replaceState({},``,`${window.location.pathname}${t?`?${t}`:``}`)}function f(){let n=u.query.trim().toLowerCase(),r=new Set(k()),s=l.filter(e=>{let t=u.category===`all`||e.category===u.category,i=!u.saved||r.has(e.slug),a=!n||`${e.name} ${e.blurb} ${e.categoryLabel}`.toLowerCase().includes(n);return t&&i&&a});u.sort===`price-asc`&&s.sort((e,t)=>e.price-t.price),u.sort===`price-desc`&&s.sort((e,t)=>t.price-e.price),u.sort===`name`&&s.sort((e,t)=>e.name.localeCompare(t.name)),i.forEach(e=>e.setAttribute(`aria-pressed`,String(e.dataset.filter===u.category))),a.setAttribute(`aria-pressed`,String(u.saved)),o.textContent=String(r.size),t.textContent=u.saved?`${s.length} saved ${s.length===1?`item`:`items`}`:`${s.length} ${s.length===1?`item`:`items`} on the shelf`,s.length?e.innerHTML=s.map(z).join(``):u.saved?e.innerHTML=`<div class="empty-state" style="grid-column: 1 / -1">
           <h2>Nothing saved yet</h2>
           <p>Tap the heart on anything you like and it will wait for you here.</p>
           <button class="btn btn--ghost" type="button" data-clear-filters style="margin-top: 1rem">Browse everything</button>
@@ -434,7 +514,7 @@
           <h2>Nothing on this shelf</h2>
           <p>Try another word, or clear the filters and browse everything.</p>
           <button class="btn btn--ghost" type="button" data-clear-filters style="margin-top: 1rem">Clear filters</button>
-        </div>`,ve(e),ke(e),d()}i.forEach(e=>e.addEventListener(`click`,()=>{u.category=e.dataset.filter,f()})),a.addEventListener(`click`,()=>{u.saved=!u.saved,f()});let p;n.addEventListener(`input`,()=>{window.clearTimeout(p),p=window.setTimeout(()=>{u.query=n.value,f()},120)}),r.addEventListener(`change`,()=>{u.sort=r.value,f()}),e.addEventListener(`click`,e=>{e.target.closest(`[data-clear-filters]`)&&(u.category=`all`,u.query=``,u.saved=!1,n.value=``,f())});let m=A(()=>{if(!e.isConnected){m();return}o.textContent=String(he()),u.saved&&f()});f()}function q(){return`
+        </div>`,ve(e),ke(e),d()}i.forEach(e=>e.addEventListener(`click`,()=>{u.category=e.dataset.filter,f()})),a.addEventListener(`click`,()=>{u.saved=!u.saved,f()});let p;n.addEventListener(`input`,()=>{window.clearTimeout(p),p=window.setTimeout(()=>{u.query=n.value,f()},120)}),r.addEventListener(`change`,()=>{u.sort=r.value,f()}),e.addEventListener(`click`,e=>{e.target.closest(`[data-clear-filters]`)&&(u.category=`all`,u.query=``,u.saved=!1,n.value=``,f())});let m=A(()=>{if(!e.isConnected){m();return}o.textContent=String(he()),u.saved&&f()});f()}function J(){return`
   <div class="container">
     <div class="not-found">
       <p class="not-found__code" aria-hidden="true">404</p>
@@ -448,7 +528,7 @@
       <span class="not-found__paw" aria-hidden="true">${s.paw}</span>
     </div>
   </div>
-  `}function Ze(e){let t={"@context":`https://schema.org`,"@type":`Product`,name:e.name,description:e.description,image:`${F.url}${e.image}`,category:e.categoryLabel,offers:{"@type":`Offer`,price:e.price.toFixed(2),priceCurrency:`USD`,availability:`https://schema.org/InStock`,url:`${F.url}/shop/${e.slug}`}};return`<script type="application/ld+json">${JSON.stringify(t)}<\/script>`}function Qe(e){let t=d(e.slug);if(!t)return q();let n=l.filter(e=>e.category===t.category&&e.slug!==t.slug),r=(n.length?n:l.filter(e=>e.slug!==t.slug)).slice(0,3);return`
+  `}function Qe(e){let t={"@context":`https://schema.org`,"@type":`Product`,name:e.name,description:e.description,image:`${F.url}${e.image}`,category:e.categoryLabel,offers:{"@type":`Offer`,price:e.price.toFixed(2),priceCurrency:`USD`,availability:`https://schema.org/InStock`,url:`${F.url}/shop/${e.slug}`}};return`<script type="application/ld+json">${JSON.stringify(t)}<\/script>`}function $e(e){let t=d(e.slug);if(!t)return J();let n=l.filter(e=>e.category===t.category&&e.slug!==t.slug),r=(n.length?n:l.filter(e=>e.slug!==t.slug)).slice(0,3);return`
   <div class="container">
     <div class="product-shell">
       <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -511,7 +591,7 @@
             </details>
             <details>
               <summary>Pickup &amp; delivery<svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-              <p class="accordion__body">${t.service?`The clinic team confirms every appointment by email or phone. If you need a different time, just reply to the confirmation.`:`Pickup at the front desk is free. Local delivery is $4 and usually arrives the same day around Maplewood.`}</p>
+              <p class="accordion__body">${t.service?`The clinic team confirms every appointment by email or phone. If you need a different time, just reply to the confirmation.`:`Pickup at the front desk is free. Local delivery is $4 and usually arrives the same day around Maplewood. <a href="${p(`/delivery`)}" data-link>Read delivery &amp; returns</a>.`}</p>
             </details>
           </div>
         </div>
@@ -525,8 +605,8 @@
             <div class="shelf-grid">${r.map(z).join(``)}</div>
           </div>
         </section>`:``}
-  ${Ze(t)}
-  `}function $e(e){let t=d(e.slug);if(!t)return;let n=1,r=document.getElementById(`qty-value`);document.querySelector(`[data-qty-down]`)?.addEventListener(`click`,()=>{n=Math.max(1,n-1),r.textContent=n}),document.querySelector(`[data-qty-up]`)?.addEventListener(`click`,()=>{n=Math.min(99,n+1),r.textContent=n}),document.querySelector(`[data-add-to-cart-detail]`)?.addEventListener(`click`,()=>{b(t.slug,n),ce()})}function J(e,t){let n=Object.entries(t).map(([t,n])=>{let r=e.elements[t];return{name:t,input:r,error:document.getElementById(`${r?.id}-error`),validate:n}});function r(e){if(!e.input)return!0;let t=e.validate(e.input);return t?(e.input.setAttribute(`aria-invalid`,`true`),e.error&&(e.error.textContent=t),!1):(e.input.setAttribute(`aria-invalid`,`false`),e.error&&(e.error.textContent=``),!0)}return n.forEach(e=>{e.input&&(e.input.addEventListener(`blur`,()=>r(e)),e.input.addEventListener(`input`,()=>{e.input.getAttribute(`aria-invalid`)===`true`&&r(e)}),(e.input.type===`checkbox`||e.input.tagName===`SELECT`)&&e.input.addEventListener(`change`,()=>r(e)))}),{validateAll(){let e=n.map(r),t=n.find(e=>e.input?.getAttribute(`aria-invalid`)===`true`);return t&&t.input.focus(),e.every(Boolean)},reset(){n.forEach(e=>{e.input&&(e.input.setAttribute(`aria-invalid`,`false`),e.error&&(e.error.textContent=``))})}}}var et=e=>t=>t.value.trim()?``:e,Y=(e,t)=>n=>n.value.trim().length>=e?``:t,X=e=>t=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(t.value.trim())?``:e,Z=e=>t=>t.value?``:e,tt=e=>t=>{if(!t.value)return`Please choose a date.`;let n=new Date;return n.setHours(0,0,0,0),new Date(`${t.value}T00:00:00`)>=n?``:e},nt=e=>t=>t.checked?``:e,rt=K.flatMap(e=>e.services.map(t=>({name:t.name,group:e.title})));function it(){return`
+  ${Qe(t)}
+  `}function et(e){let t=d(e.slug);if(!t)return;let n=1,r=document.getElementById(`qty-value`);document.querySelector(`[data-qty-down]`)?.addEventListener(`click`,()=>{n=Math.max(1,n-1),r.textContent=n}),document.querySelector(`[data-qty-up]`)?.addEventListener(`click`,()=>{n=Math.min(99,n+1),r.textContent=n}),document.querySelector(`[data-add-to-cart-detail]`)?.addEventListener(`click`,()=>{b(t.slug,n),ce()})}function Y(e,t){let n=Object.entries(t).map(([t,n])=>{let r=e.elements[t];return{name:t,input:r,error:document.getElementById(`${r?.id}-error`),validate:n}});function r(e){if(!e.input)return!0;let t=e.validate(e.input);return t?(e.input.setAttribute(`aria-invalid`,`true`),e.error&&(e.error.textContent=t),!1):(e.input.setAttribute(`aria-invalid`,`false`),e.error&&(e.error.textContent=``),!0)}return n.forEach(e=>{e.input&&(e.input.addEventListener(`blur`,()=>r(e)),e.input.addEventListener(`input`,()=>{e.input.getAttribute(`aria-invalid`)===`true`&&r(e)}),(e.input.type===`checkbox`||e.input.tagName===`SELECT`)&&e.input.addEventListener(`change`,()=>r(e)))}),{validateAll(){let e=n.map(r),t=n.find(e=>e.input?.getAttribute(`aria-invalid`)===`true`);return t&&t.input.focus(),e.every(Boolean)},reset(){n.forEach(e=>{e.input&&(e.input.setAttribute(`aria-invalid`,`false`),e.error&&(e.error.textContent=``))})}}}var tt=e=>t=>t.value.trim()?``:e,X=(e,t)=>n=>n.value.trim().length>=e?``:t,nt=e=>t=>/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(t.value.trim())?``:e,Z=e=>t=>t.value?``:e,rt=e=>t=>{if(!t.value)return`Please choose a date.`;let n=new Date;return n.setHours(0,0,0,0),new Date(`${t.value}T00:00:00`)>=n?``:e},it=e=>t=>t.checked?``:e,at=q.flatMap(e=>e.services.map(t=>({name:t.name,group:e.title})));function ot(){return`
   ${L({title:`Book a visit`,lede:`Tell us a little about your pet and when suits you. We will confirm by email within one working day, and call you straight away if anything sounds urgent.`,crumbs:[{label:`Book a visit`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">A request, not a confirmed booking · We reply within one working day</p>`})}
 
   <div class="container">
@@ -585,7 +665,7 @@
                 <label for="service">What do you need?</label>
                 <select id="service" name="service" required aria-describedby="service-error">
                   <option value="">Select a service…</option>
-                  ${rt.map(e=>`<option value="${e.name}">${e.name} · ${e.group}</option>`).join(``)}
+                  ${at.map(e=>`<option value="${e.name}">${e.name} · ${e.group}</option>`).join(``)}
                   <option value="Not sure yet">Not sure yet</option>
                 </select>
                 <span id="service-error" class="field__error" aria-live="polite"></span>
@@ -627,7 +707,7 @@
       <aside class="appointment-aside">
         <div class="aside-card">
           <h2>Opening hours</h2>
-          ${je()}
+          ${V()}
         </div>
         <div class="aside-card">
           <h2>What to bring</h2>
@@ -645,14 +725,14 @@
       </aside>
     </div>
   </div>
-  `}function at(){let e=document.getElementById(`appointment-form`);if(!e)return;let t=document.getElementById(`date`);t.min=new Date().toISOString().split(`T`)[0];let n=J(e,{name:Y(2,`Please enter your name.`),email:X(`Please enter a valid email address.`),phone:Y(7,`Please enter a phone number we can reach you on.`),petName:et(`Please enter your pet's name.`),petType:Z(`Please choose what kind of pet we will be seeing.`),service:Z(`Please choose a service, or pick “Not sure yet”.`),date:tt(`Please choose today or a future date.`),slot:Z(`Please choose a time of day.`),consent:nt(`Please confirm that you understand this is a request.`)});e.addEventListener(`submit`,async t=>{if(t.preventDefault(),!n.validateAll())return;let r=e.querySelector(`[type="submit"]`);r.disabled=!0,r.textContent=`Sending…`;let i=Object.fromEntries(new FormData(e).entries()),a=await G({type:`appointment`,...i});if(a===`failed`){let e=document.getElementById(`appointment-status`);e.className=`form-status form-status--error`,e.textContent=`Something went wrong saving your request. Please call the clinic and we will book you in.`,r.disabled=!1,r.textContent=`Request appointment`;return}let o=document.getElementById(`appointment-form-wrap`),c=a===`queued`?`<p class="form-status form-status--pending">You are offline, so the request is saved on this device and will send automatically when you reconnect.</p>`:``;o.innerHTML=`<div class="success-panel" tabindex="-1">
+  `}function st(){let e=document.getElementById(`appointment-form`);if(!e)return;let t=document.getElementById(`date`);t.min=new Date().toISOString().split(`T`)[0];let n=Y(e,{name:X(2,`Please enter your name.`),email:nt(`Please enter a valid email address.`),phone:X(7,`Please enter a phone number we can reach you on.`),petName:tt(`Please enter your pet's name.`),petType:Z(`Please choose what kind of pet we will be seeing.`),service:Z(`Please choose a service, or pick “Not sure yet”.`),date:rt(`Please choose today or a future date.`),slot:Z(`Please choose a time of day.`),consent:it(`Please confirm that you understand this is a request.`)});e.addEventListener(`submit`,async t=>{if(t.preventDefault(),!n.validateAll())return;let r=e.querySelector(`[type="submit"]`);r.disabled=!0,r.textContent=`Sending…`;let i=Object.fromEntries(new FormData(e).entries()),a=await K({type:`appointment`,...i});if(a===`failed`){let e=document.getElementById(`appointment-status`);e.className=`form-status form-status--error`,e.textContent=`Something went wrong saving your request. Please call the clinic and we will book you in.`,r.disabled=!1,r.textContent=`Request appointment`;return}let o=document.getElementById(`appointment-form-wrap`),c=a===`queued`?`<p class="form-status form-status--pending">You are offline, so the request is saved on this device and will send automatically when you reconnect.</p>`:``;o.innerHTML=`<div class="success-panel" tabindex="-1">
       <div style="width:64px;height:64px;margin:0 auto 1rem;border-radius:50%;background:var(--success-soft);display:grid;place-items:center;color:var(--success)">${s.check}</div>
       <h2>Request received</h2>
       <p>Thanks, ${i.name.split(` `)[0]}. We have your request for ${i.petName} and will confirm by email within one working day.</p>
       ${c}
       <p>If ${i.petName} cannot wait, call <a href="${F.emergencyHref}">${F.emergency}</a>.</p>
       <a class="btn btn--primary" href="${p(`/`)}" data-link>Back to home</a>
-    </div>`,o.querySelector(`.success-panel`)?.focus()})}function ot(){return`
+    </div>`,o.querySelector(`.success-panel`)?.focus()})}function ct(){return`
   ${L({title:`The clinic on Willow Lane`,lede:`PawPals started in 2016 as one vet, one nurse and a very opinionated waiting-room cat. We still keep the same promise: honest advice, gentle hands and no rushed appointments.`,crumbs:[{label:`About`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Three clinicians · One in-house lab · A clinic cat named Miso</p>`})}
 
   <div class="container">
@@ -670,7 +750,7 @@
         </figure>
         <div class="about-note">
           <h2>Miso, front desk supervisor</h2>
-          <p>${Pe.bio}</p>
+          <p>${Ie.bio}</p>
           <p>He has been with us since 2021, weighs exactly one dental chew too many, and has never once apologised for the paperwork on his tail.</p>
         </div>
       </div>
@@ -704,13 +784,13 @@
         </div>
       </div>
       <div class="team-grid">
-        ${Ne.map(Ae).join(``)}
+        ${Fe.map(Ae).join(``)}
       </div>
     </div>
   </section>
 
-  ${V({title:`Come and meet us.`,text:`Bring your pet, your questions, and the treat they actually like.`})}
-  `}var st=`https://www.openstreetmap.org/search?query=Willow%20Lane%20Maplewood%20Oregon`;function ct(){return`
+  ${H({title:`Come and meet us.`,text:`Bring your pet, your questions, and the treat they actually like.`})}
+  `}var lt=`https://www.openstreetmap.org/search?query=Willow%20Lane%20Maplewood%20Oregon`;function ut(){return`
   ${L({title:`Come say hello`,lede:`Call, write or just stop by. A real person answers the phone during opening hours, and the emergency line is answered around the clock.`,crumbs:[{label:`Contact`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Step-free entrance · Two parking spaces · Space for large dogs</p>`})}
 
   <div class="container">
@@ -719,7 +799,7 @@
         <div class="contact-card">
           <h2>Find the clinic</h2>
           <p>${F.address.line1}<br />${F.address.line2}</p>
-          <p style="margin-top: 8px"><a href="${st}" target="_blank" rel="noopener">Get directions</a></p>
+          <p style="margin-top: 8px"><a href="${lt}" target="_blank" rel="noopener">Get directions</a></p>
         </div>
         <div class="contact-card">
           <h2>Call or write</h2>
@@ -729,11 +809,11 @@
         </div>
         <div class="contact-card">
           <h2>Opening hours</h2>
-          ${je()}
+          ${V()}
         </div>
         <figure class="map-card">
           <span class="map-card__pin" aria-hidden="true">${s.pin}</span>
-          <figcaption>48 Willow Lane · <a href="${st}" target="_blank" rel="noopener">Open map</a></figcaption>
+          <figcaption>48 Willow Lane · <a href="${lt}" target="_blank" rel="noopener">Open map</a></figcaption>
         </figure>
       </div>
 
@@ -775,18 +855,18 @@
       </div>
     </div>
   </div>
-  `}function lt(){let e=document.getElementById(`contact-form`);if(!e)return;let t=J(e,{name:Y(2,`Please enter your name.`),email:X(`Please enter a valid email address.`),subject:Z(`Please choose a topic.`),message:Y(10,`Please write at least a sentence so we can help.`)});e.addEventListener(`submit`,async n=>{if(n.preventDefault(),!t.validateAll())return;let r=e.querySelector(`[type="submit"]`);r.disabled=!0,r.textContent=`Sending…`;let i=Object.fromEntries(new FormData(e).entries()),a=await G({type:`contact`,...i}),o=document.getElementById(`contact-status`);a===`failed`?(o.className=`form-status form-status--error`,o.textContent=`Something went wrong sending your message. Please call the clinic and we will help from there.`):(o.className=`form-status form-status--success`,o.textContent=`Thanks, ${i.name.split(` `)[0]}. Your message is on its way and we will reply to ${i.email} soon.`,e.reset(),t.reset()),r.disabled=!1,r.textContent=`Send message`})}function ut(){let e={"@context":`https://schema.org`,"@type":`FAQPage`,mainEntity:U.flatMap(e=>e.faqs.map(e=>({"@type":`Question`,name:e.q,acceptedAnswer:{"@type":`Answer`,text:e.a}})))};return`<script type="application/ld+json">${JSON.stringify(e)}<\/script>`}function dt(){return`
+  `}function dt(){let e=document.getElementById(`contact-form`);if(!e)return;let t=Y(e,{name:X(2,`Please enter your name.`),email:nt(`Please enter a valid email address.`),subject:Z(`Please choose a topic.`),message:X(10,`Please write at least a sentence so we can help.`)});e.addEventListener(`submit`,async n=>{if(n.preventDefault(),!t.validateAll())return;let r=e.querySelector(`[type="submit"]`);r.disabled=!0,r.textContent=`Sending…`;let i=Object.fromEntries(new FormData(e).entries()),a=await K({type:`contact`,...i}),o=document.getElementById(`contact-status`);a===`failed`?(o.className=`form-status form-status--error`,o.textContent=`Something went wrong sending your message. Please call the clinic and we will help from there.`):(o.className=`form-status form-status--success`,o.textContent=`Thanks, ${i.name.split(` `)[0]}. Your message is on its way and we will reply to ${i.email} soon.`,e.reset(),t.reset()),r.disabled=!1,r.textContent=`Send message`})}function ft(){let e={"@context":`https://schema.org`,"@type":`FAQPage`,mainEntity:W.flatMap(e=>e.faqs.map(e=>({"@type":`Question`,name:e.q,acceptedAnswer:{"@type":`Answer`,text:e.a}})))};return`<script type="application/ld+json">${JSON.stringify(e)}<\/script>`}function pt(){return`
   ${L({title:`Good questions`,lede:`Everything pet owners ask us most, answered honestly. If yours is not here, the contact page is the fastest way to a real person.`,crumbs:[{label:`FAQ`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Appointments · Care · Shop &amp; payments</p>`})}
 
   <div class="container">
     <div class="faq-layout">
       <nav class="faq-nav" aria-label="FAQ sections">
         <h2>Jump to</h2>
-        ${U.map(e=>`<a href="#${e.id}">${e.title}</a>`).join(``)}
+        ${W.map(e=>`<a href="#${e.id}">${e.title}</a>`).join(``)}
       </nav>
 
       <div>
-        ${U.map(e=>`<section class="faq-group" id="${e.id}" aria-labelledby="${e.id}-title">
+        ${W.map(e=>`<section class="faq-group" id="${e.id}" aria-labelledby="${e.id}-title">
               <h2 id="${e.id}-title">${e.title}</h2>
               <div class="accordion">
                 ${e.faqs.map(e=>`<details>
@@ -799,16 +879,16 @@
     </div>
   </div>
 
-  ${V({title:`Still wondering?`,text:`Ask us directly. A real person reads every message.`})}
-  ${ut()}
-  `}var Q=4;function ft(){return`<div class="empty-state">
+  ${H({title:`Still wondering?`,text:`Ask us directly. A real person reads every message.`})}
+  ${ft()}
+  `}var Q=4;function mt(){return`<div class="empty-state">
     <h2>Your basket is empty</h2>
     <p>Add something from the shelf and it will show up here. Pickup at the front desk is free.</p>
     <a class="btn btn--primary" href="${p(`/shop`)}" data-link style="margin-top: 1rem">Browse the shop</a>
-  </div>`}function pt(){return v().map(e=>`<div class="order-line">
+  </div>`}function ht(){return v().map(e=>`<div class="order-line">
         <span>${e.product.name} × ${e.qty}</span>
         <span>${u(e.product.price*e.qty)}</span>
-      </div>`).join(``)}function mt(){let e=v();return e.length?`
+      </div>`).join(``)}function gt(){let e=v();return e.length?`
   ${L({title:`Checkout`,lede:`Pick up at the front desk for free, or have it delivered locally for ${u(Q)}. We will email you when your order is ready.`,crumbs:[{label:`Checkout`}]})}
 
   <div class="container">
@@ -893,7 +973,7 @@
 
         <aside class="order-summary">
           <h2>Order summary</h2>
-          <div data-summary-lines>${pt()}</div>
+          <div data-summary-lines>${ht()}</div>
           <div class="order-line"><span>Subtotal</span><span data-subtotal>${u(y())}</span></div>
           <div class="order-line"><span>Delivery</span><span data-delivery>Free</span></div>
           <div class="order-total"><span>Total</span><span data-total>${u(y())}</span></div>
@@ -902,13 +982,13 @@
     </div>
   </div>
   `:`${L({title:`Checkout`,lede:`Pick up at the front desk for free, or have it delivered locally for $4.`,crumbs:[{label:`Checkout`}]})}
-    <div class="container" style="padding-top: 24px">${ft()}</div>`}function ht(){let e=document.getElementById(`checkout-form`);if(!e)return;let t=document.getElementById(`checkout-wrap`),n=document.querySelector(`[data-address-field]`),r=document.getElementById(`checkout-address`);function i(){return e.querySelector(`input[name="fulfilment"]:checked`)?.value===`delivery`}function a(){let e=v();if(!e.length){Be();return}let t=y(),n=i()?Q:0;document.querySelector(`[data-summary-lines]`).innerHTML=pt(),document.querySelector(`[data-subtotal]`).textContent=u(t),document.querySelector(`[data-delivery]`).textContent=n?u(n):`Free`,document.querySelector(`[data-total]`).textContent=u(t+n),e.forEach(e=>{let t=document.querySelector(`tr[data-line="${e.slug}"]`);t&&(t.querySelector(`output`).textContent=e.qty,t.querySelector(`[data-line-total]`).textContent=u(e.product.price*e.qty))})}t.addEventListener(`click`,e=>{let t=e.target.closest(`[data-checkout-qty]`);if(t){let e=t.closest(`tr[data-line]`),n=v().find(t=>t.slug===e.dataset.line);n&&x(n.slug,n.qty+Number(t.dataset.delta)),a();return}let n=e.target.closest(`[data-checkout-remove]`);if(n){let e=n.closest(`tr[data-line]`);S(e.dataset.line),e.remove(),a()}}),e.querySelectorAll(`input[name="fulfilment"]`).forEach(e=>e.addEventListener(`change`,()=>{let e=i();n.hidden=!e,r.required=e,a()}));let o=J(e,{name:Y(2,`Please enter your name.`),email:X(`Please enter a valid email address.`),phone:Y(7,`Please enter a phone number.`),terms:nt(`Please agree to the terms to place your order.`)});e.addEventListener(`submit`,async n=>{if(n.preventDefault(),i()&&r.value.trim().length<8){r.setAttribute(`aria-invalid`,`true`),document.getElementById(`checkout-address-error`).textContent=`Please enter a delivery address.`,r.focus();return}if(!o.validateAll())return;let a=e.querySelector(`[type="submit"]`);a.disabled=!0,a.textContent=`Placing order…`;let c=Object.fromEntries(new FormData(e).entries()),l=v().map(e=>({name:e.product.name,qty:e.qty,price:e.product.price})),u=i()?Q:0,d=`PP-${Math.random().toString(36).slice(2,7).toUpperCase()}`;if(await G({type:`order`,orderNumber:d,items:l,total:y()+u,...c})===`failed`){a.disabled=!1,a.textContent=`Place order`;let e=document.createElement(`p`);e.className=`form-status form-status--error`,e.textContent=`Something went wrong placing your order. Please call the clinic and we will take it from there.`,a.before(e);return}ie(),t.innerHTML=`<div class="success-panel" tabindex="-1">
+    <div class="container" style="padding-top: 24px">${mt()}</div>`}function _t(){let e=document.getElementById(`checkout-form`);if(!e)return;let t=document.getElementById(`checkout-wrap`),n=document.querySelector(`[data-address-field]`),r=document.getElementById(`checkout-address`);function i(){return e.querySelector(`input[name="fulfilment"]:checked`)?.value===`delivery`}function a(){let e=v();if(!e.length){He();return}let t=y(),n=i()?Q:0;document.querySelector(`[data-summary-lines]`).innerHTML=ht(),document.querySelector(`[data-subtotal]`).textContent=u(t),document.querySelector(`[data-delivery]`).textContent=n?u(n):`Free`,document.querySelector(`[data-total]`).textContent=u(t+n),e.forEach(e=>{let t=document.querySelector(`tr[data-line="${e.slug}"]`);t&&(t.querySelector(`output`).textContent=e.qty,t.querySelector(`[data-line-total]`).textContent=u(e.product.price*e.qty))})}t.addEventListener(`click`,e=>{let t=e.target.closest(`[data-checkout-qty]`);if(t){let e=t.closest(`tr[data-line]`),n=v().find(t=>t.slug===e.dataset.line);n&&x(n.slug,n.qty+Number(t.dataset.delta)),a();return}let n=e.target.closest(`[data-checkout-remove]`);if(n){let e=n.closest(`tr[data-line]`);S(e.dataset.line),e.remove(),a()}}),e.querySelectorAll(`input[name="fulfilment"]`).forEach(e=>e.addEventListener(`change`,()=>{let e=i();n.hidden=!e,r.required=e,a()}));let o=Y(e,{name:X(2,`Please enter your name.`),email:nt(`Please enter a valid email address.`),phone:X(7,`Please enter a phone number.`),terms:it(`Please agree to the terms to place your order.`)});e.addEventListener(`submit`,async n=>{if(n.preventDefault(),i()&&r.value.trim().length<8){r.setAttribute(`aria-invalid`,`true`),document.getElementById(`checkout-address-error`).textContent=`Please enter a delivery address.`,r.focus();return}if(!o.validateAll())return;let a=e.querySelector(`[type="submit"]`);a.disabled=!0,a.textContent=`Placing order…`;let c=Object.fromEntries(new FormData(e).entries()),l=v().map(e=>({name:e.product.name,qty:e.qty,price:e.product.price})),u=i()?Q:0,d=`PP-${Math.random().toString(36).slice(2,7).toUpperCase()}`;if(await K({type:`order`,orderNumber:d,items:l,total:y()+u,...c})===`failed`){a.disabled=!1,a.textContent=`Place order`;let e=document.createElement(`p`);e.className=`form-status form-status--error`,e.textContent=`Something went wrong placing your order. Please call the clinic and we will take it from there.`,a.before(e);return}ie(),t.innerHTML=`<div class="success-panel" tabindex="-1">
       <div style="width:64px;height:64px;margin:0 auto 1rem;border-radius:50%;background:var(--success-soft);display:grid;place-items:center;color:var(--success)">${s.check}</div>
       <h2>Order placed</h2>
       <p>Order <strong>${d}</strong> is in. We will email ${c.email} when it is ready for ${c.fulfilment===`delivery`?`delivery`:`pickup`}.</p>
       <p>Questions? Call the clinic and quote your order number.</p>
       <a class="btn btn--primary" href="${p(`/shop`)}" data-link>Back to the shop</a>
-    </div>`,document.querySelector(`.success-panel`)?.focus()})}function gt(){return`
+    </div>`,document.querySelector(`.success-panel`)?.focus()})}function vt(){return`
   ${L({title:`Privacy policy`,lede:`This website is deliberately simple. Here is what it stores on your device, what we receive when you contact us, and what we do with it.`,crumbs:[{label:`Privacy`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Last updated: December 2026</p>`})}
 
   <div class="container">
@@ -941,7 +1021,7 @@
       </div>
     </div>
   </div>
-  `}function _t(){return`
+  `}function yt(){return`
   ${L({title:`Terms of use`,lede:`Appointments, shop orders, payments and the fine print — written in the same plain language we use at the front desk.`,crumbs:[{label:`Terms`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Last updated: December 2026</p>`})}
 
   <div class="container">
@@ -976,7 +1056,7 @@
       </div>
     </div>
   </div>
-  `}var vt=[{num:`01`,title:`Complete multi-page site`,text:`Home, shop, product detail, services, appointment, membership, journal, journal articles, basket, checkout, saved items, about, contact, FAQ, legal and a real 404 — all designed and connected.`},{num:`02`,title:`Commerce that works`,text:`URL-addressable filters, search and sort, a wishlist drawer and page, a basket drawer and page, quantity controls, 16 products and a validated checkout flow.`},{num:`03`,title:`Built to be found`,text:`Prerendered HTML, per-page metadata, canonical URLs, Open Graph cards, structured data, sitemap and robots.txt.`},{num:`04`,title:`Fast, accessible, offline`,text:`Semantic HTML, WCAG-minded contrast and focus states, reduced-motion support and a service worker that keeps visited pages available.`}];function yt(){let e={"@context":`https://schema.org`,"@type":`SoftwareSourceCode`,name:`PawPals Pet Clinic — free website template`,description:`A free, open-source multipage pet clinic and shop website template built with Vite, vanilla JavaScript and PWA.`,codeRepository:F.repo,url:`${F.url}/template`,programmingLanguage:[`JavaScript`,`CSS`,`HTML`],license:`https://opensource.org/license/mit`,author:{"@type":`Person`,name:F.author.name,url:F.author.url},offers:{"@type":`Offer`,price:`0`,priceCurrency:`USD`,availability:`https://schema.org/InStock`}};return`<script type="application/ld+json">${JSON.stringify(e)}<\/script>`}function bt(){return`
+  `}var bt=[{num:`01`,title:`Complete multi-page site`,text:`Home, shop, product detail, services, collections, plan your visit, grooming, delivery, gift cards, appointment, membership, journal, journal articles, basket, checkout, saved items, about, contact, FAQ, legal and a real 404 — all designed and connected.`},{num:`02`,title:`Commerce that works`,text:`URL-addressable filters, search and sort, a wishlist drawer and page, a basket drawer and page, quantity controls, 16 products and a validated checkout flow.`},{num:`03`,title:`Built to be found`,text:`Prerendered HTML, per-page metadata, canonical URLs, Open Graph cards, structured data, sitemap and robots.txt.`},{num:`04`,title:`Fast, accessible, offline`,text:`Semantic HTML, WCAG-minded contrast and focus states, reduced-motion support and a service worker that keeps visited pages available.`}];function xt(){let e={"@context":`https://schema.org`,"@type":`SoftwareSourceCode`,name:`PawPals Pet Clinic — free website template`,description:`A free, open-source multipage pet clinic and shop website template built with Vite, vanilla JavaScript and PWA.`,codeRepository:F.repo,url:`${F.url}/template`,programmingLanguage:[`JavaScript`,`CSS`,`HTML`],license:`https://opensource.org/license/mit`,author:{"@type":`Person`,name:F.author.name,url:F.author.url},offers:{"@type":`Offer`,price:`0`,priceCurrency:`USD`,availability:`https://schema.org/InStock`}};return`<script type="application/ld+json">${JSON.stringify(e)}<\/script>`}function St(){return`
   ${L({title:`Free website template`,lede:`PawPals is a complete, open-source multipage website template for a pet clinic or pet shop. Download the source, change the brand and ship it — or tell me what you need and I will build the custom version for you.`,crumbs:[{label:`Template`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">MIT licensed · Vite + vanilla JS · No framework</p>`})}
 
   <div class="container">
@@ -988,7 +1068,7 @@
         <h2>Take the whole site. Make it yours.</h2>
         <p>This is not a screenshot or a one-page starter. It is the full project behind the live PawPals demo: the design system, the shop, the basket, the booking form, the content, the prerender step and the PWA setup.</p>
         <ul class="template-list">
-          <li>${s.check} 30+ routes, fully designed and linked</li>
+          <li>${s.check} 40+ routes, fully designed and linked</li>
           <li>${s.check} Local-first basket, wishlist, care plan and form queue</li>
           <li>${s.check} SEO metadata, sitemap, robots.txt and structured data</li>
           <li>${s.check} Deployed with GitHub Pages, ready to fork</li>
@@ -1004,7 +1084,7 @@
     <section class="section">
       ${R({title:`What is included`,subtitle:`A real project, not a mockup. Every page and flow is implemented.`})}
       <div class="template-features">
-        ${vt.map(e=>`<article class="template-feature">
+        ${bt.map(e=>`<article class="template-feature">
               <span class="template-feature__num" aria-hidden="true">${e.num}</span>
               <h3>${e.title}</h3>
               <p>${e.text}</p>
@@ -1043,8 +1123,8 @@
       </div>
     </section>
   </div>
-  ${yt()}
-  `}var xt=[{name:`Essential`,price:18,summary:`The yearly basics, with a familiar face on call.`,features:[`One wellness exam a year`,`Vaccine and parasite reminders`,`Nurse line during opening hours`,`5% off the shop`]},{name:`Complete`,price:32,featured:!0,summary:`The one most families choose for everyday care.`,features:[`Two wellness exams a year`,`Core vaccines included`,`Annual dental check`,`10% off the shop & grooming`,`Priority booking`]},{name:`Senior`,price:45,summary:`More time and more checks for the older companion.`,features:[`Two wellness exams a year`,`Annual senior bloodwork`,`Dental check and home plan`,`15% off the shop`,`Quality-of-life review`]}];function St(e){return`<article class="plan-option${e.featured?` plan-option--featured`:``}">
+  ${xt()}
+  `}var Ct=[{name:`Essential`,price:18,summary:`The yearly basics, with a familiar face on call.`,features:[`One wellness exam a year`,`Vaccine and parasite reminders`,`Nurse line during opening hours`,`5% off the shop`]},{name:`Complete`,price:32,featured:!0,summary:`The one most families choose for everyday care.`,features:[`Two wellness exams a year`,`Core vaccines included`,`Annual dental check`,`10% off the shop & grooming`,`Priority booking`]},{name:`Senior`,price:45,summary:`More time and more checks for the older companion.`,features:[`Two wellness exams a year`,`Annual senior bloodwork`,`Dental check and home plan`,`15% off the shop`,`Quality-of-life review`]}];function wt(e){return`<article class="plan-option${e.featured?` plan-option--featured`:``}">
     ${e.featured?`<span class="tag tag--sage">Most popular</span>`:`<span class="plan-option__spacer" aria-hidden="true"></span>`}
     <h3>${e.name}</h3>
     <p class="plan-option__price"><strong>$${e.price}</strong><span>/ month</span></p>
@@ -1053,7 +1133,7 @@
       ${e.features.map(e=>`<li>${s.check}<span>${e}</span></li>`).join(``)}
     </ul>
     <a class="btn ${e.featured?`btn--primary`:`btn--ghost`}" href="${p(`/appointment`)}" data-link>Ask about ${e.name}</a>
-  </article>`}function Ct(){return`
+  </article>`}function Tt(){return`
   ${L({title:`The PawPals care plan`,lede:`A calmer way to pay for the routine care: one monthly plan for the exams, vaccines and small questions in between. No spreadsheets, no surprises at the desk.`,crumbs:[{label:`Care plan`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Illustrative demo plans · Cancel with 30 days’ notice</p>`})}
 
   <div class="container">
@@ -1091,7 +1171,7 @@
     <section class="section">
       ${R({title:`Choose a plan`,subtitle:`Illustrative demo pricing. A real clinic can tailor every plan to its own services.`,id:`plans`})}
       <div class="plan-grid">
-        ${xt.map(St).join(``)}
+        ${Ct.map(wt).join(``)}
       </div>
       <p class="plan-note">All plans are billed monthly. Unused visits do not roll over. The plan covers routine care, not emergencies or procedures; those are quoted before treatment as usual.</p>
     </section>
@@ -1120,8 +1200,8 @@
     </section>
   </div>
 
-  ${V({title:`Not sure which plan fits?`,text:`Tell us about your pet and we will point you to the simplest option — or tell you that a plan is not worth it.`,primaryHref:`/contact`,primaryLabel:`Ask the clinic`})}
-  `}function wt(e){let t={"@context":`https://schema.org`,"@type":`Article`,headline:e.title,description:e.excerpt,datePublished:e.dateISO,dateModified:e.dateISO,author:{"@type":`Person`,name:e.author},publisher:{"@type":`Organization`,name:F.legalName,logo:{"@type":`ImageObject`,url:`${F.url}/icon-192.png`}},image:`${F.url}/og-pawpals.png`,mainEntityOfPage:`${F.url}/journal/${e.slug}`};return`<script type="application/ld+json">${JSON.stringify(t)}<\/script>`}function Tt(){let[e,...t]=H;return`
+  ${H({title:`Not sure which plan fits?`,text:`Tell us about your pet and we will point you to the simplest option — or tell you that a plan is not worth it.`,primaryHref:`/contact`,primaryLabel:`Ask the clinic`})}
+  `}function Et(e){let t={"@context":`https://schema.org`,"@type":`Article`,headline:e.title,description:e.excerpt,datePublished:e.dateISO,dateModified:e.dateISO,author:{"@type":`Person`,name:e.author},publisher:{"@type":`Organization`,name:F.legalName,logo:{"@type":`ImageObject`,url:`${F.url}/icon-192.png`}},image:`${F.url}/og-pawpals.png`,mainEntityOfPage:`${F.url}/journal/${e.slug}`};return`<script type="application/ld+json">${JSON.stringify(t)}<\/script>`}function Dt(){let[e,...t]=U;return`
   ${L({title:`The care journal`,lede:`Practical notes from the clinic team: what to look for, what to skip and how to make the everyday care feel a little easier.`,crumbs:[{label:`Journal`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">General information, not veterinary advice.</p>`})}
 
   <div class="container">
@@ -1143,8 +1223,8 @@
     </div>
   </div>
 
-  ${V({title:`A question the journal did not answer?`,text:`Send it to the clinic. A real person reads every message, and the fastest answer is often a short visit.`,primaryHref:`/appointment`,primaryLabel:`Book a visit`})}
-  `}function Et(e){let t=Me(e.slug);if(!t)return q();let n=H.filter(e=>e.slug!==t.slug).slice(0,2);return`
+  ${H({title:`A question the journal did not answer?`,text:`Send it to the clinic. A real person reads every message, and the fastest answer is often a short visit.`,primaryHref:`/appointment`,primaryLabel:`Book a visit`})}
+  `}function Ot(e){let t=Pe(e.slug);if(!t)return J();let n=U.filter(e=>e.slug!==t.slug).slice(0,2);return`
   ${L({title:t.title,lede:t.excerpt,crumbs:[{label:`Journal`,href:`/journal`},{label:t.title}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">By ${t.author} · ${t.date} · ${t.readTime}</p>`,variant:`article`})}
 
   <div class="container">
@@ -1190,28 +1270,28 @@
       </div>
     </div>
   </section>
-  ${wt(t)}
-  `}function Dt(){return`<div class="empty-state wishlist-empty">
+  ${Et(t)}
+  `}function kt(){return`<div class="empty-state wishlist-empty">
     ${s.heart}
     <h2>Nothing saved yet</h2>
     <p>Tap the heart on anything you like and it will wait for you here. Saved items live on this device.</p>
     <a class="btn btn--primary" href="${p(`/shop`)}" data-link>Browse the shop</a>
-  </div>`}function Ot(){return`
+  </div>`}function At(){return`
   ${L({title:`Saved items`,lede:`The things you have put aside for later. Saved on this device, ready when you are — no account needed.`,crumbs:[{label:`Saved items`}],aside:`<div id="wishlist-actions" class="wishlist-intro-actions"></div>`})}
 
   <div class="container">
     <div id="wishlist-page">
-      ${Dt()}
+      ${kt()}
     </div>
   </div>
-  `}function kt(){let e=document.getElementById(`wishlist-page`),t=document.getElementById(`wishlist-actions`);if(!e)return;function n(){let n=k().map(d).filter(Boolean);if(!n.length){e.innerHTML=Dt(),t.innerHTML=`<p class="wishlist-hint">Tap a heart on any product to start a list.</p>`;return}t.innerHTML=`
+  `}function jt(){let e=document.getElementById(`wishlist-page`),t=document.getElementById(`wishlist-actions`);if(!e)return;function n(){let n=k().map(d).filter(Boolean);if(!n.length){e.innerHTML=kt(),t.innerHTML=`<p class="wishlist-hint">Tap a heart on any product to start a list.</p>`;return}t.innerHTML=`
       <button class="btn btn--primary" type="button" data-wishlist-add-all>Add all to basket</button>
       <button class="btn btn--ghost" type="button" data-wishlist-clear>Clear saved</button>`,e.innerHTML=`<p class="shop-count">${n.length} saved ${n.length===1?`item`:`items`}</p>
-      <div class="product-grid">${n.map(z).join(``)}</div>`,ve(e)}e.addEventListener(`click`,e=>{if(e.target.closest(`[data-wishlist-add-all]`)){k().map(d).filter(Boolean).forEach(e=>b(e.slug,1)),r(`Saved items added to your basket`);return}e.target.closest(`[data-wishlist-clear]`)&&(ge(),r(`Saved list cleared`))});let i=A(()=>{if(!e.isConnected){i();return}n()});n()}function At(){return`<div class="empty-state">
+      <div class="product-grid">${n.map(z).join(``)}</div>`,ve(e)}e.addEventListener(`click`,e=>{if(e.target.closest(`[data-wishlist-add-all]`)){k().map(d).filter(Boolean).forEach(e=>b(e.slug,1)),r(`Saved items added to your basket`);return}e.target.closest(`[data-wishlist-clear]`)&&(ge(),r(`Saved list cleared`))});let i=A(()=>{if(!e.isConnected){i();return}n()});n()}function Mt(){return`<div class="empty-state">
     <h2>Your basket is empty</h2>
     <p>Add something from the shelf and it will show up here. Pickup at the front desk is free.</p>
     <a class="btn btn--primary" href="${p(`/shop`)}" data-link style="margin-top: 1rem">Browse the shop</a>
-  </div>`}function jt(e){return`<div class="cart-page-line" data-cart-page-line="${e.slug}">
+  </div>`}function Nt(e){return`<div class="cart-page-line" data-cart-page-line="${e.slug}">
     <a class="cart-page-line__media" href="${p(`/shop/${e.slug}`)}" data-link aria-label="View ${e.product.name}">
       <img src="${p(e.product.image)}" alt="" width="180" height="180" loading="lazy" />
     </a>
@@ -1229,7 +1309,7 @@
     </div>
     <span class="cart-page-line__total" data-cart-line-total>${u(e.product.price*e.qty)}</span>
     <button class="cart-line__remove" type="button" data-cart-page-remove>Remove</button>
-  </div>`}function Mt(){let e=v(),t=L({title:`Your basket`,lede:`A last look before checkout. Pickup at the front desk is free; local delivery is $4 and is chosen at checkout.`,crumbs:[{label:`Basket`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Saved on this device · No account needed</p>`});if(!e.length)return`${t}<div class="container" style="padding-top: 24px">${At()}</div>`;let n=e.reduce((e,t)=>e+t.product.price*t.qty,0);return`${t}
+  </div>`}function Pt(){let e=v(),t=L({title:`Your basket`,lede:`A last look before checkout. Pickup at the front desk is free; local delivery is $4 and is chosen at checkout.`,crumbs:[{label:`Basket`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Saved on this device · No account needed</p>`});if(!e.length)return`${t}<div class="container" style="padding-top: 24px">${Mt()}</div>`;let n=e.reduce((e,t)=>e+t.product.price*t.qty,0);return`${t}
   <div class="container">
     <div class="cart-page-layout">
       <div class="cart-page-main">
@@ -1238,7 +1318,7 @@
           <a class="section-head__link" href="${p(`/shop`)}" data-link>Continue shopping ${s.arrowRight}</a>
         </div>
         <div class="cart-page-lines" id="cart-page-lines">
-          ${e.map(jt).join(``)}
+          ${e.map(Nt).join(``)}
         </div>
       </div>
 
@@ -1251,4 +1331,267 @@
         <p class="field__hint">Pickup is free. Local delivery is $4 and is selected at checkout.</p>
       </aside>
     </div>
-  </div>`}function Nt(){let e=document.querySelector(`.cart-page-layout`),t=document.getElementById(`cart-page-lines`);if(!e||!t)return;function n(){let n=v();if(!n.length){Be();return}t.innerHTML=n.map(jt).join(``);let r=n.reduce((e,t)=>e+t.product.price*t.qty,0);e.querySelector(`[data-cart-subtotal]`).textContent=u(r),e.querySelector(`[data-cart-total]`).textContent=u(r),e.querySelector(`.cart-page-head h2`).textContent=`${n.length} ${n.length===1?`item`:`items`} in your basket`}e.addEventListener(`click`,e=>{let t=e.target.closest(`[data-cart-page-qty]`);if(t){let e=t.closest(`[data-cart-page-line]`),n=v().find(t=>t.slug===e.dataset.cartPageLine);n&&x(n.slug,n.qty+Number(t.dataset.delta));return}let n=e.target.closest(`[data-cart-page-remove]`);n&&S(n.closest(`[data-cart-page-line]`).dataset.cartPageLine)});let r=te(()=>{if(!e.isConnected){r();return}n()})}var Pt=[{path:`/`,view:Ke,mount:qe,meta:{title:`Free pet clinic & shop website template`,description:`Free, open-source multipage pet clinic & shop website template built with Vite, vanilla JavaScript and PWA. Live demo, source download and custom development.`}},{path:`/services`,view:Je,meta:{title:`Services`,description:`Wellness exams, vaccinations, dental care, surgery, grooming and urgent care under one roof.`}},{path:`/shop`,view:Ye,mount:Xe,meta:{title:`Shop`,description:`A curated shelf of 16 beds, bowls, toys, food, grooming, walk gear and daily care, chosen by the PawPals clinic team.`}},{path:`/shop/:slug`,view:Qe,mount:$e,meta:e=>{let t=d(e.slug);return t?{title:t.name,description:t.blurb}:{title:`Product not found`,description:`That product is no longer on the shelf.`,noindex:!0}}},{path:`/cart`,view:Mt,mount:Nt,meta:{title:`Your basket`,description:`A last look at your PawPals basket before checkout.`,noindex:!0}},{path:`/wishlist`,view:Ot,mount:kt,meta:{title:`Saved items`,description:`The PawPals products you have saved on this device.`,noindex:!0}},{path:`/membership`,view:Ct,meta:{title:`The PawPals care plan`,description:`A monthly care plan for routine exams, vaccines, dental checks and everyday advice from the PawPals clinic team.`}},{path:`/journal`,view:Tt,meta:{title:`The care journal`,description:`Practical pet-care notes from the PawPals clinic team: first visits, dental care, calmer appointments and everyday prevention.`}},{path:`/journal/:slug`,view:Et,meta:e=>{let t=Me(e.slug);return t?{title:t.title,description:t.excerpt}:{title:`Journal note not found`,description:`That note is not in the journal.`,noindex:!0}}},{path:`/appointment`,view:it,mount:at,meta:{title:`Book a visit`,description:`Request an appointment at PawPals in under a minute. Choose a service, a date and a time that suits you.`}},{path:`/about`,view:ot,meta:{title:`About the clinic`,description:`The people, values and clinic cat behind PawPals Pet Clinic on Willow Lane.`}},{path:`/contact`,view:ct,mount:lt,meta:{title:`Contact & hours`,description:`Find PawPals on Willow Lane: address, opening hours, phone, emergency line and a contact form.`}},{path:`/faq`,view:dt,meta:{title:`Good questions`,description:`Answers to the questions pet owners ask most about visiting, care and the shop.`}},{path:`/checkout`,view:mt,mount:ht,meta:{title:`Checkout`,description:`Review your basket and place a pickup or delivery order.`,noindex:!0}},{path:`/privacy`,view:gt,meta:{title:`Privacy policy`,description:`What this website stores, and how PawPals handles your details.`}},{path:`/terms`,view:_t,meta:{title:`Terms of use`,description:`Appointments, shop orders, payments and the fine print for PawPals Pet Clinic.`}},{path:`/template`,view:bt,meta:{title:`Free website template download`,description:`Download PawPals, a free open-source multipage pet clinic and shop website template built with Vite, vanilla JavaScript and PWA. Hire Jawad Iftikhar for a custom build.`}},{path:`*`,view:q,meta:{title:`Page not found`,description:`That page wandered off. Head back home or browse the clinic.`,noindex:!0}}];function Ft(e){for(let t of Pt){if(t.path===`*`)continue;let n=t.path.split(`/`).filter(Boolean),r=e.split(`/`).filter(Boolean);if(n.length!==r.length)continue;let i={},a=!0;for(let e=0;e<n.length;e+=1){let t=n[e];if(t.startsWith(`:`))i[t.slice(1)]=decodeURIComponent(r[e]);else if(t!==r[e]){a=!1;break}}if(a)return{route:t,params:i}}return{route:Pt.find(e=>e.path===`*`),params:{}}}var It=`/PawPals/`;function Lt(e){let t=e,n=It.replace(/\/$/,``);return n&&t.startsWith(n)&&(t=t.slice(n.length)||`/`),t=t.replace(/\/+$/,``),t||`/`}function Rt(e){let t=It.replace(/\/$/,``);return e===`/`?`${t}/`:`${t}${e}`}function zt(e){document.querySelectorAll(`[data-link]`).forEach(t=>{if(t.closest(`.breadcrumb`))return;let n=new URL(t.href,window.location.origin),r=Lt(n.pathname),i;i=n.search?e===r&&window.location.search===n.search:r===`/`?e===`/`:e===r||e.startsWith(`${r}/`),i?t.setAttribute(`aria-current`,`page`):t.removeAttribute(`aria-current`)})}var Bt=!0;function $({scroll:e=!1}={}){let t=document.querySelector(`#app`);if(!t)return;let n=Lt(window.location.pathname),{route:r,params:i}=Ft(n);if(r){if(t.innerHTML=r.view(i),De({...typeof r.meta==`function`?r.meta(i):r.meta,path:n}),zt(n),r.mount&&r.mount(i),ke(t),document.dispatchEvent(new CustomEvent(`route:rendered`,{detail:{path:n,params:i}})),e){let e=window.matchMedia(`(prefers-reduced-motion: reduce)`).matches;window.scrollTo({top:0,behavior:e?`auto`:`instant`})}if(!Bt){let e=t.querySelector(`h1`);e&&(e.setAttribute(`tabindex`,`-1`),e.focus({preventScroll:!0}))}Bt=!1}}function Vt(e){let t=Rt(e);t!==window.location.pathname&&(window.history.pushState({},``,t),$({scroll:!0}))}function Ht(){document.addEventListener(`click`,e=>{let t=e.target.closest(`a[data-link]`);t&&(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0||t.target!==`_blank`&&(e.preventDefault(),Vt(Lt(new URL(t.href,window.location.origin).pathname))))})}function Ut(){Ht(),window.addEventListener(`popstate`,()=>$()),window.addEventListener(`app:navigate`,e=>Vt(e.detail)),window.addEventListener(`app:refresh`,()=>$()),$()}e(),ue(),ye(),Te(),Ee(),a(),Ut();
+  </div>`}function Ft(){let e=document.querySelector(`.cart-page-layout`),t=document.getElementById(`cart-page-lines`);if(!e||!t)return;function n(){let n=v();if(!n.length){He();return}t.innerHTML=n.map(Nt).join(``);let r=n.reduce((e,t)=>e+t.product.price*t.qty,0);e.querySelector(`[data-cart-subtotal]`).textContent=u(r),e.querySelector(`[data-cart-total]`).textContent=u(r),e.querySelector(`.cart-page-head h2`).textContent=`${n.length} ${n.length===1?`item`:`items`} in your basket`}e.addEventListener(`click`,e=>{let t=e.target.closest(`[data-cart-page-qty]`);if(t){let e=t.closest(`[data-cart-page-line]`),n=v().find(t=>t.slug===e.dataset.cartPageLine);n&&x(n.slug,n.qty+Number(t.dataset.delta));return}let n=e.target.closest(`[data-cart-page-remove]`);n&&S(n.closest(`[data-cart-page-line]`).dataset.cartPageLine)});let r=te(()=>{if(!e.isConnected){r();return}n()})}var It=[[`Food & treats`,`food`],[`Toys`,`toys`],[`Home & comfort`,`home`],[`Grooming`,`grooming`],[`Walk & travel`,`walk`],[`Health & care`,`care`]];function Lt(){return`
+  ${L({title:`Collections`,lede:`Shop by the way your pet lives: the soft corners, the long walks, the toys that survive and the small daily rituals. Four edits, one considered shelf.`,crumbs:[{label:`Collections`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">16 essentials · Chosen by the clinic team</p>`})}
+
+  <div class="container">
+    <div class="collection-feature">
+      <div class="collection-feature__media">
+        <img src="${p(`/products/carrier.webp`)}" alt="Cream canvas PawPals pet carrier with leather handles" width="900" height="900" fetchpriority="high" decoding="async" />
+        <span class="collection-feature__tag">Start here</span>
+      </div>
+      <div class="collection-feature__copy">
+        <span class="care-band__kicker">Dogs &amp; cats</span>
+        <h2>Everything for the everyday.</h2>
+        <p>Beds, bowls, walk gear and the small things that make a day easier. Every item is chosen by the people who will use it, not by a catalogue.</p>
+        <div class="collection-feature__actions">
+          <a class="btn btn--primary" href="${p(`/shop`)}" data-link>Shop everything</a>
+          <a class="btn btn--ghost" href="${p(`/template`)}" data-link>About the template</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="section">
+      ${R({title:`Shop by collection`,subtitle:`A smaller, more useful way to browse.`})}
+      <div class="collection-grid collection-grid--large">
+        ${Ne.map(je).join(``)}
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="section-head">
+        <div class="section-head__copy">
+          <h2>Shop by category</h2>
+          <p class="section-head__sub">In a hurry? Go straight to the shelf you need.</p>
+        </div>
+      </div>
+      <div class="collection-categories">
+        ${It.map(([e,t])=>`<a class="pill" href="${p(`/shop?category=${t}`)}" data-link>${e}</a>`).join(``)}
+      </div>
+    </section>
+
+    <div class="collection-promo">
+      <div>
+        <span class="care-band__kicker">A little care, wrapped up</span>
+        <h2>Gift cards for the pet people.</h2>
+        <p>For a new puppy, a helpful cat sitter or the neighbour who always has a spare treat. Choose an amount and ask at the front desk.</p>
+      </div>
+      <a class="btn btn--primary" href="${p(`/gift-cards`)}" data-link>Explore gift cards ${s.arrow}</a>
+    </div>
+  </div>
+
+  ${H({title:`Not sure where to start?`,text:`Tell us about your pet and we will point you to the few things that actually earn their space.`,primaryHref:`/contact`,primaryLabel:`Ask the clinic`})}
+  `}var Rt=`https://www.openstreetmap.org/search?query=Willow%20Lane%20Maplewood%20Oregon`;function zt(){return`
+  ${L({title:`Plan your visit`,lede:`A first appointment is easier when you know what to expect. Here is the practical side: where to park, what to bring and how we keep the room calm.`,crumbs:[{label:`Plan your visit`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Step-free entrance · Two parking spaces · Space for large dogs</p>`})}
+
+  <div class="container">
+    <div class="visit-page-grid">
+      <figure class="visit-page-photo">
+        <img src="${p(`/journal/calm-visits.webp`)}" alt="A grey tabby cat resting in a soft carrier with a cream blanket" width="1200" height="780" fetchpriority="high" decoding="async" />
+      </figure>
+      <div class="visit-page-info">
+        <span class="care-band__kicker">The short version</span>
+        <h2>48 Willow Lane, Maplewood.</h2>
+        <p>Two spaces directly outside and free street parking on Willow Lane. The entrance is step-free and the waiting room has space for large dogs.</p>
+        ${V()}
+        <div class="visit-page-info__actions">
+          <a class="btn btn--primary" href="${p(`/appointment`)}" data-link>Book a visit</a>
+          <a class="btn btn--ghost" href="${Rt}" target="_blank" rel="noopener">Get directions</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="section">
+      ${R({title:`What happens on the day`,subtitle:`Four small steps, no surprises.`})}
+      ${Me()}
+    </section>
+
+    <section class="section section--tight">
+      ${R({title:`What to bring`,subtitle:`A little preparation makes the appointment smoother for everyone.`})}
+      <div class="visit-bring-grid">
+        <article class="visit-bring">
+          <span class="visit-bring__icon">${s.check}</span>
+          <h3>Records and medication</h3>
+          <p>Any previous notes, vaccination history or medication. A photo of the labels is fine if the bottles are heavy.</p>
+        </article>
+        <article class="visit-bring">
+          <span class="visit-bring__icon">${s.paw}</span>
+          <h3>A carrier, lead or both</h3>
+          <p>Something familiar and secure. A light towel over the carrier makes the waiting room quieter for cats.</p>
+        </article>
+        <article class="visit-bring">
+          <span class="visit-bring__icon">${s.heart}</span>
+          <h3>The treat they love</h3>
+          <p>A favourite blanket and a small, high-value treat. If your pet is nervous, tell us when you book so we can plan the room.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="visit-map-layout">
+        <figure class="map-card visit-map">
+          <span class="map-card__pin" aria-hidden="true">${s.pin}</span>
+          <span class="find-us__map-label">Maplewood, OR<br /><strong>48 Willow Lane</strong></span>
+          <figcaption>Two parking spaces · <a href="${Rt}" target="_blank" rel="noopener">Open map</a></figcaption>
+        </figure>
+        <div class="visit-map-copy">
+          <span class="care-band__kicker">Getting here</span>
+          <h2>Easy to find. Easy to leave.</h2>
+          <p>We are on the quiet end of Willow Lane, a few minutes from the Maplewood shops. The entrance is step-free, the waiting room is calm and the front desk can help with carriers or leads.</p>
+          <p>If you are running late, call <a href="${F.phoneHref}">${F.phone}</a>. We will do our best to keep the slot.</p>
+          <a class="section-head__link" href="${p(`/contact`)}" data-link>Contact &amp; hours ${s.arrow}</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  ${H({title:`Ready when your pet is.`,text:`Book online in under a minute, or call and we will find you a quiet slot.`})}
+  `}var Bt=[`oatmeal-shampoo`,`bristle-brush`,`dental-kit`].map(e=>l.find(t=>t.slug===e)).filter(Boolean),Vt=[{name:`Bath & brush`,note:`Warm bath, coat-appropriate shampoo and a proper dry`,price:`from $45`},{name:`Nail trim`,note:`Quick, calm trims with treats and no wrestling`,price:`$15`},{name:`Ear clean`,note:`Gentle clean and a check for irritation`,price:`$12`},{name:`De-shed treatment`,note:`For the coats that are already everywhere`,price:`from $55`},{name:`Full groom`,note:`Bath, trim, nails and ears with a style note`,price:`from $75`},{name:`Puppy first groom`,note:`A short, positive introduction to the table`,price:`$35`}];function Ht(){return`
+  ${L({title:`Grooming & care`,lede:`A proper groom is a health check in disguise. We take our time, use gentle products and send you home with a routine that actually works on your pet.`,crumbs:[{label:`Grooming & care`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Calm handling · Coat-specific products · Demo prices</p>`})}
+
+  <div class="container">
+    <div class="grooming-hero">
+      <div class="grooming-hero__copy">
+        <span class="care-band__kicker">The grooming menu</span>
+        <h2>Good hands, gentle products.</h2>
+        <p>Every appointment starts with a quick look at the coat and skin, then a plan that suits the pet in front of us. If something needs a vet, we will tell you.</p>
+        <ul class="grooming-menu">
+          ${Vt.map(e=>`<li><span><strong>${e.name}</strong><small>${e.note}</small></span><span class="grooming-menu__price">${e.price}</span></li>`).join(``)}
+        </ul>
+        <div class="grooming-hero__actions">
+          <a class="btn btn--primary" href="${p(`/appointment`)}" data-link>Book a groom</a>
+          <a class="btn btn--ghost" href="${p(`/services#grooming`)}" data-link>All services</a>
+        </div>
+        <p class="field__hint">Demo prices. Confirm the final quote when you book.</p>
+      </div>
+      <div class="grooming-collage">
+        <div class="grooming-collage__tall">
+          <img src="${p(`/products/shampoo.webp`)}" alt="Amber glass PawPals pet shampoo bottle with a sage pump" width="900" height="900" loading="lazy" />
+        </div>
+        <div class="grooming-collage__small">
+          <img src="${p(`/products/brush.webp`)}" alt="Wooden-handled PawPals grooming brush with cream bristles" width="900" height="900" loading="lazy" />
+        </div>
+        <span class="grooming-collage__tag">Coat care, not a conveyor belt</span>
+      </div>
+    </div>
+
+    <section class="section">
+      ${R({title:`Take the routine home`,subtitle:`The same gentle products we reach for in the clinic.`,href:`/shop?category=grooming`,label:`Shop grooming`})}
+      <div class="shelf-grid">
+        ${Bt.map(z).join(``)}
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="grooming-quote">
+        <img src="${p(`/journal/grooming.webp`)}" alt="A small dog being gently brushed on a cream towel" width="1200" height="780" loading="lazy" />
+        <div class="grooming-quote__card">
+          <span class="tag tag--sage">From the journal</span>
+          <h2>Grooming is a health check in disguise.</h2>
+          <p>Lumps, sore ears and skin changes are easier to find with your hands in the coat every week.</p>
+          <a class="section-head__link" href="${p(`/journal/grooming`)}" data-link>Read the note ${s.arrow}</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  ${H({title:`A calmer groom starts here.`,text:`Tell us what your pet tolerates, what they hate and the treat that changes everything.`,primaryHref:`/appointment`,primaryLabel:`Book a groom`})}
+  `}var Ut=[{icon:s.basket,title:`Pickup at the clinic`,price:`Free`,text:`Ready at the front desk, usually within a few hours. We will email you when it is packed.`},{icon:s.truck,title:`Local delivery`,price:`$4`,text:`Same-day around Maplewood for orders placed before noon. We will text before we arrive.`},{icon:s.returns,title:`30-day returns`,price:`Easy`,text:`Unopened products can come back within 30 days with a receipt. Chews and gift cards are final sale.`}];function Wt(){return`
+  ${L({title:`Delivery & returns`,lede:`A small shelf should be easy to get home. Pick up at the desk, have it delivered locally, or bring it back if it is not right.`,crumbs:[{label:`Delivery & returns`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Free pickup · $4 local delivery · 30-day returns</p>`})}
+
+  <div class="container">
+    <div class="delivery-options">
+      ${Ut.map(e=>`<article class="delivery-option">
+            <span class="delivery-option__icon">${e.icon}</span>
+            <span class="delivery-option__price">${e.price}</span>
+            <h2>${e.title}</h2>
+            <p>${e.text}</p>
+          </article>`).join(``)}
+    </div>
+
+    <section class="section">
+      ${R({title:`From basket to doorstep`,subtitle:`Three steps, no mystery.`})}
+      <ol class="delivery-steps">
+        <li><span aria-hidden="true">01</span><h3>Order before noon</h3><p>Place your order online and choose pickup or local delivery at checkout.</p></li>
+        <li><span aria-hidden="true">02</span><h3>We pack it</h3><p>The clinic team checks the order, packs it carefully and emails you when it is ready.</p></li>
+        <li><span aria-hidden="true">03</span><h3>Pick it up or stay in</h3><p>Collect at the front desk, or let us bring it to your door around Maplewood.</p></li>
+      </ol>
+    </section>
+
+    <section class="section section--tight">
+      <div class="delivery-faq">
+        <div>
+          <span class="care-band__kicker">The small print</span>
+          <h2>Delivery questions</h2>
+          <p>If something is not here, call the clinic. A real person will answer during opening hours.</p>
+          <a class="section-head__link" href="${p(`/contact`)}" data-link>Contact the clinic ${s.arrow}</a>
+        </div>
+        <div class="accordion">
+          <details>
+            <summary>How fast is local delivery?<svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p class="accordion__body">Orders placed before noon are usually delivered the same day around Maplewood. Orders after noon go out the next working day.</p>
+          </details>
+          <details>
+            <summary>Can I collect after hours?<svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p class="accordion__body">The front desk is open Monday to Friday 8:00–18:00 and Saturday 9:00–14:00. If you cannot make those hours, call us and we will find a sensible arrangement.</p>
+          </details>
+          <details>
+            <summary>What can I return?<svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p class="accordion__body">Unopened products can be returned within 30 days with a receipt. Chews and gift cards are final sale. Anything faulty is replaced regardless.</p>
+          </details>
+          <details>
+            <summary>Do you deliver outside Maplewood?<svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p class="accordion__body">Local delivery covers Maplewood and the immediate streets around Willow Lane. For further afield, choose pickup or call and we will help you arrange a courier.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  ${H({title:`Need it today?`,text:`Call the clinic and we will check what is on the shelf before you order.`,primaryHref:`/shop`,primaryLabel:`Back to the shop`,secondaryHref:`/contact`,secondaryLabel:`Call the clinic`})}
+  `}var Gt=[{amount:`$25`,image:`/artwork/gift-card.svg`,note:`A small thank you`},{amount:`$50`,image:`/artwork/gift-card-50.svg`,note:`A useful upgrade`},{amount:`$100`,image:`/artwork/gift-card-100.svg`,note:`A very good year`}];function Kt(){return`
+  ${L({title:`Gift cards`,lede:`For the new puppy, the cat sitter who went above and beyond, or anyone whose pet deserves a small upgrade. A PawPals gift card works for clinic visits and everything on the shelf.`,crumbs:[{label:`Gift cards`}],aside:`<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Valid for 12 months · Clinic &amp; shop · Ask at the front desk</p>`})}
+
+  <div class="container">
+    <div class="gift-hero">
+      <div class="gift-hero__visual">
+        <img src="${p(`/artwork/gift-card.svg`)}" alt="PawPals cream and black gift card artwork" width="900" height="900" fetchpriority="high" />
+        <span class="gift-hero__tag">A little care, wrapped up</span>
+      </div>
+      <div class="gift-hero__copy">
+        <span class="care-band__kicker">The gift of care</span>
+        <h2>Good for every paw.</h2>
+        <p>Choose an amount, and we will prepare a printed card at the front desk or send a digital card by email. No online payment needed — the clinic team will arrange it with you.</p>
+        <div class="gift-hero__actions">
+          <a class="btn btn--primary" href="${p(`/contact`)}" data-link>Ask about a gift card</a>
+          <a class="btn btn--ghost" href="${F.emailHref}">Email the clinic</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="section">
+      ${R({title:`Choose an amount`,subtitle:`Three easy starting points. We can also arrange a custom amount at the desk.`})}
+      <div class="gift-amounts">
+        ${Gt.map(e=>`<article class="gift-amount">
+              <div class="gift-amount__media"><img src="${p(e.image)}" alt="PawPals ${e.amount} gift card artwork" width="900" height="900" loading="lazy" /></div>
+              <div class="gift-amount__body">
+                <span class="gift-amount__note">${e.note}</span>
+                <h3>${e.amount}</h3>
+                <a class="section-head__link" href="${p(`/contact`)}" data-link>Ask about ${e.amount} ${s.arrow}</a>
+              </div>
+            </article>`).join(``)}
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      ${R({title:`How it works`,subtitle:`Simple, human and arranged by the clinic team.`})}
+      <div class="gift-steps">
+        <div><span aria-hidden="true">01</span><h3>Choose an amount</h3><p>Pick $25, $50, $100 or ask for a custom amount.</p></div>
+        <div><span aria-hidden="true">02</span><h3>Tell us who it is for</h3><p>We will prepare a printed card or email a digital one.</p></div>
+        <div><span aria-hidden="true">03</span><h3>Use it in clinic or shop</h3><p>Valid for 12 months for visits, grooming and the shelf.</p></div>
+      </div>
+    </section>
+  </div>
+
+  ${H({title:`A gift that knows their name.`,text:`Not sure which amount? Tell us about the pet and we will suggest something useful.`,primaryHref:`/contact`,primaryLabel:`Ask the clinic`})}
+  `}var qt=[{path:`/`,view:qe,mount:Je,meta:{title:`Free pet clinic & shop website template`,description:`Free, open-source multipage pet clinic & shop website template built with Vite, vanilla JavaScript and PWA. Live demo, source download and custom development.`}},{path:`/services`,view:Ye,meta:{title:`Services`,description:`Wellness exams, vaccinations, dental care, surgery, grooming and urgent care under one roof.`}},{path:`/shop`,view:Xe,mount:Ze,meta:{title:`Shop`,description:`A curated shelf of 16 beds, bowls, toys, food, grooming, walk gear and daily care, chosen by the PawPals clinic team.`}},{path:`/shop/:slug`,view:$e,mount:et,meta:e=>{let t=d(e.slug);return t?{title:t.name,description:t.blurb}:{title:`Product not found`,description:`That product is no longer on the shelf.`,noindex:!0}}},{path:`/cart`,view:Pt,mount:Ft,meta:{title:`Your basket`,description:`A last look at your PawPals basket before checkout.`,noindex:!0}},{path:`/wishlist`,view:At,mount:jt,meta:{title:`Saved items`,description:`The PawPals products you have saved on this device.`,noindex:!0}},{path:`/membership`,view:Tt,meta:{title:`The PawPals care plan`,description:`A monthly care plan for routine exams, vaccines, dental checks and everyday advice from the PawPals clinic team.`}},{path:`/collections`,view:Lt,meta:{title:`Collections`,description:`Shop PawPals by collection: dogs and cats, toys and play, home and comfort, grooming and care. A considered shelf for every day.`}},{path:`/visit`,view:zt,meta:{title:`Plan your visit`,description:`What to expect at a PawPals appointment: parking, accessibility, what to bring and how we keep the room calm.`}},{path:`/grooming`,view:Ht,meta:{title:`Grooming & care`,description:`Gentle grooming at PawPals: baths, brush-outs, nail trims, de-shedding and coat care, plus the products we use at home.`}},{path:`/delivery`,view:Wt,meta:{title:`Delivery & returns`,description:`PawPals pickup, local delivery and returns: free clinic pickup, $4 local delivery around Maplewood and 30-day returns.`}},{path:`/gift-cards`,view:Kt,meta:{title:`Gift cards`,description:`PawPals gift cards for clinic visits, grooming and the shop. Choose $25, $50, $100 or a custom amount at the front desk.`}},{path:`/journal`,view:Dt,meta:{title:`The care journal`,description:`Practical pet-care notes from the PawPals clinic team: first visits, dental care, calmer appointments and everyday prevention.`}},{path:`/journal/:slug`,view:Ot,meta:e=>{let t=Pe(e.slug);return t?{title:t.title,description:t.excerpt}:{title:`Journal note not found`,description:`That note is not in the journal.`,noindex:!0}}},{path:`/appointment`,view:ot,mount:st,meta:{title:`Book a visit`,description:`Request an appointment at PawPals in under a minute. Choose a service, a date and a time that suits you.`}},{path:`/about`,view:ct,meta:{title:`About the clinic`,description:`The people, values and clinic cat behind PawPals Pet Clinic on Willow Lane.`}},{path:`/contact`,view:ut,mount:dt,meta:{title:`Contact & hours`,description:`Find PawPals on Willow Lane: address, opening hours, phone, emergency line and a contact form.`}},{path:`/faq`,view:pt,meta:{title:`Good questions`,description:`Answers to the questions pet owners ask most about visiting, care and the shop.`}},{path:`/checkout`,view:gt,mount:_t,meta:{title:`Checkout`,description:`Review your basket and place a pickup or delivery order.`,noindex:!0}},{path:`/privacy`,view:vt,meta:{title:`Privacy policy`,description:`What this website stores, and how PawPals handles your details.`}},{path:`/terms`,view:yt,meta:{title:`Terms of use`,description:`Appointments, shop orders, payments and the fine print for PawPals Pet Clinic.`}},{path:`/template`,view:St,meta:{title:`Free website template download`,description:`Download PawPals, a free open-source multipage pet clinic and shop website template built with Vite, vanilla JavaScript and PWA. Hire Jawad Iftikhar for a custom build.`}},{path:`*`,view:J,meta:{title:`Page not found`,description:`That page wandered off. Head back home or browse the clinic.`,noindex:!0}}];function Jt(e){for(let t of qt){if(t.path===`*`)continue;let n=t.path.split(`/`).filter(Boolean),r=e.split(`/`).filter(Boolean);if(n.length!==r.length)continue;let i={},a=!0;for(let e=0;e<n.length;e+=1){let t=n[e];if(t.startsWith(`:`))i[t.slice(1)]=decodeURIComponent(r[e]);else if(t!==r[e]){a=!1;break}}if(a)return{route:t,params:i}}return{route:qt.find(e=>e.path===`*`),params:{}}}var Yt=`/PawPals/`;function Xt(e){let t=e,n=Yt.replace(/\/$/,``);return n&&t.startsWith(n)&&(t=t.slice(n.length)||`/`),t=t.replace(/\/+$/,``),t||`/`}function Zt(e){let t=Yt.replace(/\/$/,``);return e===`/`?`${t}/`:`${t}${e}`}function Qt(e){document.querySelectorAll(`[data-link]`).forEach(t=>{if(t.closest(`.breadcrumb`))return;let n=new URL(t.href,window.location.origin),r=Xt(n.pathname),i;i=n.search?e===r&&window.location.search===n.search:r===`/`?e===`/`:e===r||e.startsWith(`${r}/`),i?t.setAttribute(`aria-current`,`page`):t.removeAttribute(`aria-current`)})}var $t=!0;function $({scroll:e=!1}={}){let t=document.querySelector(`#app`);if(!t)return;let n=Xt(window.location.pathname),{route:r,params:i}=Jt(n);if(r){if(t.innerHTML=r.view(i),De({...typeof r.meta==`function`?r.meta(i):r.meta,path:n}),Qt(n),r.mount&&r.mount(i),ke(t),document.dispatchEvent(new CustomEvent(`route:rendered`,{detail:{path:n,params:i}})),e){let e=window.matchMedia(`(prefers-reduced-motion: reduce)`).matches;window.scrollTo({top:0,behavior:e?`auto`:`instant`})}if(!$t){let e=t.querySelector(`h1`);e&&(e.setAttribute(`tabindex`,`-1`),e.focus({preventScroll:!0}))}$t=!1}}function en(e){let t=Zt(e);t!==window.location.pathname&&(window.history.pushState({},``,t),$({scroll:!0}))}function tn(){document.addEventListener(`click`,e=>{let t=e.target.closest(`a[data-link]`);t&&(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0||t.target!==`_blank`&&(e.preventDefault(),en(Xt(new URL(t.href,window.location.origin).pathname))))})}function nn(){tn(),window.addEventListener(`popstate`,()=>$()),window.addEventListener(`app:navigate`,e=>en(e.detail)),window.addEventListener(`app:refresh`,()=>$()),$()}e(),ue(),ye(),Te(),Ee(),a(),nn();

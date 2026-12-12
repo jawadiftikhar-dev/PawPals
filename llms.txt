@@ -9,6 +9,11 @@ PawPals is a fictional demo clinic and shop. The site is prerendered static HTML
 - [Home](https://jawadiftikhar-dev.github.io/PawPals/): the clinic, the shop, opening hours and the booking action.
 - [Services](https://jawadiftikhar-dev.github.io/PawPals/services): wellness, dental, diagnostics, surgery, grooming and urgent care.
 - [Shop](https://jawadiftikhar-dev.github.io/PawPals/shop): 16 products across beds, bowls, toys, food, grooming, walk gear and daily care, with filters, saved items and a basket.
+- [Collections](https://jawadiftikhar-dev.github.io/PawPals/collections): curated edits for dogs and cats, toys, home and grooming.
+- [Grooming](https://jawadiftikhar-dev.github.io/PawPals/grooming): grooming services, prices and the products used at home.
+- [Plan your visit](https://jawadiftikhar-dev.github.io/PawPals/visit): what to expect, parking, accessibility and what to bring.
+- [Delivery & returns](https://jawadiftikhar-dev.github.io/PawPals/delivery): pickup, local delivery and returns.
+- [Gift cards](https://jawadiftikhar-dev.github.io/PawPals/gift-cards): amounts, how it works and how to arrange one.
 - [Care plan](https://jawadiftikhar-dev.github.io/PawPals/membership): a monthly plan for routine exams, vaccines and dental care.
 - [Journal](https://jawadiftikhar-dev.github.io/PawPals/journal): practical pet-care notes from the clinic team.
 - [Basket](https://jawadiftikhar-dev.github.io/PawPals/cart) and [saved items](https://jawadiftikhar-dev.github.io/PawPals/wishlist): local-first shopping pages.
