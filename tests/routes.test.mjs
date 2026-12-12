@@ -37,6 +37,11 @@ test('prerenderPaths covers static routes and every product, never the wildcard'
     assert.ok(paths.includes(`/shop/${product.slug}`), product.slug);
   }
   assert.ok(paths.includes('/membership'));
+  assert.ok(paths.includes('/collections'));
+  assert.ok(paths.includes('/visit'));
+  assert.ok(paths.includes('/grooming'));
+  assert.ok(paths.includes('/delivery'));
+  assert.ok(paths.includes('/gift-cards'));
   assert.ok(paths.includes('/journal/first-visit'));
   assert.ok(paths.includes('/journal/play-enrichment'));
   assert.ok(paths.includes('/template'));

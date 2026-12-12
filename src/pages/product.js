@@ -102,7 +102,7 @@ export function productPage(params) {
             </details>
             <details>
               <summary>Pickup &amp; delivery<svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-              <p class="accordion__body">${product.service ? 'The clinic team confirms every appointment by email or phone. If you need a different time, just reply to the confirmation.' : 'Pickup at the front desk is free. Local delivery is $4 and usually arrives the same day around Maplewood.'}</p>
+              <p class="accordion__body">${product.service ? 'The clinic team confirms every appointment by email or phone. If you need a different time, just reply to the confirmation.' : `Pickup at the front desk is free. Local delivery is $4 and usually arrives the same day around Maplewood. <a href="${withBase('/delivery')}" data-link>Read delivery &amp; returns</a>.`}</p>
             </details>
           </div>
         </div>

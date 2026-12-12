@@ -19,6 +19,11 @@ import { membershipPage } from './pages/membership.js';
 import { journalPage, journalPostPage } from './pages/journal.js';
 import { wishlistPage, mountWishlistPage } from './pages/wishlist.js';
 import { cartPage, mountCartPage } from './pages/cart.js';
+import { collectionsPage } from './pages/collections.js';
+import { visitPage } from './pages/visit.js';
+import { groomingPage } from './pages/grooming.js';
+import { deliveryPage } from './pages/delivery.js';
+import { giftCardsPage } from './pages/giftCards.js';
 import { notFoundPage } from './pages/notFound.js';
 import { findProduct, products } from './data/products.js';
 import { findPost, journalPosts } from './data/journal.js';
@@ -91,6 +96,51 @@ export const routes = [
       title: 'The PawPals care plan',
       description:
         'A monthly care plan for routine exams, vaccines, dental checks and everyday advice from the PawPals clinic team.',
+    },
+  },
+  {
+    path: '/collections',
+    view: collectionsPage,
+    meta: {
+      title: 'Collections',
+      description:
+        'Shop PawPals by collection: dogs and cats, toys and play, home and comfort, grooming and care. A considered shelf for every day.',
+    },
+  },
+  {
+    path: '/visit',
+    view: visitPage,
+    meta: {
+      title: 'Plan your visit',
+      description:
+        'What to expect at a PawPals appointment: parking, accessibility, what to bring and how we keep the room calm.',
+    },
+  },
+  {
+    path: '/grooming',
+    view: groomingPage,
+    meta: {
+      title: 'Grooming & care',
+      description:
+        'Gentle grooming at PawPals: baths, brush-outs, nail trims, de-shedding and coat care, plus the products we use at home.',
+    },
+  },
+  {
+    path: '/delivery',
+    view: deliveryPage,
+    meta: {
+      title: 'Delivery & returns',
+      description:
+        'PawPals pickup, local delivery and returns: free clinic pickup, $4 local delivery around Maplewood and 30-day returns.',
+    },
+  },
+  {
+    path: '/gift-cards',
+    view: giftCardsPage,
+    meta: {
+      title: 'Gift cards',
+      description:
+        'PawPals gift cards for clinic visits, grooming and the shop. Choose $25, $50, $100 or a custom amount at the front desk.',
     },
   },
   {

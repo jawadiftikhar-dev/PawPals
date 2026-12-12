@@ -101,6 +101,56 @@ export function journalCard(post) {
   </a>`;
 }
 
+export function collectionCard(item) {
+  const icon = icons[item.icon] ?? icons.paw;
+  return `<a class="collection-card" href="${withBase(item.href)}" data-link>
+    <div class="collection-card__media-wrap">
+      <div class="collection-card__media">
+        <img src="${withBase(item.image)}" alt="${item.alt}" width="900" height="900" loading="lazy" decoding="async" />
+      </div>
+      <span class="collection-card__icon" aria-hidden="true">${icon}</span>
+    </div>
+    <div class="collection-card__body">
+      <h3>${item.title}</h3>
+      <p>${item.desc}</p>
+      <span class="collection-card__link">Shop now ${icons.arrowRight}</span>
+    </div>
+  </a>`;
+}
+
+export function visitSteps() {
+  const steps = [
+    {
+      title: 'Before you arrive',
+      text: 'Bring records, a favourite blanket and a note of anything that has changed. Tell us if your pet is nervous.',
+    },
+    {
+      title: 'In the room',
+      text: 'We start with the story and let your pet settle. Treats, towels and time do most of the work.',
+    },
+    {
+      title: 'The check',
+      text: 'A nose-to-tail examination, with any tests explained before they happen. No rushed decisions.',
+    },
+    {
+      title: 'The plan',
+      text: 'You leave with a clear plan, a written estimate if needed, and the next step that actually matters.',
+    },
+  ];
+
+  return `<ol class="visit-steps">
+    ${steps
+      .map(
+        (step, index) => `<li>
+          <span class="visit-steps__num" aria-hidden="true">0${index + 1}</span>
+          <h3>${step.title}</h3>
+          <p>${step.text}</p>
+        </li>`
+      )
+      .join('')}
+  </ol>`;
+}
+
 export function hoursList() {
   return `<dl class="hours-list">
     ${site.hours.map((row) => `<div><dt>${row.days}</dt><dd>${row.time}</dd></div>`).join('')}

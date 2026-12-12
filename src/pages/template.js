@@ -7,7 +7,7 @@ const features = [
   {
     num: '01',
     title: 'Complete multi-page site',
-    text: 'Home, shop, product detail, services, appointment, membership, journal, journal articles, basket, checkout, saved items, about, contact, FAQ, legal and a real 404 — all designed and connected.',
+    text: 'Home, shop, product detail, services, collections, plan your visit, grooming, delivery, gift cards, appointment, membership, journal, journal articles, basket, checkout, saved items, about, contact, FAQ, legal and a real 404 — all designed and connected.',
   },
   {
     num: '02',
@@ -70,7 +70,7 @@ export function templatePage() {
         <h2>Take the whole site. Make it yours.</h2>
         <p>This is not a screenshot or a one-page starter. It is the full project behind the live PawPals demo: the design system, the shop, the basket, the booking form, the content, the prerender step and the PWA setup.</p>
         <ul class="template-list">
-          <li>${icons.check} 30+ routes, fully designed and linked</li>
+          <li>${icons.check} 40+ routes, fully designed and linked</li>
           <li>${icons.check} Local-first basket, wishlist, care plan and form queue</li>
           <li>${icons.check} SEO metadata, sitemap, robots.txt and structured data</li>
           <li>${icons.check} Deployed with GitHub Pages, ready to fork</li>

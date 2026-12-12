@@ -18,7 +18,7 @@ A complete, open-source **multipage website template for a pet clinic or pet sho
 ## Why this template
 
 - **Free website template** with a premium, custom-designed storefront rather than a generic starter.
-- **Thirty-plus routes**, including a full shop, 16 product pages, basket and saved-items pages, checkout, appointment form, membership plan, seven journal articles, team, contact, FAQ and legal pages.
+- **Forty-plus routes**, including a full shop, 16 product pages, basket and saved-items pages, checkout, appointment form, membership plan, seven journal articles, collections, plan-your-visit, grooming, delivery, gift cards, team, contact, FAQ and legal pages.
 - **Real interactions**, not placeholders: search, category filters, sorting, a wishlist drawer and page, a basket drawer and page, quantity controls, validated forms and an order confirmation.
 - **SEO-ready**: prerendered HTML for every route, per-page metadata, canonical URLs, Open Graph cards, structured data, sitemap and robots.txt.
 - **Accessible and responsive**: semantic landmarks, keyboard flows, visible focus states, WCAG-minded contrast and layouts tested from 360px to 1440px+.
@@ -73,8 +73,13 @@ http://localhost:5173/PawPals/
 
 | Route | Page |
 | --- | --- |
-| `/` | Home: hero, product carousel, collections, clinic edit, care plan, journal, newsletter |
+| `/` | Home: hero, product carousel, collections, clinic edit, care plan, visit, walk edit, journal, find us, newsletter |
 | `/services` | Full service catalogue in linked group cards |
+| `/collections` | Curated collections index with large cards and category links |
+| `/visit` | Plan your visit: what to expect, what to bring, parking and directions |
+| `/grooming` | Grooming menu, prices, products and booking |
+| `/delivery` | Pickup, local delivery, returns and delivery questions |
+| `/gift-cards` | Gift-card amounts, artwork and how to arrange one |
 | `/shop` | Shop with 16 products, category filters, search, sorting and a saved-items filter |
 | `/shop/:slug` | Product detail with specs, accordions, quantity, wishlist and add-to-basket |
 | `/cart` | Standalone basket with quantity controls and order summary |

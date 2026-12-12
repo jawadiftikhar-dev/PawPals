@@ -1,51 +1,28 @@
 import { icons } from '../components/icons.js';
-import { journalCard, productCard, sectionHead } from '../components/templates.js';
-import { products } from '../data/products.js';
+import {
+  collectionCard,
+  hoursList,
+  journalCard,
+  productCard,
+  sectionHead,
+  visitSteps,
+} from '../components/templates.js';
+import { products, formatPrice } from '../data/products.js';
+import { collections } from '../data/collections.js';
 import { journalPosts } from '../data/journal.js';
+import { site } from '../data/site.js';
 import { team } from '../data/team.js';
 import { submitForm } from '../lib/form-queue.js';
 import { navigateTo } from '../lib/navigate.js';
 import { withBase } from '../lib/paths.js';
 
 const featuredProducts = products.filter((product) => product.featured);
+const walkPicks = ['woven-lead', 'travel-bottle', 'woven-collar']
+  .map((slug) => products.find((product) => product.slug === slug))
+  .filter(Boolean);
 
 const carouselActions = `<button class="round-btn" type="button" data-carousel-prev aria-label="Previous products">${icons.arrowLeft}</button>
   <button class="round-btn" type="button" data-carousel-next aria-label="Next products">${icons.arrowRight}</button>`;
-
-const collections = [
-  {
-    title: 'Dogs & cats',
-    desc: 'Everyday essentials for every companion.',
-    href: '/shop',
-    image: '/products/carrier.webp',
-    alt: 'Cream canvas PawPals pet carrier with leather handles',
-    icon: icons.paw,
-  },
-  {
-    title: 'Toys & play',
-    desc: 'Tug, chase and a little gentle chaos.',
-    href: '/shop?category=toys',
-    image: '/products/rubber-chew.webp',
-    alt: 'Sage-green natural rubber dog chew toy',
-    icon: icons.sparkle,
-  },
-  {
-    title: 'Home & comfort',
-    desc: 'Soft places to land at the end of the day.',
-    href: '/shop?category=home',
-    image: '/products/cat-cave.webp',
-    alt: 'Soft grey felt cat cave with a cream cushion',
-    icon: icons.bed,
-  },
-  {
-    title: 'Grooming & care',
-    desc: 'Gentle washes, brushes and daily care.',
-    href: '/shop?category=grooming',
-    image: '/products/shampoo.webp',
-    alt: 'Amber glass PawPals pet shampoo bottle with a sage pump',
-    icon: icons.scissors,
-  },
-];
 
 const careRows = [
   {
@@ -69,22 +46,6 @@ const careRows = [
     note: 'Same day',
   },
 ];
-
-function collectionCard(item) {
-  return `<a class="collection-card" href="${withBase(item.href)}" data-link>
-    <div class="collection-card__media-wrap">
-      <div class="collection-card__media">
-        <img src="${withBase(item.image)}" alt="${item.alt}" width="900" height="900" loading="lazy" decoding="async" />
-      </div>
-      <span class="collection-card__icon" aria-hidden="true">${item.icon}</span>
-    </div>
-    <div class="collection-card__body">
-      <h3>${item.title}</h3>
-      <p>${item.desc}</p>
-      <span class="collection-card__link">Shop now ${icons.arrowRight}</span>
-    </div>
-  </a>`;
-}
 
 export function homePage() {
   return `
@@ -191,6 +152,8 @@ export function homePage() {
       ${sectionHead({
         title: 'Collections',
         subtitle: 'Shop by the way your pet lives.',
+        href: '/collections',
+        label: 'All collections',
         id: 'collections-heading',
       })}
       <div class="collection-grid">
@@ -262,6 +225,29 @@ export function homePage() {
     </div>
   </section>
 
+  <section class="section section--tight" aria-labelledby="visit-home-heading">
+    <div class="container">
+      <div class="visit-section">
+        <div class="visit-section__head">
+          <div>
+            <span class="care-band__kicker">The first visit</span>
+            <h2 id="visit-home-heading">A calmer kind of visit.</h2>
+          </div>
+          <p>No rushed appointments, no surprises at the desk. Here is the shape of a first visit, so the unknown feels a little smaller.</p>
+        </div>
+        ${visitSteps()}
+        <div class="visit-banner">
+          <img src="${withBase('/journal/calm-visits.webp')}" alt="A grey tabby cat resting in a soft carrier with a cream blanket" width="1200" height="780" loading="lazy" decoding="async" />
+          <div class="visit-banner__quote">
+            <span class="tag tag--sage">Low-stress care</span>
+            <p>“Calm is not something a pet owes us. It is something we can make room for.”</p>
+            <a class="section-head__link" href="${withBase('/visit')}" data-link>Plan your visit ${icons.arrow}</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section" aria-labelledby="plan-heading">
     <div class="container">
       <div class="plan-band">
@@ -293,6 +279,35 @@ export function homePage() {
     </div>
   </section>
 
+  <section class="section" aria-labelledby="walk-edit-heading">
+    <div class="container">
+      <div class="walk-edit">
+        <div class="walk-edit__media">
+          <img src="${withBase('/products/carrier.webp')}" alt="Cream canvas PawPals pet carrier with leather handles" width="900" height="900" loading="lazy" decoding="async" />
+          <span class="walk-edit__tag">Walk &amp; travel</span>
+        </div>
+        <div class="walk-edit__copy">
+          <span class="care-band__kicker">The walk edit</span>
+          <h2 id="walk-edit-heading">Better walks, start here.</h2>
+          <p>A better walk is mostly good gear and a little patience. These are the pieces the clinic team reaches for before the lead comes out.</p>
+          <ul class="walk-edit__list">
+            ${walkPicks
+              .map(
+                (product) => `<li><a href="${withBase(`/shop/${product.slug}`)}" data-link>
+                  <span class="walk-edit__thumb"><img src="${withBase(product.image)}" alt="" width="900" height="900" loading="lazy" /></span>
+                  <span class="walk-edit__meta"><strong>${product.name}</strong><small>${product.blurb}</small></span>
+                  <span class="walk-edit__price">${formatPrice(product.price)}</span>
+                  <span class="walk-edit__arrow" aria-hidden="true">${icons.arrowRight}</span>
+                </a></li>`
+              )
+              .join('')}
+          </ul>
+          <a class="btn btn--primary" href="${withBase('/shop?category=walk')}" data-link>Shop walk &amp; travel</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section class="section" aria-labelledby="journal-heading">
     <div class="container">
       ${sectionHead({
@@ -304,6 +319,32 @@ export function homePage() {
       })}
       <div class="journal-grid">
         ${journalPosts.slice(0, 3).map(journalCard).join('')}
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="find-us-heading">
+    <div class="container">
+      <div class="find-us">
+        <div class="find-us__copy">
+          <span class="care-band__kicker">Find us</span>
+          <h2 id="find-us-heading">48 Willow Lane.</h2>
+          <p>Two parking spaces, a step-free entrance and a waiting room with space for the big dogs. Walk-ins are welcome before noon; the kettle is usually on.</p>
+          ${hoursList()}
+          <div class="find-us__contact">
+            <a href="${site.phoneHref}">${icons.phone} ${site.phone}</a>
+            <a href="${site.emailHref}">${icons.envelope} ${site.email}</a>
+          </div>
+          <div class="find-us__actions">
+            <a class="btn btn--primary" href="${withBase('/visit')}" data-link>Plan your visit</a>
+            <a class="btn btn--ghost" href="https://www.openstreetmap.org/search?query=Willow%20Lane%20Maplewood%20Oregon" target="_blank" rel="noopener">Get directions</a>
+          </div>
+        </div>
+        <figure class="map-card find-us__map">
+          <span class="map-card__pin" aria-hidden="true">${icons.pin}</span>
+          <span class="find-us__map-label">Maplewood, OR<br /><strong>48 Willow Lane</strong></span>
+          <figcaption>Free street parking · <a href="https://www.openstreetmap.org/search?query=Willow%20Lane%20Maplewood%20Oregon" target="_blank" rel="noopener">Open map</a></figcaption>
+        </figure>
       </div>
     </div>
   </section>
