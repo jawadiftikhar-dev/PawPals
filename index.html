@@ -4,68 +4,718 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="PawPals Pet Clinic — caring for your pets, online and offline." />
-  <meta name="theme-color" content="#2e7d6b" />
-  <title>PawPals Pet Clinic - By jawadiftikhar.com</title>
+  <title>Free pet clinic &amp; shop website template · PawPals</title>
+  <meta name="description" content="Free, open-source multipage pet clinic &amp; shop website template built with Vite, vanilla JavaScript and PWA. Live demo, source download and custom development." />
+  <meta name="robots" content="index,follow" />
+  <meta name="theme-color" content="#f7f8f7" />
+  <meta name="author" content="Jawad Iftikhar" />
+  <meta name="keywords" content="free website template, pet clinic website template, pet shop website, open source website template, Vite template, vanilla JavaScript, PWA template, responsive website, accessible website, hire web developer, Jawad Iftikhar" />
+  <link rel="author" href="https://www.jawadiftikhar.com" />
+  <link rel="canonical" href="https://jawadiftikhar-dev.github.io/PawPals/" />
+  <link rel="sitemap" type="application/xml" href="/PawPals/sitemap.xml" />
 
-  <link rel="shortcut icon" href="/pawpals-logo.svg" type="image/svg+xml">
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="PawPals Pet Clinic" />
+  <meta property="og:title" content="Free pet clinic &amp; shop website template · PawPals" />
+  <meta property="og:description" content="Free, open-source multipage pet clinic &amp; shop website template built with Vite, vanilla JavaScript and PWA. Live demo, source download and custom development." />
+  <meta property="og:url" content="https://jawadiftikhar-dev.github.io/PawPals/" />
+  <meta property="og:image" content="https://jawadiftikhar-dev.github.io/PawPals/og-pawpals.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PawPals pet clinic website template preview with a dog and cat." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Free pet clinic &amp; shop website template · PawPals" />
+  <meta name="twitter:description" content="Free, open-source multipage pet clinic &amp; shop website template built with Vite, vanilla JavaScript and PWA. Live demo, source download and custom development." />
+  <meta name="twitter:image" content="https://jawadiftikhar-dev.github.io/PawPals/og-pawpals.png" />
 
-  <script>
-    (function () {
-      try {
-        var saved = localStorage.getItem('pawpals-theme');
-        var theme =
-          saved ||
-          (window.matchMedia('(prefers-color-scheme: dark)').matches
-            ? 'dark'
-            : 'light');
-        document.documentElement.setAttribute('data-theme', theme);
-      } catch (e) { }
-    })();
+  <link rel="icon" href="/PawPals/pawpals-logo.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/PawPals/icon-192.png" />
+
+  <link rel="preload" href="/PawPals/fonts/Archivo-latin-100_900.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/PawPals/fonts/InstrumentSans-normal-400_700.woff2" as="font" type="font/woff2" crossorigin />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VeterinaryCare",
+    "name": "PawPals Pet Clinic",
+    "url": "https://jawadiftikhar-dev.github.io/PawPals/",
+    "image": "https://jawadiftikhar-dev.github.io/PawPals/og-pawpals.png",
+    "description": "A free, open-source multipage pet clinic and shop website template built with Vite, vanilla JavaScript and PWA.",
+    "telephone": "+1-555-014-2288",
+    "email": "hello@pawpals.clinic",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "48 Willow Lane",
+      "addressLocality": "Maplewood",
+      "addressRegion": "OR",
+      "postalCode": "97040",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00" }
+    ],
+    "priceRange": "$$",
+    "sameAs": [
+      "https://github.com/jawadiftikhar-dev/PawPals",
+      "https://www.jawadiftikhar.com"
+    ]
+  }
   </script>
-
-  <script type="module" crossorigin src="/assets/index-RsHVQ4Tz.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-AuwPaDLq.css">
-<link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+  <script type="module" crossorigin src="/PawPals/assets/index-DDMijsrm.js"></script>
+  <link rel="stylesheet" crossorigin href="/PawPals/assets/index-eetZZBam.css">
+<link rel="manifest" href="/PawPals/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/PawPals/registerSW.js"></script></head>
 
 <body>
-  <header class="site-header">
-    <a href="/" class="logo" data-link aria-label="PawPals home">
-      <img src="/pawpals-logo.svg" alt="" width="40" height="40" />
-      <span>PawPals</span>
+  <a class="skip-link" href="#app">Skip to content</a>
+
+  <div class="shell-top">
+    <div class="container">
+      <header class="site-header">
+        <a class="brand" href="/PawPals/" data-link aria-label="PawPals home">
+          <span class="brand__mark">
+            <svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+              <ellipse cx="12.4" cy="17.2" rx="2.6" ry="3.4" transform="rotate(-20 12.4 17.2)" />
+              <ellipse cx="17.6" cy="12.7" rx="2.6" ry="3.7" />
+              <ellipse cx="22.4" cy="12.7" rx="2.6" ry="3.7" />
+              <ellipse cx="27.6" cy="17.2" rx="2.6" ry="3.4" transform="rotate(20 27.6 17.2)" />
+              <path d="M20 21.6c-4.4 0-8 3.2-8 6.8 0 3 2.3 5 5.2 5 1.5 0 2.1-.8 2.8-.8s1.3.8 2.8.8c2.9 0 5.2-2 5.2-5 0-3.6-3.6-6.8-8-6.8Z" />
+            </svg>
+          </span>
+          <span class="brand__word"><span>Paw</span><span>Pals</span></span>
+        </a>
+
+        <nav class="site-nav" aria-label="Main navigation">
+          <ul class="site-nav__list" id="site-menu">
+            <li><a href="/PawPals/shop" data-link>Shop</a></li>
+            <li><a href="/PawPals/services" data-link>Services</a></li>
+            <li><a href="/PawPals/journal" data-link>Journal</a></li>
+            <li><a href="/PawPals/about" data-link>About</a></li>
+            <li><a href="/PawPals/contact" data-link>Contact</a></li>
+            <li><a href="/PawPals/faq" data-link>FAQ</a></li>
+            <li class="site-nav__extra">
+              <span>48 Willow Lane, Maplewood, OR</span>
+              <span>Mon–Fri 8:00–18:00 · Sat 9:00–14:00</span>
+              <a href="tel:+15550149111">Emergency line · (555) 014-9111</a>
+              <a class="btn btn--primary" href="/PawPals/appointment" data-link>Book a visit</a>
+              <a href="https://github.com/jawadiftikhar-dev/PawPals/archive/refs/heads/main.zip" target="_blank" rel="noopener">Download the source</a>
+              <a href="https://github.com/jawadiftikhar-dev/PawPals" target="_blank" rel="noopener">GitHub repository</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="site-header__actions">
+          <a class="pill pill--outline header-download" href="https://github.com/jawadiftikhar-dev/PawPals/archive/refs/heads/main.zip" target="_blank" rel="noopener" aria-label="Download the source code from GitHub">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14" /></svg>
+            <span>Download</span>
+          </a>
+
+          <button class="pill pill--outline header-wish" type="button" data-wishlist-open aria-label="Open saved items" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 6.6 4.5 4.5 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z" /></svg>
+            <span class="header-wish__count" data-wishlist-count hidden>0</span>
+          </button>
+
+          <a href="/PawPals/appointment" class="pill pill--outline header-book" data-link>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3" /><path d="M8 3.5V7M16 3.5V7M3.5 10h17" /></svg>
+            Book a visit
+          </a>
+
+          <button class="pill pill--dark cart-pill" type="button" data-cart-open aria-label="Open basket">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h16l-1.4 9.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8L4 9Z" /><path d="M8.5 9 12 3.5 15.5 9" /></svg>
+            <span class="cart-pill__label">Basket</span>
+            <span class="cart-pill__count" data-cart-count hidden>0</span>
+          </button>
+
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open menu" data-nav-toggle>
+            <span>Menu</span>
+            <svg class="nav-toggle__icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path class="bar bar--top" d="M4 7h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              <path class="bar bar--mid" d="M4 12h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              <path class="bar bar--bot" d="M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </header>
+    </div>
+  </div>
+
+  <main id="app" tabindex="-1">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero-panel">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 id="hero-title">Care, comfort <br />and joy — <br />for every paw.</h1>
+            <p class="hero-lede">Vet-approved essentials and a neighbourhood clinic that knows your pet by name. Everything you need, under one roof.</p>
+
+            <form class="hero-search" id="hero-search" role="search">
+              <label class="visually-hidden" for="hero-search-input">Search the shop</label>
+              <input id="hero-search-input" name="q" type="search" placeholder="Search products, categories…" autocomplete="off" />
+              <button type="submit" aria-label="Search the shop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></button>
+            </form>
+
+            <div class="hero-mobile-cta">
+              <a class="btn btn--primary" href="/PawPals/appointment" data-link>Book a visit</a>
+              <a class="btn btn--ghost" href="/PawPals/services" data-link>Services</a>
+            </div>
+
+            <div class="hero-cats">
+              <p>Popular categories</p>
+              <div class="hero-cats__list">
+                <a class="pill" href="/PawPals/shop?category=food" data-link>Food</a>
+                <a class="pill" href="/PawPals/shop?category=toys" data-link>Toys</a>
+                <a class="pill" href="/PawPals/shop?category=home" data-link>Home</a>
+                <a class="pill" href="/PawPals/shop?category=grooming" data-link>Grooming</a>
+                <a class="pill" href="/PawPals/shop?category=walk" data-link>Walk</a>
+              </div>
+            </div>
+
+            <a class="team-proof" href="/PawPals/about" data-link>
+              <span class="avatars" aria-hidden="true">
+                <span>MO</span><span>LM</span><span>PN</span>
+              </span>
+              <span class="team-proof__copy">
+                <strong>Your team on Willow Lane</strong>
+                <small>Same-day care · 24/7 emergency line</small>
+              </span>
+              <span class="team-proof__arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+            </a>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-photo-wrap">
+              <figure class="hero-photo">
+                <img src="/PawPals/hero/hero-v2.webp" alt="A golden retriever and tabby cat resting on a bouclé bed with a bowl and food bag" width="896" height="1152" fetchpriority="high" decoding="async" />
+              </figure>
+              <div class="hero-badge">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    <ellipse cx="6.7" cy="10.3" rx="2" ry="2.6" transform="rotate(-20 6.7 10.3)"/>
+    <ellipse cx="10.2" cy="6.3" rx="2" ry="2.8"/>
+    <ellipse cx="13.8" cy="6.3" rx="2" ry="2.8"/>
+    <ellipse cx="17.3" cy="10.3" rx="2" ry="2.6" transform="rotate(20 17.3 10.3)"/>
+    <path d="M12 13.2c-2.9 0-5.3 2.1-5.3 4.5 0 2 1.6 3.3 3.5 3.3 1 0 1.4-.5 1.8-.5s.8.5 1.8.5c1.9 0 3.5-1.3 3.5-3.3 0-2.4-2.4-4.5-5.3-4.5Z"/>
+  </svg>
+                <span>Open 6 days<br />Walk-ins before noon</span>
+              </div>
+            </div>
+
+            <div class="trust-stack">
+              <div class="trust-card">
+                <span class="trust-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.4 3 8 7 9.5 4-1.5 7-5.1 7-9.5V6l-7-3Z"/><path d="m9 12 2 2 4-4.5"/></svg></span>
+                <div>
+                  <strong class="trust-card__title">Vet-approved picks</strong>
+                  <p>Chosen by our clinic team</p>
+                </div>
+              </div>
+              <div class="trust-card">
+                <span class="trust-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span>
+                <div>
+                  <strong class="trust-card__title">Local delivery</strong>
+                  <p>Same-day around Maplewood</p>
+                </div>
+              </div>
+              <div class="trust-card">
+                <span class="trust-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4v6h6"/><path d="M4.5 10a8 8 0 1 1 .8 7"/></svg></span>
+                <div>
+                  <strong class="trust-card__title">30-day returns</strong>
+                  <p>On unopened products</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="popular-heading">
+    <div class="container">
+      <div class="section-head">
+    <div class="section-head__copy">
+      <h2 id="popular-heading">Popular products</h2>
+      <p class="section-head__sub">The team's picks for everyday health and happiness.</p>
+    </div>
+    <div class="section-head__actions">
+      
+      <button class="round-btn" type="button" data-carousel-prev aria-label="Previous products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
+  <button class="round-btn" type="button" data-carousel-next aria-label="Next products"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+    </div>
+  </div>
+      <div class="product-carousel">
+        <div class="product-carousel__track" data-carousel-track tabindex="0" role="region" aria-label="Popular products">
+          <article class="product-card">
+    <a class="product-card__media" href="/PawPals/shop/fleece-bed" data-link aria-label="View Cozy Fleece Bed">
+      <img src="/PawPals/products/bed.webp" alt="Grey bouclé donut pet bed with a plush cream cushion" width="900" height="900" loading="lazy" decoding="async" />
     </a>
-    <nav aria-label="Main navigation">
-      <ul class="nav-list">
-        <li><a href="/" data-link>Home</a></li>
-        <li><a href="/services" data-link>Services</a></li>
-        <li><a href="/appointment" data-link>Book Appointment</a></li>
-        <li><a href="/products" data-link>Products</a></li>
-      </ul>
-    </nav>
-    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to dark mode"
-      aria-pressed="false">🌙</button>
-    <button id="install-btn" class="install-btn" type="button" hidden>
-      Install App
-    </button>
-  </header>
+    <span class="tag tag--sage product-card__badge">New</span>
+    <button class="product-card__wish" type="button" data-wishlist="fleece-bed" data-name="Cozy Fleece Bed" aria-pressed="false" aria-label="Save Cozy Fleece Bed to your list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 6.6 4.5 4.5 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg></button>
+    <div class="product-card__body">
+      <a class="product-card__name" href="/PawPals/shop/fleece-bed" data-link>Cozy Fleece Bed</a>
+      <p class="product-card__blurb">A washable nest for the serious sleeper.</p>
+      <div class="product-card__foot">
+        <span class="product-card__price">$42</span>
+        <button class="product-card__add" type="button" data-add-to-cart="fleece-bed" aria-label="Add Cozy Fleece Bed to basket"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9h16l-1.4 9.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8L4 9Z"/><path d="M8.5 9 12 3.5 15.5 9"/></svg></button>
+      </div>
+    </div>
+  </article><article class="product-card">
+    <a class="product-card__media" href="/PawPals/shop/ceramic-bowl" data-link aria-label="View Ceramic Water Bowl">
+      <img src="/PawPals/products/bowl.webp" alt="Cream stoneware pet bowl with an embossed paw print" width="900" height="900" loading="lazy" decoding="async" />
+    </a>
+    <span class="tag tag--sand product-card__badge">Staff pick</span>
+    <button class="product-card__wish" type="button" data-wishlist="ceramic-bowl" data-name="Ceramic Water Bowl" aria-pressed="false" aria-label="Save Ceramic Water Bowl to your list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 6.6 4.5 4.5 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg></button>
+    <div class="product-card__body">
+      <a class="product-card__name" href="/PawPals/shop/ceramic-bowl" data-link>Ceramic Water Bowl</a>
+      <p class="product-card__blurb">A heavy stoneware bowl that stays put.</p>
+      <div class="product-card__foot">
+        <span class="product-card__price">$16</span>
+        <button class="product-card__add" type="button" data-add-to-cart="ceramic-bowl" aria-label="Add Ceramic Water Bowl to basket"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9h16l-1.4 9.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8L4 9Z"/><path d="M8.5 9 12 3.5 15.5 9"/></svg></button>
+      </div>
+    </div>
+  </article><article class="product-card">
+    <a class="product-card__media" href="/PawPals/shop/rope-tug" data-link aria-label="View Rope Tug Toy">
+      <img src="/PawPals/products/rope.webp" alt="Cream and sage braided cotton rope dog toy" width="900" height="900" loading="lazy" decoding="async" />
+    </a>
+    <span class="tag tag--blush product-card__badge">Best seller</span>
+    <button class="product-card__wish" type="button" data-wishlist="rope-tug" data-name="Rope Tug Toy" aria-pressed="false" aria-label="Save Rope Tug Toy to your list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 6.6 4.5 4.5 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg></button>
+    <div class="product-card__body">
+      <a class="product-card__name" href="/PawPals/shop/rope-tug" data-link>Rope Tug Toy</a>
+      <p class="product-card__blurb">Braided cotton rope for the serious tugger.</p>
+      <div class="product-card__foot">
+        <span class="product-card__price">$12</span>
+        <button class="product-card__add" type="button" data-add-to-cart="rope-tug" aria-label="Add Rope Tug Toy to basket"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9h16l-1.4 9.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8L4 9Z"/><path d="M8.5 9 12 3.5 15.5 9"/></svg></button>
+      </div>
+    </div>
+  </article><article class="product-card">
+    <a class="product-card__media" href="/PawPals/shop/rubber-chew" data-link aria-label="View Natural Rubber Chew">
+      <img src="/PawPals/products/rubber-chew.webp" alt="Sage-green natural rubber bone-shaped dog chew toy" width="900" height="900" loading="lazy" decoding="async" />
+    </a>
+    <span class="tag tag--blush product-card__badge">New</span>
+    <button class="product-card__wish" type="button" data-wishlist="rubber-chew" data-name="Natural Rubber Chew" aria-pressed="false" aria-label="Save Natural Rubber Chew to your list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 6.6 4.5 4.5 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg></button>
+    <div class="product-card__body">
+      <a class="product-card__name" href="/PawPals/shop/rubber-chew" data-link>Natural Rubber Chew</a>
+      <p class="product-card__blurb">A treat pocket for the busy-minded dog.</p>
+      <div class="product-card__foot">
+        <span class="product-card__price">$14</span>
+        <button class="product-card__add" type="button" data-add-to-cart="rubber-chew" aria-label="Add Natural Rubber Chew to basket"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9h16l-1.4 9.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8L4 9Z"/><path d="M8.5 9 12 3.5 15.5 9"/></svg></button>
+      </div>
+    </div>
+  </article><article class="product-card">
+    <a class="product-card__media" href="/PawPals/shop/woven-collar" data-link aria-label="View Woven Collar">
+      <img src="/PawPals/products/collar.webp" alt="Sage-green woven cotton dog collar with a brass buckle" width="900" height="900" loading="lazy" decoding="async" />
+    </a>
+    
+    <button class="product-card__wish" type="button" data-wishlist="woven-collar" data-name="Woven Collar" aria-pressed="false" aria-label="Save Woven Collar to your list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 6.6 4.5 4.5 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg></button>
+    <div class="product-card__body">
+      <a class="product-card__name" href="/PawPals/shop/woven-collar" data-link>Woven Collar</a>
+      <p class="product-card__blurb">Soft cotton weave with a brass buckle.</p>
+      <div class="product-card__foot">
+        <span class="product-card__price">$18</span>
+        <button class="product-card__add" type="button" data-add-to-cart="woven-collar" aria-label="Add Woven Collar to basket"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9h16l-1.4 9.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8L4 9Z"/><path d="M8.5 9 12 3.5 15.5 9"/></svg></button>
+      </div>
+    </div>
+  </article><article class="product-card">
+    <a class="product-card__media" href="/PawPals/shop/canvas-carrier" data-link aria-label="View Canvas Pet Carrier">
+      <img src="/PawPals/products/carrier.webp" alt="Cream canvas pet carrier with leather handles and mesh panels" width="900" height="900" loading="lazy" decoding="async" />
+    </a>
+    <span class="tag tag--sage product-card__badge">New</span>
+    <button class="product-card__wish" type="button" data-wishlist="canvas-carrier" data-name="Canvas Pet Carrier" aria-pressed="false" aria-label="Save Canvas Pet Carrier to your list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 6.6 4.5 4.5 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg></button>
+    <div class="product-card__body">
+      <a class="product-card__name" href="/PawPals/shop/canvas-carrier" data-link>Canvas Pet Carrier</a>
+      <p class="product-card__blurb">A soft landing for the journey.</p>
+      <div class="product-card__foot">
+        <span class="product-card__price">$68</span>
+        <button class="product-card__add" type="button" data-add-to-cart="canvas-carrier" aria-label="Add Canvas Pet Carrier to basket"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9h16l-1.4 9.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8L4 9Z"/><path d="M8.5 9 12 3.5 15.5 9"/></svg></button>
+      </div>
+    </div>
+  </article><article class="product-card">
+    <a class="product-card__media" href="/PawPals/shop/calming-chews" data-link aria-label="View Calming Chew Set">
+      <img src="/PawPals/products/chews.webp" alt="Glass jar of amber calming chews with a cream lid" width="900" height="900" loading="lazy" decoding="async" />
+    </a>
+    <span class="tag tag--sand product-card__badge">Vet approved</span>
+    <button class="product-card__wish" type="button" data-wishlist="calming-chews" data-name="Calming Chew Set" aria-pressed="false" aria-label="Save Calming Chew Set to your list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 6.6 4.5 4.5 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg></button>
+    <div class="product-card__body">
+      <a class="product-card__name" href="/PawPals/shop/calming-chews" data-link>Calming Chew Set</a>
+      <p class="product-card__blurb">Chamomile and L-theanine soft chews.</p>
+      <div class="product-card__foot">
+        <span class="product-card__price">$15</span>
+        <button class="product-card__add" type="button" data-add-to-cart="calming-chews" aria-label="Add Calming Chew Set to basket"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9h16l-1.4 9.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8L4 9Z"/><path d="M8.5 9 12 3.5 15.5 9"/></svg></button>
+      </div>
+    </div>
+  </article><article class="product-card">
+    <a class="product-card__media" href="/PawPals/shop/dental-kit" data-link aria-label="View Dental Care Kit">
+      <img src="/PawPals/products/dental-kit.webp" alt="Bamboo pet toothbrush and toothpaste on a cream tray" width="900" height="900" loading="lazy" decoding="async" />
+    </a>
+    <span class="tag tag--sage product-card__badge">Vet approved</span>
+    <button class="product-card__wish" type="button" data-wishlist="dental-kit" data-name="Dental Care Kit" aria-pressed="false" aria-label="Save Dental Care Kit to your list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 6.6 4.5 4.5 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10Z"/></svg></button>
+    <div class="product-card__body">
+      <a class="product-card__name" href="/PawPals/shop/dental-kit" data-link>Dental Care Kit</a>
+      <p class="product-card__blurb">A simple start for a healthier mouth.</p>
+      <div class="product-card__foot">
+        <span class="product-card__price">$19</span>
+        <button class="product-card__add" type="button" data-add-to-cart="dental-kit" aria-label="Add Dental Care Kit to basket"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 9h16l-1.4 9.2a2 2 0 0 1-2 1.8H7.4a2 2 0 0 1-2-1.8L4 9Z"/><path d="M8.5 9 12 3.5 15.5 9"/></svg></button>
+      </div>
+    </div>
+  </article>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <main id="app"></main>
+  <section class="section section--flush-top" aria-labelledby="collections-heading">
+    <div class="container">
+      <div class="section-head">
+    <div class="section-head__copy">
+      <h2 id="collections-heading">Collections</h2>
+      <p class="section-head__sub">Shop by the way your pet lives.</p>
+    </div>
+    <div class="section-head__actions">
+      
+      
+    </div>
+  </div>
+      <div class="collection-grid">
+        <a class="collection-card" href="/PawPals/shop" data-link>
+    <div class="collection-card__media-wrap">
+      <div class="collection-card__media">
+        <img src="/PawPals/products/carrier.webp" alt="Cream canvas PawPals pet carrier with leather handles" width="900" height="900" loading="lazy" decoding="async" />
+      </div>
+      <span class="collection-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    <ellipse cx="6.7" cy="10.3" rx="2" ry="2.6" transform="rotate(-20 6.7 10.3)"/>
+    <ellipse cx="10.2" cy="6.3" rx="2" ry="2.8"/>
+    <ellipse cx="13.8" cy="6.3" rx="2" ry="2.8"/>
+    <ellipse cx="17.3" cy="10.3" rx="2" ry="2.6" transform="rotate(20 17.3 10.3)"/>
+    <path d="M12 13.2c-2.9 0-5.3 2.1-5.3 4.5 0 2 1.6 3.3 3.5 3.3 1 0 1.4-.5 1.8-.5s.8.5 1.8.5c1.9 0 3.5-1.3 3.5-3.3 0-2.4-2.4-4.5-5.3-4.5Z"/>
+  </svg></span>
+    </div>
+    <div class="collection-card__body">
+      <h3>Dogs & cats</h3>
+      <p>Everyday essentials for every companion.</p>
+      <span class="collection-card__link">Shop now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+    </div>
+  </a><a class="collection-card" href="/PawPals/shop?category=toys" data-link>
+    <div class="collection-card__media-wrap">
+      <div class="collection-card__media">
+        <img src="/PawPals/products/rubber-chew.webp" alt="Sage-green natural rubber dog chew toy" width="900" height="900" loading="lazy" decoding="async" />
+      </div>
+      <span class="collection-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3c.7 4.6 2.4 6.3 7 7-4.6.7-6.3 2.4-7 7-.7-4.6-2.4-6.3-7-7 4.6-.7 6.3-2.4 7-7Z"/></svg></span>
+    </div>
+    <div class="collection-card__body">
+      <h3>Toys & play</h3>
+      <p>Tug, chase and a little gentle chaos.</p>
+      <span class="collection-card__link">Shop now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+    </div>
+  </a><a class="collection-card" href="/PawPals/shop?category=home" data-link>
+    <div class="collection-card__media-wrap">
+      <div class="collection-card__media">
+        <img src="/PawPals/products/cat-cave.webp" alt="Soft grey felt cat cave with a cream cushion" width="900" height="900" loading="lazy" decoding="async" />
+      </div>
+      <span class="collection-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 18v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7M3 18h18M3 18v2M21 18v2M6 9V6.5A1.5 1.5 0 0 1 7.5 5h9A1.5 1.5 0 0 1 18 6.5V9"/></svg></span>
+    </div>
+    <div class="collection-card__body">
+      <h3>Home & comfort</h3>
+      <p>Soft places to land at the end of the day.</p>
+      <span class="collection-card__link">Shop now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+    </div>
+  </a><a class="collection-card" href="/PawPals/shop?category=grooming" data-link>
+    <div class="collection-card__media-wrap">
+      <div class="collection-card__media">
+        <img src="/PawPals/products/shampoo.webp" alt="Amber glass PawPals pet shampoo bottle with a sage pump" width="900" height="900" loading="lazy" decoding="async" />
+      </div>
+      <span class="collection-card__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6.5" cy="7" r="2.6"/><circle cx="6.5" cy="17" r="2.6"/><path d="M8.7 8.6 20 19M8.7 15.4 20 5"/></svg></span>
+    </div>
+    <div class="collection-card__body">
+      <h3>Grooming & care</h3>
+      <p>Gentle washes, brushes and daily care.</p>
+      <span class="collection-card__link">Shop now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+    </div>
+  </a>
+      </div>
+    </div>
+  </section>
 
-  <footer>
-    <p>&copy; 2026 PawPals Pet Clinic</p>
+  <section class="section" aria-labelledby="edit-heading">
+    <div class="container">
+      <div class="clinic-edit">
+        <div class="clinic-edit__media">
+          <div class="clinic-edit__frame">
+            <img src="/PawPals/products/bed.webp" alt="Grey bouclé PawPals pet bed with a cream cushion" width="900" height="900" loading="lazy" decoding="async" />
+          </div>
+          <div class="clinic-edit__note">
+            <span class="clinic-edit__note-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.4 3 8 7 9.5 4-1.5 7-5.1 7-9.5V6l-7-3Z"/><path d="m9 12 2 2 4-4.5"/></svg></span>
+            <div>
+              <strong>Chosen by the clinic team</strong>
+              <p>Nothing we would not use at home.</p>
+            </div>
+          </div>
+        </div>
+        <div class="clinic-edit__copy">
+          <span class="care-band__kicker">The clinic edit</span>
+          <h2 id="edit-heading">A small shelf, chosen slowly.</h2>
+          <p>We would rather stock a small shelf we believe in than a warehouse we do not. Every item is checked by the team, used in the clinic and chosen for a real job — not for a trend.</p>
+          <ol class="clinic-edit__list">
+            <li><span aria-hidden="true">01</span><div><h3>Vet-approved first</h3><p>If it is on the shelf, someone here has used it on their own pet.</p></div></li>
+            <li><span aria-hidden="true">02</span><div><h3>Useful, not just cute</h3><p>Beds that wash, toys that last, food that suits a sensitive stomach.</p></div></li>
+            <li><span aria-hidden="true">03</span><div><h3>Honest advice, always</h3><p>We will tell you when the cheaper option is the better one.</p></div></li>
+          </ol>
+          <div class="clinic-edit__actions">
+            <a class="btn btn--primary" href="/PawPals/shop" data-link>Shop the shelf</a>
+            <a class="btn btn--ghost" href="/PawPals/about" data-link>Meet the team</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="clinic-heading">
+    <div class="container">
+      <div class="care-band">
+        <div class="care-band__intro">
+          <span class="care-band__kicker">The clinic</span>
+          <h2 id="clinic-heading">Care when they need it, calm when they don't.</h2>
+          <p>Same-day appointments, in-house lab work and a team that sits on the floor with the nervous ones. If you are not sure what to book, start with a wellness exam.</p>
+          <div class="care-band__actions">
+            <a class="btn btn--primary" href="/PawPals/appointment" data-link>Book a visit</a>
+            <a class="btn btn--ghost" href="/PawPals/services" data-link>Explore services</a>
+          </div>
+        </div>
+        <ul class="care-list">
+          <li>
+                <span class="care-list__num" aria-hidden="true">01</span>
+                <div>
+                  <h3>Wellness exams</h3>
+                  <p>A full check-up and a plan for the year ahead.</p>
+                </div>
+                <span class="care-list__note">30 min</span>
+              </li><li>
+                <span class="care-list__num" aria-hidden="true">02</span>
+                <div>
+                  <h3>Vaccinations</h3>
+                  <p>Core and lifestyle vaccines, with gentle reminders.</p>
+                </div>
+                <span class="care-list__note">15 min</span>
+              </li><li>
+                <span class="care-list__num" aria-hidden="true">03</span>
+                <div>
+                  <h3>Dental care</h3>
+                  <p>Checks, cleaning and treatment under monitoring.</p>
+                </div>
+                <span class="care-list__note">Half day</span>
+              </li><li>
+                <span class="care-list__num" aria-hidden="true">04</span>
+                <div>
+                  <h3>Urgent care</h3>
+                  <p>Same-day visits and a 24/7 emergency line.</p>
+                </div>
+                <span class="care-list__note">Same day</span>
+              </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="plan-heading">
+    <div class="container">
+      <div class="plan-band">
+        <div class="plan-band__copy">
+          <span class="care-band__kicker">The care plan</span>
+          <h2 id="plan-heading">Care, on a calmer schedule.</h2>
+          <p>One monthly plan for the routine care: the yearly exams, the next vaccine and the small questions in between. No spreadsheets, and no surprises at the desk.</p>
+          <ul class="plan-benefits">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4.5 12.5 5 5 10-11"/></svg> Two wellness exams a year</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4.5 12.5 5 5 10-11"/></svg> Vaccine and dental reminders</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m4.5 12.5 5 5 10-11"/></svg> 10% off the shelf and grooming</li>
+          </ul>
+          <a class="btn btn--primary" href="/PawPals/membership" data-link>Explore the care plan</a>
+        </div>
+        <div class="plan-visual" aria-hidden="true">
+          <div class="plan-card">
+            <div class="plan-card__top">
+              <span class="plan-card__brand">PawPals</span>
+              <span class="plan-card__label">Care Plan</span>
+            </div>
+            <span class="plan-card__paw"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+    <ellipse cx="6.7" cy="10.3" rx="2" ry="2.6" transform="rotate(-20 6.7 10.3)"/>
+    <ellipse cx="10.2" cy="6.3" rx="2" ry="2.8"/>
+    <ellipse cx="13.8" cy="6.3" rx="2" ry="2.8"/>
+    <ellipse cx="17.3" cy="10.3" rx="2" ry="2.6" transform="rotate(20 17.3 10.3)"/>
+    <path d="M12 13.2c-2.9 0-5.3 2.1-5.3 4.5 0 2 1.6 3.3 3.5 3.3 1 0 1.4-.5 1.8-.5s.8.5 1.8.5c1.9 0 3.5-1.3 3.5-3.3 0-2.4-2.4-4.5-5.3-4.5Z"/>
+  </svg></span>
+            <div class="plan-card__meta"><span>No. 026</span><span>2026</span></div>
+            <div class="plan-card__foot"><span>FOR EVERY PAW</span><span>MAPLEWOOD, OR</span></div>
+          </div>
+          <span class="plan-chip plan-chip--a">2 wellness exams</span>
+          <span class="plan-chip plan-chip--b">10% off the shelf</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="journal-heading">
+    <div class="container">
+      <div class="section-head">
+    <div class="section-head__copy">
+      <h2 id="journal-heading">From the care journal</h2>
+      <p class="section-head__sub">Practical notes from the clinic team, written for real life.</p>
+    </div>
+    <div class="section-head__actions">
+      <a class="section-head__link" href="/PawPals/journal" data-link>Read the journal<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      
+    </div>
+  </div>
+      <div class="journal-grid">
+        <a class="journal-card" href="/PawPals/journal/first-visit" data-link>
+    <div class="journal-card__media">
+      <img src="/PawPals/journal/first-visit.webp" alt="A veterinarian gently examining a golden puppy in a bright clinic room" width="1200" height="800" loading="lazy" decoding="async" />
+    </div>
+    <div class="journal-card__body">
+      <span class="journal-card__meta">Clinic notes · 4 min read</span>
+      <h3>What actually happens at a first visit</h3>
+      <p>A first appointment is mostly conversation and a careful nose-to-tail check. Here is the shape of it, so the unknown feels a little smaller.</p>
+      <span class="journal-card__link">Read the note <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+    </div>
+  </a><a class="journal-card" href="/PawPals/journal/dental-care" data-link>
+    <div class="journal-card__media">
+      <img src="/PawPals/journal/dental-care.webp" alt="A happy dog beside a bamboo toothbrush and pet toothpaste on a cream towel" width="1200" height="800" loading="lazy" decoding="async" />
+    </div>
+    <div class="journal-card__body">
+      <span class="journal-card__meta">Prevention · 5 min read</span>
+      <h3>Dental care starts before the bad breath</h3>
+      <p>Bad breath is a symptom, not a personality. Small dental problems are easier to manage when they are still small — and pets are very good at hiding them.</p>
+      <span class="journal-card__link">Read the note <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+    </div>
+  </a><a class="journal-card" href="/PawPals/journal/calm-visits" data-link>
+    <div class="journal-card__media">
+      <img src="/PawPals/journal/calm-visits.webp" alt="A grey tabby cat resting in a soft carrier with a cream blanket" width="1200" height="800" loading="lazy" decoding="async" />
+    </div>
+    <div class="journal-card__body">
+      <span class="journal-card__meta">Low-stress care · 4 min read</span>
+      <h3>A calmer vet visit, in five small steps</h3>
+      <p>A vet visit is a big day for a small animal. These five habits make the appointment easier before anyone reaches the clinic door.</p>
+      <span class="journal-card__link">Read the note <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+    </div>
+  </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="newsletter">
+        <div class="newsletter__intro">
+          <span class="newsletter__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg></span>
+          <div>
+            <h2>Good things, once a month.</h2>
+            <p>Seasonal care notes, new arrivals and clinic news. No noise, no daily emails.</p>
+          </div>
+        </div>
+        <form class="newsletter__form" id="newsletter-form" novalidate>
+          <label class="visually-hidden" for="newsletter-email">Your email address</label>
+          <input id="newsletter-email" name="email" type="email" placeholder="Your email address" autocomplete="email" required />
+          <button class="btn btn--primary" type="submit">Subscribe</button>
+        </form>
+        <p class="newsletter__status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="/PawPals/" data-link aria-label="PawPals home">
+            <span class="brand__mark">
+              <svg viewBox="0 0 40 40" fill="currentColor" aria-hidden="true">
+                <ellipse cx="12.4" cy="17.2" rx="2.6" ry="3.4" transform="rotate(-20 12.4 17.2)" />
+                <ellipse cx="17.6" cy="12.7" rx="2.6" ry="3.7" />
+                <ellipse cx="22.4" cy="12.7" rx="2.6" ry="3.7" />
+                <ellipse cx="27.6" cy="17.2" rx="2.6" ry="3.4" transform="rotate(20 27.6 17.2)" />
+                <path d="M20 21.6c-4.4 0-8 3.2-8 6.8 0 3 2.3 5 5.2 5 1.5 0 2.1-.8 2.8-.8s1.3.8 2.8.8c2.9 0 5.2-2 5.2-5 0-3.6-3.6-6.8-8-6.8Z" />
+              </svg>
+            </span>
+            <span class="brand__word"><span>Paw</span><span>Pals</span></span>
+          </a>
+          <p>Neighbourhood care for every paw. A small clinic and a considered shelf on Willow Lane.</p>
+          <div class="footer-contact">
+            <a href="tel:+15550142288">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.8 9 3.2l1.6 4.1-1.9 1.5a12.5 12.5 0 0 0 6.5 6.5l1.5-1.9 4.1 1.6-.6 2.4a2.4 2.4 0 0 1-2.6 1.8C10.4 18.2 5.8 13.6 4.8 6.4a2.4 2.4 0 0 1 1.8-2.6Z" /></svg>
+              (555) 014-2288
+            </a>
+            <a href="mailto:hello@pawpals.clinic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5" /><path d="m4 7 8 6 8-6" /></svg>
+              hello@pawpals.clinic
+            </a>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.4-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 15.6 12 21 12 21Z" /><circle cx="12" cy="10.3" r="2.4" /></svg>
+              48 Willow Lane, Maplewood, OR
+            </span>
+          </div>
+          <p class="footer-credit">Free website template · built by <a href="https://www.jawadiftikhar.com" target="_blank" rel="noopener">Jawad Iftikhar</a> · <a href="/PawPals/template" data-link>template details</a></p>
+        </div>
+
+        <nav class="footer-col" aria-label="Shop">
+          <h2>Shop</h2>
+          <ul>
+            <li><a href="/PawPals/shop" data-link>Everything</a></li>
+            <li><a href="/PawPals/shop?category=food" data-link>Food &amp; treats</a></li>
+            <li><a href="/PawPals/shop?category=toys" data-link>Toys</a></li>
+            <li><a href="/PawPals/shop?category=home" data-link>Home &amp; comfort</a></li>
+            <li><a href="/PawPals/shop?category=grooming" data-link>Grooming</a></li>
+            <li><a href="/PawPals/shop?category=walk" data-link>Walk &amp; travel</a></li>
+            <li><a href="/PawPals/shop?category=care" data-link>Health &amp; care</a></li>
+            <li><a href="/PawPals/cart" data-link>Basket</a></li>
+            <li><a href="/PawPals/wishlist" data-link>Saved items</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-col" aria-label="Clinic">
+          <h2>Clinic</h2>
+          <ul>
+            <li><a href="/PawPals/services" data-link>Services</a></li>
+            <li><a href="/PawPals/appointment" data-link>Book a visit</a></li>
+            <li><a href="/PawPals/membership" data-link>Care plan</a></li>
+            <li><a href="/PawPals/journal" data-link>Journal</a></li>
+            <li><a href="/PawPals/about" data-link>About us</a></li>
+            <li><a href="/PawPals/faq" data-link>Good questions</a></li>
+            <li><a href="/PawPals/contact" data-link>Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h2>Visit</h2>
+          <address>
+            48 Willow Lane<br />
+            Maplewood, OR 97040
+          </address>
+          <div class="footer-hours">
+            <div><span>Mon–Fri</span><span>8:00–18:00</span></div>
+            <div><span>Saturday</span><span>9:00–14:00</span></div>
+            <div><span>Sunday</span><span>Closed</span></div>
+            <div><span>Emergency</span><span>24/7</span></div>
+          </div>
+          <p class="footer-directions">
+            <a href="https://www.openstreetmap.org/search?query=Willow%20Lane%20Maplewood%20Oregon" target="_blank" rel="noopener">Get directions</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-base">
+        <p>© 2026 PawPals Pet Clinic. All paws reserved.</p>
+        <div class="footer-base__right">
+          <a href="https://github.com/jawadiftikhar-dev/PawPals/archive/refs/heads/main.zip" target="_blank" rel="noopener">Download source</a>
+          <a href="https://github.com/jawadiftikhar-dev/PawPals" target="_blank" rel="noopener">GitHub</a>
+          <a href="/PawPals/template" data-link>Template</a>
+          <button id="install-btn" class="btn btn--text" type="button" hidden>Install the app</button>
+          <nav class="footer-legal" aria-label="Legal and contact">
+            <a href="/PawPals/privacy" data-link>Privacy</a>
+            <a href="/PawPals/terms" data-link>Terms</a>
+            <a href="/PawPals/contact" data-link>Contact</a>
+          </nav>
+        </div>
+      </div>
+    </div>
   </footer>
-
-  <script>
-    (function () {
-      var redirect = sessionStorage.getItem('redirect');
-      sessionStorage.removeItem('redirect');
-      if (redirect && redirect !== location.href) {
-        var path = new URL(redirect).pathname;
-        history.replaceState(null, '', path);
-        window.dispatchEvent(new PopStateEvent('popstate'));
-      }
-    })();
-  </script>
 
 </body>
 

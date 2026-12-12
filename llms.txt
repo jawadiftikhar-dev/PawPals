@@ -1,0 +1,45 @@
+# PawPals Pet Clinic — free website template
+
+> A free, open-source multipage pet clinic and shop website template built with Vite, vanilla JavaScript and PWA. Download the source, change the brand, or hire Jawad Iftikhar for a custom build.
+
+PawPals is a fictional demo clinic and shop. The site is prerendered static HTML, enhanced by a small vanilla-JS router, and works offline once visited. The full source is on GitHub: https://github.com/jawadiftikhar-dev/PawPals
+
+## Main pages
+
+- [Home](https://jawadiftikhar-dev.github.io/PawPals/): the clinic, the shop, opening hours and the booking action.
+- [Services](https://jawadiftikhar-dev.github.io/PawPals/services): wellness, dental, diagnostics, surgery, grooming and urgent care.
+- [Shop](https://jawadiftikhar-dev.github.io/PawPals/shop): 16 products across beds, bowls, toys, food, grooming, walk gear and daily care, with filters, saved items and a basket.
+- [Care plan](https://jawadiftikhar-dev.github.io/PawPals/membership): a monthly plan for routine exams, vaccines and dental care.
+- [Journal](https://jawadiftikhar-dev.github.io/PawPals/journal): practical pet-care notes from the clinic team.
+- [Basket](https://jawadiftikhar-dev.github.io/PawPals/cart) and [saved items](https://jawadiftikhar-dev.github.io/PawPals/wishlist): local-first shopping pages.
+- [Free website template](https://jawadiftikhar-dev.github.io/PawPals/template): what is included, download links and custom-build contact details.
+- [Book a visit](https://jawadiftikhar-dev.github.io/PawPals/appointment): appointment request form.
+- [About](https://jawadiftikhar-dev.github.io/PawPals/about): the clinic, its values and the team.
+- [Contact](https://jawadiftikhar-dev.github.io/PawPals/contact): address, hours, phone and a contact form.
+- [FAQ](https://jawadiftikhar-dev.github.io/PawPals/faq): answers to common questions.
+- [Privacy](https://jawadiftikhar-dev.github.io/PawPals/privacy) and [Terms](https://jawadiftikhar-dev.github.io/PawPals/terms).
+- [Sitemap](https://jawadiftikhar-dev.github.io/PawPals/sitemap.xml)
+
+## Source & customization
+
+- GitHub repository: https://github.com/jawadiftikhar-dev/PawPals
+- Download ZIP: https://github.com/jawadiftikhar-dev/PawPals/archive/refs/heads/main.zip
+- License: MIT
+- Built by Jawad Iftikhar: https://www.jawadiftikhar.com
+- Hire for a custom website: https://www.jawadiftikhar.com#contact
+- Email: hello@jawadiftikhar.com
+- WhatsApp: +92 307 6987496
+- All projects: https://www.jawadiftikhar.com/projects
+
+## Contact
+
+- Clinic phone: (555) 014-2288
+- Emergency line, answered 24/7: (555) 014-9111
+- Clinic email: hello@pawpals.clinic
+- Address: 48 Willow Lane, Maplewood, OR 97040
+
+## Notes
+
+- Every appointment request is a request, not a confirmed booking; the clinic confirms by email.
+- Shop pickup is free; local delivery is $4.
+- This site is a demo and the clinic, address and prices are fictional.

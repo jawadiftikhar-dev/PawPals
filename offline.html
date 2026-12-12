@@ -3,59 +3,106 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Offline — PawPals</title>
+    <title>Offline · PawPals Pet Clinic</title>
+    <meta name="robots" content="noindex" />
     <style>
       :root {
-        --primary: #2e7d6b;
-        --muted: #5f6b68;
+        color-scheme: light;
+        --page: #f7f8f7;
+        --panel: #c8cfcd;
+        --ink: #111413;
+        --soft: #4c5451;
+        --line: #e2e6e4;
+        --media: #efeae0;
       }
+      * { box-sizing: border-box; }
       body {
         margin: 0;
-        font-family: system-ui, -apple-system, sans-serif;
-        background: #fdfdfb;
-        color: #1a1a1a;
-        display: flex;
-        align-items: center;
-        justify-content: center;
         min-height: 100vh;
-        text-align: center;
-        padding: 2rem;
+        display: grid;
+        place-items: center;
+        padding: 20px;
+        background: var(--page);
+        color: var(--ink);
+        font-family: 'Segoe UI', system-ui, sans-serif;
       }
-      .offline-card {
-        max-width: 480px;
+      .card {
+        width: min(620px, 100%);
+        padding: clamp(28px, 7vw, 64px);
+        background: var(--panel);
+        border-radius: 28px;
+        text-align: center;
+      }
+      .paw {
+        width: 64px;
+        height: 64px;
+        margin: 0 auto 22px;
+        display: grid;
+        place-items: center;
+        border-radius: 50%;
+        background: var(--ink);
+        color: var(--page);
+      }
+      .eyebrow {
+        margin: 0 0 12px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--soft);
       }
       h1 {
-        font-size: 2rem;
-        margin-bottom: 0.5rem;
-        color: var(--primary);
+        margin: 0;
+        font-size: clamp(2.2rem, 8vw, 3.6rem);
+        line-height: 0.94;
+        letter-spacing: -0.04em;
+        text-transform: uppercase;
+        font-weight: 900;
       }
       p {
-        color: var(--muted);
+        max-width: 40ch;
+        margin: 16px auto 26px;
+        color: var(--soft);
         line-height: 1.6;
-        margin-bottom: 1.5rem;
       }
-      .btn {
-        display: inline-block;
-        background: var(--primary);
-        color: white;
-        padding: 0.75rem 1.5rem;
-        border-radius: 12px;
+      a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 48px;
+        padding: 12px 24px;
+        border-radius: 999px;
+        background: var(--ink);
+        color: var(--page);
         text-decoration: none;
         font-weight: 600;
       }
-      .btn:hover {
-        background: #1f5a4d;
+      a:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+      .foot {
+        margin-top: 26px;
+        padding-top: 18px;
+        border-top: 1px solid rgb(17 20 19 / 0.14);
+        font-size: 12px;
+        color: var(--soft);
       }
     </style>
   </head>
   <body>
-    <div class="offline-card">
-      <h1>You're offline 🐾</h1>
-      <p>
-        PawPals works offline for previously visited pages, but this one
-        hasn't been cached yet. Reconnect and try again.
-      </p>
-      <a href="/PawPals/" class="btn">Back to Home</a>
-    </div>
+    <main class="card">
+      <div class="paw" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="34" height="34" fill="currentColor">
+          <ellipse cx="12.4" cy="17.2" rx="2.6" ry="3.4" transform="rotate(-20 12.4 17.2)" />
+          <ellipse cx="17.6" cy="12.7" rx="2.6" ry="3.7" />
+          <ellipse cx="22.4" cy="12.7" rx="2.6" ry="3.7" />
+          <ellipse cx="27.6" cy="17.2" rx="2.6" ry="3.4" transform="rotate(20 27.6 17.2)" />
+          <path d="M20 21.6c-4.4 0-8 3.2-8 6.8 0 3 2.3 5 5.2 5 1.5 0 2.1-.8 2.8-.8s1.3.8 2.8.8c2.9 0 5.2-2 5.2-5 0-3.6-3.6-6.8-8-6.8Z" />
+        </svg>
+      </div>
+      <p class="eyebrow">PawPals Pet Clinic</p>
+      <h1>You are offline</h1>
+      <p>This page has not been saved for offline reading yet. Reconnect and try again, or head back to a page you have already visited.</p>
+      <a href="/PawPals/">Back to PawPals</a>
+      <p class="foot">Emergency line · (555) 014-9111 · answered 24/7</p>
+    </main>
   </body>
 </html>
