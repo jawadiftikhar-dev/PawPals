@@ -1,6 +1,10 @@
 import { icons } from '../components/icons.js';
 import { ctaBand, pageIntro, sectionHead } from '../components/templates.js';
+import { formatPrice } from '../data/products.js';
+import { site } from '../data/site.js';
 import { withBase } from '../lib/paths.js';
+
+const fee = formatPrice(site.deliveryFee);
 
 const options = [
   {
@@ -12,8 +16,8 @@ const options = [
   {
     icon: icons.truck,
     title: 'Local delivery',
-    price: '$4',
-    text: 'Same-day around Maplewood for orders placed before noon. We will text before we arrive.',
+    price: fee,
+    text: 'Same-day around Islamabad for orders placed before noon. We will text before we arrive.',
   },
   {
     icon: icons.returns,
@@ -29,7 +33,7 @@ export function deliveryPage() {
     title: 'Delivery & returns',
     lede: 'A small shelf should be easy to get home. Pick up at the desk, have it delivered locally, or bring it back if it is not right.',
     crumbs: [{ label: 'Delivery & returns' }],
-    aside: '<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Free pickup · $4 local delivery · 30-day returns</p>',
+    aside: `<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Free pickup · ${fee} local delivery · 30-day returns</p>`,
   })}
 
   <div class="container">
@@ -54,7 +58,7 @@ export function deliveryPage() {
       <ol class="delivery-steps">
         <li><span aria-hidden="true">01</span><h3>Order before noon</h3><p>Place your order online and choose pickup or local delivery at checkout.</p></li>
         <li><span aria-hidden="true">02</span><h3>We pack it</h3><p>The clinic team checks the order, packs it carefully and emails you when it is ready.</p></li>
-        <li><span aria-hidden="true">03</span><h3>Pick it up or stay in</h3><p>Collect at the front desk, or let us bring it to your door around Maplewood.</p></li>
+        <li><span aria-hidden="true">03</span><h3>Pick it up or stay in</h3><p>Collect at the front desk, or let us bring it to your door around Islamabad.</p></li>
       </ol>
     </section>
 
@@ -69,7 +73,7 @@ export function deliveryPage() {
         <div class="accordion">
           <details>
             <summary>How fast is local delivery?<svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-            <p class="accordion__body">Orders placed before noon are usually delivered the same day around Maplewood. Orders after noon go out the next working day.</p>
+            <p class="accordion__body">Orders placed before noon are usually delivered the same day around Islamabad. Orders after noon go out the next working day.</p>
           </details>
           <details>
             <summary>Can I collect after hours?<svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
@@ -80,8 +84,8 @@ export function deliveryPage() {
             <p class="accordion__body">Unopened products can be returned within 30 days with a receipt. Chews and gift cards are final sale. Anything faulty is replaced regardless.</p>
           </details>
           <details>
-            <summary>Do you deliver outside Maplewood?<svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-            <p class="accordion__body">Local delivery covers Maplewood and the immediate streets around Willow Lane. For further afield, choose pickup or call and we will help you arrange a courier.</p>
+            <summary>Do you deliver outside Islamabad?<svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
+            <p class="accordion__body">Local delivery covers F-7, F-6, F-8, Blue Area and the nearby sectors. For further afield, choose pickup or call and we will help you arrange a courier.</p>
           </details>
         </div>
       </div>

@@ -18,7 +18,7 @@ function productSchema(product) {
     offers: {
       '@type': 'Offer',
       price: product.price.toFixed(2),
-      priceCurrency: 'USD',
+      priceCurrency: 'PKR',
       availability: 'https://schema.org/InStock',
       url: `${site.url}/shop/${product.slug}`,
     },
@@ -34,6 +34,7 @@ export function productPage(params) {
     (entry) => entry.category === product.category && entry.slug !== product.slug
   );
   const related = (sameCategory.length ? sameCategory : products.filter((entry) => entry.slug !== product.slug)).slice(0, 3);
+  const shelfNumber = String(products.indexOf(product) + 1).padStart(2, '0');
 
   return `
   <div class="container">
@@ -47,12 +48,16 @@ export function productPage(params) {
       </nav>
 
       <div class="product-detail">
-        <div class="product-detail__media">
+        <figure class="product-detail__media">
           <img src="${withBase(product.image)}" alt="${product.imageAlt}" width="900" height="900" fetchpriority="high" decoding="async" />
-        </div>
+          <figcaption class="product-detail__caption">PawPals shelf · Islamabad · No. ${shelfNumber}</figcaption>
+        </figure>
 
         <div class="product-detail__info">
-          <span class="tag tag--${product.badgeTone ?? 'sage'}">${product.categoryLabel}</span>
+          <div class="product-detail__kickers">
+            <span class="tag tag--${product.badgeTone ?? 'sage'}">${product.categoryLabel}</span>
+            <span class="product-shelf-no">Shelf no. ${shelfNumber}</span>
+          </div>
           <h1>${product.name}</h1>
           <div class="product-detail__price-row">
             <p class="product-detail__price">${formatPrice(product.price)}</p>
@@ -60,14 +65,19 @@ export function productPage(params) {
           </div>
           <p class="product-detail__desc">${product.description}</p>
 
+          <div class="product-why">
+            <span class="product-why__label">Why the clinic keeps it</span>
+            <p>${product.why}</p>
+          </div>
+
           <ul class="product-meta">
             ${
               product.service
-                ? `<li>${icons.calendar} Booked with the clinic team</li>
+                ?`<li>${icons.calendar} Booked with the clinic team</li>
                    <li>${icons.clock} 45-minute appointment</li>
                    <li>${icons.returns} Free reschedule with 24 hours’ notice</li>`
                 : `<li>${icons.check} In stock at the clinic</li>
-                   <li>${icons.truck} Free local pickup · $4 delivery</li>
+                   <li>${icons.truck} Free local pickup · ${formatPrice(site.deliveryFee)} delivery</li>
                    <li>${icons.returns} 30-day returns on unopened items</li>`
             }
           </ul>
@@ -81,28 +91,28 @@ export function productPage(params) {
 
           <div class="add-to-cart">
             <div class="qty-stepper">
-              <button type="button" data-qty-down aria-label="Decrease quantity">−</button>
+              <button type="button" data-qty-down aria-label="Decrease quantity">-</button>
               <output id="qty-value" aria-live="polite">1</output>
               <button type="button" data-qty-up aria-label="Increase quantity">+</button>
             </div>
             <button class="btn btn--primary btn--large" type="button" data-add-to-cart-detail="${product.slug}">Add to basket</button>
           </div>
 
-          ${product.service ? '<p class="product-service-note">We will email you after checkout to arrange a time that suits you.</p>' : ''}
+          ${product.service ?'<p class="product-service-note">We will email you after checkout to arrange a time that suits you.</p>' : ''}
 
           <p class="product-notes">
             <span>${icons.shield} Vet-approved picks</span>
-            <span>${icons.paw} Help choosing? Call the clinic</span>
+            <span>${icons.paw} Help choosing?Call the clinic</span>
           </p>
 
           <div class="accordion product-accordions">
             <details>
               <summary>Care &amp; returns<svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-              <p class="accordion__body">${product.service ? 'Appointments can be moved with 24 hours’ notice. If your pet cannot make the visit, call the clinic and we will find another time.' : 'Unopened products can be returned within 30 days with a receipt. Chews and gift cards are final sale; anything faulty is replaced.'}</p>
+              <p class="accordion__body">${product.service ?'Appointments can be moved with 24 hours’ notice. If your pet cannot make the visit, call the clinic and we will find another time.' : 'Unopened products can be returned within 30 days with a receipt. Chews and gift cards are final sale; anything faulty is replaced.'}</p>
             </details>
             <details>
               <summary>Pickup &amp; delivery<svg class="accordion__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary>
-              <p class="accordion__body">${product.service ? 'The clinic team confirms every appointment by email or phone. If you need a different time, just reply to the confirmation.' : `Pickup at the front desk is free. Local delivery is $4 and usually arrives the same day around Maplewood. <a href="${withBase('/delivery')}" data-link>Read delivery &amp; returns</a>.`}</p>
+              <p class="accordion__body">${product.service ?'The clinic team confirms every appointment by email or phone. If you need a different time, just reply to the confirmation.' : `Pickup at the front desk is free. Local delivery is ${formatPrice(site.deliveryFee)} and usually arrives the same day around Islamabad. <a href="${withBase('/delivery')}" data-link>Read delivery &amp; returns</a>.`}</p>
             </details>
           </div>
         </div>
@@ -112,7 +122,7 @@ export function productPage(params) {
 
   ${
     related.length
-      ? `<section class="section">
+      ?`<section class="section">
           <div class="container">
             ${sectionHead({
               title: 'More from the shelf',

@@ -1,13 +1,14 @@
 import { icons } from '../components/icons.js';
 import { pageIntro } from '../components/templates.js';
 import { formatPrice } from '../data/products.js';
+import { site } from '../data/site.js';
 import { withBase } from '../lib/paths.js';
 import { cartTotal, clearCart, getCart, removeFromCart, setQty } from '../lib/cart.js';
 import { submitForm } from '../lib/form-queue.js';
 import { refreshPage } from '../lib/navigate.js';
 import { checked, email, minLength, setupValidation } from '../ui/forms.js';
 
-const DELIVERY_FEE = 4;
+const DELIVERY_FEE = site.deliveryFee;
 
 function emptyCheckout() {
   return `<div class="empty-state">
@@ -33,7 +34,7 @@ export function checkoutPage() {
   if (!lines.length) {
     return `${pageIntro({
       title: 'Checkout',
-      lede: 'Pick up at the front desk for free, or have it delivered locally for $4.',
+      lede: `Pick up at the front desk for free, or have it delivered locally for ${formatPrice(DELIVERY_FEE)}.`,
       crumbs: [{ label: 'Checkout' }],
     })}
     <div class="container" style="padding-top: 24px">${emptyCheckout()}</div>`;
@@ -69,7 +70,7 @@ export function checkoutPage() {
                       <td>${formatPrice(line.product.price)}</td>
                       <td>
                         <div class="qty-stepper">
-                          <button type="button" data-checkout-qty data-delta="-1" aria-label="One fewer ${line.product.name}">−</button>
+                          <button type="button" data-checkout-qty data-delta="-1" aria-label="One fewer ${line.product.name}">-</button>
                           <output aria-label="Quantity">${line.qty}</output>
                           <button type="button" data-checkout-qty data-delta="1" aria-label="One more ${line.product.name}">+</button>
                         </div>
@@ -162,11 +163,11 @@ export function mountCheckout() {
       return;
     }
     const subtotal = cartTotal();
-    const fee = deliverySelected() ? DELIVERY_FEE : 0;
+    const fee = deliverySelected() ?DELIVERY_FEE : 0;
 
     document.querySelector('[data-summary-lines]').innerHTML = summaryLines();
     document.querySelector('[data-subtotal]').textContent = formatPrice(subtotal);
-    document.querySelector('[data-delivery]').textContent = fee ? formatPrice(fee) : 'Free';
+    document.querySelector('[data-delivery]').textContent = fee ?formatPrice(fee) : 'Free';
     document.querySelector('[data-total]').textContent = formatPrice(subtotal + fee);
 
     lines.forEach((line) => {
@@ -232,7 +233,7 @@ export function mountCheckout() {
       qty: line.qty,
       price: line.product.price,
     }));
-    const fee = deliverySelected() ? DELIVERY_FEE : 0;
+    const fee = deliverySelected() ?DELIVERY_FEE : 0;
     const orderNumber = `PP-${Math.random().toString(36).slice(2, 7).toUpperCase()}`;
 
     const result = await submitForm({
@@ -259,8 +260,8 @@ export function mountCheckout() {
     wrap.innerHTML = `<div class="success-panel" tabindex="-1">
       <div style="width:64px;height:64px;margin:0 auto 1rem;border-radius:50%;background:var(--success-soft);display:grid;place-items:center;color:var(--success)">${icons.check}</div>
       <h2>Order placed</h2>
-      <p>Order <strong>${orderNumber}</strong> is in. We will email ${data.email} when it is ready for ${data.fulfilment === 'delivery' ? 'delivery' : 'pickup'}.</p>
-      <p>Questions? Call the clinic and quote your order number.</p>
+      <p>Order <strong>${orderNumber}</strong> is in. We will email ${data.email} when it is ready for ${data.fulfilment === 'delivery' ?'delivery' : 'pickup'}.</p>
+      <p>Questions?Call the clinic and quote your order number.</p>
       <a class="btn btn--primary" href="${withBase('/shop')}" data-link>Back to the shop</a>
     </div>`;
     document.querySelector('.success-panel')?.focus();

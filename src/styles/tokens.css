@@ -1,6 +1,7 @@
 /* ============================================================
    PawPals Pet Clinic — Design tokens
-   Direction: Soft Storefront (pale sage, warm paper, heavy grotesk)
+   Direction: Warm Dispensary (oat paper, clay panel, forest ink,
+   terracotta controls, editorial serif accents)
    ============================================================ */
 
 /* ---------- Fonts (self-hosted, latin subset) ---------- */
@@ -20,6 +21,22 @@
   src: url('/PawPals/fonts/InstrumentSans-normal-400_700.woff2') format('woff2');
 }
 
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/PawPals/fonts/InstrumentSerif-400.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/PawPals/fonts/InstrumentSerif-400-italic.woff2') format('woff2');
+}
+
 /* ---------- Tokens ---------- */
 :root {
   color-scheme: light;
@@ -27,6 +44,7 @@
   /* Type */
   --font-display: 'Archivo', 'Arial Black', 'Segoe UI', sans-serif;
   --font-body: 'Instrument Sans', 'Segoe UI', system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
 
   --text-2xs: 0.6875rem;
   --text-xs: 0.75rem;
@@ -44,34 +62,37 @@
   --leading-body: 1.6;
 
   /* Colour */
-  --page: #f7f8f7;
-  --panel: #c8cfcd;
-  --panel-deep: #b8c2bf;
-  --panel-soft: #e9eeec;
-  --surface: #ffffff;
-  --surface-soft: #f2f4f3;
-  --media: #efeae0;
-  --ink: #111413;
-  --ink-soft: #4c5451;
-  --muted: #68716d;
-  --line: #e2e6e4;
-  --line-strong: #c8cecb;
-  --blush: #ecddd5;
-  --blush-ink: #5b3b2e;
-  --sand: #ece3d4;
-  --sand-ink: #5a4a32;
-  --sage: #dfe8e4;
-  --sage-ink: #33443d;
-  --gold: #d49a35;
+  --page: #f6f1e8;
+  --panel: #ead5c1;
+  --panel-deep: #dcc0a5;
+  --panel-soft: #f1e6d7;
+  --surface: #fffdf8;
+  --surface-soft: #f5eee3;
+  --media: #e9dcc8;
+  --ink: #1c2b23;
+  --ink-soft: #44534a;
+  --muted: #5b6860;
+  --line: #e2d8c7;
+  --line-strong: #cbbda8;
+  --blush: #f0d8cd;
+  --blush-ink: #6b3b2b;
+  --sand: #f1e2c2;
+  --sand-ink: #5c4826;
+  --sage: #dbe5d2;
+  --sage-ink: #33482f;
+  --gold: #c98a2e;
+  --accent: #a94b2e;
+  --accent-strong: #8d3a21;
+  --accent-soft: #f4ddd3;
   --danger: #a53420;
   --danger-soft: #faeae5;
   --success: #2f6b4f;
   --success-soft: #e3f0e8;
 
   /* Buttons */
-  --btn-bg: var(--ink);
-  --btn-bg-hover: #000000;
-  --btn-ink: #ffffff;
+  --btn-bg: var(--accent);
+  --btn-bg-hover: var(--accent-strong);
+  --btn-ink: #fffdf6;
 
   /* Spacing rhythm (8px) */
   --space-1: 0.5rem;
@@ -91,19 +112,20 @@
   --header-height: 76px;
 
   /* Radii */
-  --radius-xs: 8px;
-  --radius-sm: 12px;
-  --radius: 16px;
-  --radius-lg: 22px;
-  --radius-xl: 28px;
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-btn: 12px;
   --radius-pill: 999px;
 
   /* Borders and shadows */
   --border: 1px solid var(--line);
   --border-strong: 1px solid var(--line-strong);
-  --shadow-sm: 0 1px 2px rgb(17 20 19 / 0.04);
-  --shadow-md: 0 18px 44px -24px rgb(17 20 19 / 0.22);
-  --shadow-lg: 0 34px 80px -34px rgb(17 20 19 / 0.32);
+  --shadow-sm: 0 1px 2px rgb(28 43 35 / 0.04);
+  --shadow-md: 0 18px 44px -24px rgb(28 43 35 / 0.22);
+  --shadow-lg: 0 34px 80px -34px rgb(28 43 35 / 0.32);
 
   /* Motion */
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);

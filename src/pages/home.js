@@ -3,12 +3,15 @@ import {
   collectionCard,
   hoursList,
   journalCard,
+  passRail,
+  planCardVisual,
   productCard,
   sectionHead,
   visitSteps,
 } from '../components/templates.js';
 import { products, formatPrice } from '../data/products.js';
 import { collections } from '../data/collections.js';
+import { passes } from '../data/passes.js';
 import { journalPosts } from '../data/journal.js';
 import { site } from '../data/site.js';
 import { team } from '../data/team.js';
@@ -17,6 +20,9 @@ import { navigateTo } from '../lib/navigate.js';
 import { withBase } from '../lib/paths.js';
 
 const featuredProducts = products.filter((product) => product.featured);
+const homePasses = ['gift-card', 'gift-card-10000', 'gift-card-20000', 'walk-and-train']
+  .map((slug) => passes.find((pass) => pass.slug === slug))
+  .filter(Boolean);
 const walkPicks = ['woven-lead', 'travel-bottle', 'woven-collar']
   .map((slug) => products.find((product) => product.slug === slug))
   .filter(Boolean);
@@ -52,21 +58,54 @@ export function homePage() {
   <section class="hero" aria-labelledby="hero-title">
     <div class="container">
       <div class="hero-panel">
+        <div class="hero-meta">
+          <span><strong>PawPals</strong> Pet clinic &amp; shop · Islamabad</span>
+          <span class="hero-meta__hours">Mon–Sat 9:00–20:00 · Walk-ins before noon</span>
+          <span class="hero-meta__team">
+            <span class="avatars" aria-hidden="true">
+              ${team.map((member) => `<span>${member.initials}</span>`).join('')}
+            </span>
+            <a class="hero-meta__team-link" href="${withBase('/about')}" data-link>Your team in Islamabad ${icons.arrowUpRight}</a>
+          </span>
+        </div>
+
         <div class="hero-grid">
+          <div class="hero-visual">
+            <figure class="hero-photo">
+              <img src="${withBase('/hero/hero-v3.webp')}" alt="A golden retriever and a tabby cat resting together on a cream rug in a warm studio" width="900" height="1158" fetchpriority="high" decoding="async" />
+              <figcaption class="hero-stamp">Est.<br />2016</figcaption>
+            </figure>
+
+            <ul class="hero-trust">
+              <li>
+                <span>${icons.shield}</span>
+                <div><strong>Vet-approved</strong><small>Chosen by our team</small></div>
+              </li>
+              <li>
+                <span>${icons.truck}</span>
+                <div><strong>Local delivery</strong><small>Same-day in Islamabad</small></div>
+              </li>
+              <li>
+                <span>${icons.returns}</span>
+                <div><strong>30-day returns</strong><small>On unopened items</small></div>
+              </li>
+            </ul>
+          </div>
+
           <div class="hero-copy">
-            <h1 id="hero-title">Care, comfort <br />and joy — <br />for every paw.</h1>
-            <p class="hero-lede">Vet-approved essentials and a neighbourhood clinic that knows your pet by name. Everything you need, under one roof.</p>
+            <h1 id="hero-title">Care, comfort <em>&amp; joy</em> for every paw.</h1>
+            <p class="hero-lede">Vet-approved essentials and a neighbourhood clinic in Islamabad that knows your pet by name. Everything you need, under one roof.</p>
+
+            <div class="hero-actions">
+              <a class="btn btn--primary" href="${withBase('/contact#book')}" data-link>Book a visit</a>
+              <a class="btn btn--ghost" href="${withBase('/services')}" data-link>Explore services</a>
+            </div>
 
             <form class="hero-search" id="hero-search" role="search">
               <label class="visually-hidden" for="hero-search-input">Search the shop</label>
               <input id="hero-search-input" name="q" type="search" placeholder="Search products, categories…" autocomplete="off" />
               <button type="submit" aria-label="Search the shop">${icons.arrowUpRight}</button>
             </form>
-
-            <div class="hero-mobile-cta">
-              <a class="btn btn--primary" href="${withBase('/appointment')}" data-link>Book a visit</a>
-              <a class="btn btn--ghost" href="${withBase('/services')}" data-link>Services</a>
-            </div>
 
             <div class="hero-cats">
               <p>Popular categories</p>
@@ -76,53 +115,6 @@ export function homePage() {
                 <a class="pill" href="${withBase('/shop?category=home')}" data-link>Home</a>
                 <a class="pill" href="${withBase('/shop?category=grooming')}" data-link>Grooming</a>
                 <a class="pill" href="${withBase('/shop?category=walk')}" data-link>Walk</a>
-              </div>
-            </div>
-
-            <a class="team-proof" href="${withBase('/about')}" data-link>
-              <span class="avatars" aria-hidden="true">
-                ${team.map((member) => `<span>${member.initials}</span>`).join('')}
-              </span>
-              <span class="team-proof__copy">
-                <strong>Your team on Willow Lane</strong>
-                <small>Same-day care · 24/7 emergency line</small>
-              </span>
-              <span class="team-proof__arrow" aria-hidden="true">${icons.arrowUpRight}</span>
-            </a>
-          </div>
-
-          <div class="hero-visual">
-            <div class="hero-photo-wrap">
-              <figure class="hero-photo">
-                <img src="${withBase('/hero/hero-v2.webp')}" alt="A golden retriever and tabby cat resting on a bouclé bed with a bowl and food bag" width="896" height="1152" fetchpriority="high" decoding="async" />
-              </figure>
-              <div class="hero-badge">
-                ${icons.paw}
-                <span>Open 6 days<br />Walk-ins before noon</span>
-              </div>
-            </div>
-
-            <div class="trust-stack">
-              <div class="trust-card">
-                <span class="trust-card__icon">${icons.shield}</span>
-                <div>
-                  <strong class="trust-card__title">Vet-approved picks</strong>
-                  <p>Chosen by our clinic team</p>
-                </div>
-              </div>
-              <div class="trust-card">
-                <span class="trust-card__icon">${icons.truck}</span>
-                <div>
-                  <strong class="trust-card__title">Local delivery</strong>
-                  <p>Same-day around Maplewood</p>
-                </div>
-              </div>
-              <div class="trust-card">
-                <span class="trust-card__icon">${icons.returns}</span>
-                <div>
-                  <strong class="trust-card__title">30-day returns</strong>
-                  <p>On unopened products</p>
-                </div>
               </div>
             </div>
           </div>
@@ -162,12 +154,25 @@ export function homePage() {
     </div>
   </section>
 
+  <section class="section section--tight pass-wall-section" aria-labelledby="pass-wall-heading">
+    <div class="container">
+      ${sectionHead({
+        title: 'Gifts & good walks',
+        subtitle: 'Three gift cards and the outdoor pass — the four the front desk hands over most.',
+        href: '/passes',
+        label: 'See all eight passes',
+        id: 'pass-wall-heading',
+      })}
+      ${passRail(homePasses, { compact: true })}
+    </div>
+  </section>
+
   <section class="section" aria-labelledby="edit-heading">
     <div class="container">
       <div class="clinic-edit">
         <div class="clinic-edit__media">
           <div class="clinic-edit__frame">
-            <img src="${withBase('/products/bed.webp')}" alt="Grey bouclé PawPals pet bed with a cream cushion" width="900" height="900" loading="lazy" decoding="async" />
+            <img src="${withBase('/collections/clinic-edit.webp')}" alt="A veterinarian in olive scrubs gently examining a small brown dog in a warm consultation room" width="900" height="900" loading="lazy" decoding="async" />
           </div>
           <div class="clinic-edit__note">
             <span class="clinic-edit__note-icon">${icons.shield}</span>
@@ -203,7 +208,7 @@ export function homePage() {
           <h2 id="clinic-heading">Care when they need it, calm when they don't.</h2>
           <p>Same-day appointments, in-house lab work and a team that sits on the floor with the nervous ones. If you are not sure what to book, start with a wellness exam.</p>
           <div class="care-band__actions">
-            <a class="btn btn--primary" href="${withBase('/appointment')}" data-link>Book a visit</a>
+            <a class="btn btn--primary" href="${withBase('/contact#book')}" data-link>Book a visit</a>
             <a class="btn btn--ghost" href="${withBase('/services')}" data-link>Explore services</a>
           </div>
         </div>
@@ -237,7 +242,7 @@ export function homePage() {
         </div>
         ${visitSteps()}
         <div class="visit-banner">
-          <img src="${withBase('/journal/calm-visits.webp')}" alt="A grey tabby cat resting in a soft carrier with a cream blanket" width="1200" height="780" loading="lazy" decoding="async" />
+          <img src="${withBase('/journal/calm-visits.webp')}" alt="A grey tabby cat resting inside a cream canvas carrier with a knitted blanket in a sunlit clinic waiting room" width="1400" height="800" loading="lazy" decoding="async" />
           <div class="visit-banner__quote">
             <span class="tag tag--sage">Low-stress care</span>
             <p>“Calm is not something a pet owes us. It is something we can make room for.”</p>
@@ -262,19 +267,7 @@ export function homePage() {
           </ul>
           <a class="btn btn--primary" href="${withBase('/membership')}" data-link>Explore the care plan</a>
         </div>
-        <div class="plan-visual" aria-hidden="true">
-          <div class="plan-card">
-            <div class="plan-card__top">
-              <span class="plan-card__brand">PawPals</span>
-              <span class="plan-card__label">Care Plan</span>
-            </div>
-            <span class="plan-card__paw">${icons.paw}</span>
-            <div class="plan-card__meta"><span>No. 026</span><span>2026</span></div>
-            <div class="plan-card__foot"><span>FOR EVERY PAW</span><span>MAPLEWOOD, OR</span></div>
-          </div>
-          <span class="plan-chip plan-chip--a">2 wellness exams</span>
-          <span class="plan-chip plan-chip--b">10% off the shelf</span>
-        </div>
+        ${planCardVisual()}
       </div>
     </div>
   </section>
@@ -283,7 +276,7 @@ export function homePage() {
     <div class="container">
       <div class="walk-edit">
         <div class="walk-edit__media">
-          <img src="${withBase('/products/carrier.webp')}" alt="Cream canvas PawPals pet carrier with leather handles" width="900" height="900" loading="lazy" decoding="async" />
+          <img src="${withBase('/collections/walk-edit.webp')}" alt="A woman walking a golden retriever on a woven lead along a tree-lined street in Islamabad" width="900" height="1385" loading="lazy" decoding="async" />
           <span class="walk-edit__tag">Walk &amp; travel</span>
         </div>
         <div class="walk-edit__copy">
@@ -328,8 +321,8 @@ export function homePage() {
       <div class="find-us">
         <div class="find-us__copy">
           <span class="care-band__kicker">Find us</span>
-          <h2 id="find-us-heading">48 Willow Lane.</h2>
-          <p>Two parking spaces, a step-free entrance and a waiting room with space for the big dogs. Walk-ins are welcome before noon; the kettle is usually on.</p>
+          <h2 id="find-us-heading">F-7/1, Islamabad.</h2>
+          <p>House 14 on Street 32, with two parking spaces and a step-free entrance. Walk-ins are welcome before noon; the kettle is usually on.</p>
           ${hoursList()}
           <div class="find-us__contact">
             <a href="${site.phoneHref}">${icons.phone} ${site.phone}</a>
@@ -337,14 +330,18 @@ export function homePage() {
           </div>
           <div class="find-us__actions">
             <a class="btn btn--primary" href="${withBase('/visit')}" data-link>Plan your visit</a>
-            <a class="btn btn--ghost" href="https://www.openstreetmap.org/search?query=Willow%20Lane%20Maplewood%20Oregon" target="_blank" rel="noopener">Get directions</a>
+            <a class="btn btn--ghost" href="${site.locations[0].mapHref}" target="_blank" rel="noopener">Get directions</a>
           </div>
         </div>
-        <figure class="map-card find-us__map">
-          <span class="map-card__pin" aria-hidden="true">${icons.pin}</span>
-          <span class="find-us__map-label">Maplewood, OR<br /><strong>48 Willow Lane</strong></span>
-          <figcaption>Free street parking · <a href="https://www.openstreetmap.org/search?query=Willow%20Lane%20Maplewood%20Oregon" target="_blank" rel="noopener">Open map</a></figcaption>
-        </figure>
+        <div class="map-frame find-us__map">
+          <iframe
+            src="${site.locations[0].mapEmbed}"
+            title="Google map showing PawPals in F-7/1, Islamabad"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
       </div>
     </div>
   </section>
@@ -377,7 +374,7 @@ export function mountHome() {
     searchForm.addEventListener('submit', (event) => {
       event.preventDefault();
       const query = new FormData(searchForm).get('q')?.toString().trim();
-      navigateTo(query ? `/shop?q=${encodeURIComponent(query)}` : '/shop');
+      navigateTo(query ?`/shop?q=${encodeURIComponent(query)}` : '/shop');
     });
   }
 
@@ -390,7 +387,7 @@ export function mountHome() {
 
     const step = () => {
       const card = track.querySelector('.product-card');
-      return card ? card.getBoundingClientRect().width + 18 : 320;
+      return card ?card.getBoundingClientRect().width + 18 : 320;
     };
 
     const updateButtons = () => {
@@ -399,11 +396,11 @@ export function mountHome() {
     };
 
     previous.addEventListener('click', () => {
-      track.scrollBy({ left: -step() * 2, behavior: reduced ? 'auto' : 'smooth' });
+      track.scrollBy({ left: -step() * 2, behavior: reduced ?'auto' : 'smooth' });
     });
 
     next.addEventListener('click', () => {
-      track.scrollBy({ left: step() * 2, behavior: reduced ? 'auto' : 'smooth' });
+      track.scrollBy({ left: step() * 2, behavior: reduced ?'auto' : 'smooth' });
     });
 
     track.addEventListener('scroll', updateButtons, { passive: true });

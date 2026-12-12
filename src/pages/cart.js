@@ -1,6 +1,7 @@
 import { icons } from '../components/icons.js';
 import { pageIntro } from '../components/templates.js';
 import { formatPrice } from '../data/products.js';
+import { site } from '../data/site.js';
 import { getCart, removeFromCart, setQty, subscribe } from '../lib/cart.js';
 import { refreshPage } from '../lib/navigate.js';
 import { withBase } from '../lib/paths.js';
@@ -25,7 +26,7 @@ function lineMarkup(line) {
     </div>
     <div class="cart-page-line__qty">
       <div class="qty-stepper">
-        <button type="button" data-cart-page-qty data-delta="-1" aria-label="One fewer ${line.product.name}">−</button>
+        <button type="button" data-cart-page-qty data-delta="-1" aria-label="One fewer ${line.product.name}">-</button>
         <output aria-label="Quantity">${line.qty}</output>
         <button type="button" data-cart-page-qty data-delta="1" aria-label="One more ${line.product.name}">+</button>
       </div>
@@ -39,7 +40,7 @@ export function cartPage() {
   const lines = getCart();
   const intro = pageIntro({
     title: 'Your basket',
-    lede: 'A last look before checkout. Pickup at the front desk is free; local delivery is $4 and is chosen at checkout.',
+    lede: `A last look before checkout. Pickup at the front desk is free; local delivery is ${formatPrice(site.deliveryFee)} and is chosen at checkout.`,
     crumbs: [{ label: 'Basket' }],
     aside: '<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Saved on this device · No account needed</p>',
   });
@@ -55,7 +56,7 @@ export function cartPage() {
     <div class="cart-page-layout">
       <div class="cart-page-main">
         <div class="cart-page-head">
-          <h2>${lines.length} ${lines.length === 1 ? 'item' : 'items'} in your basket</h2>
+          <h2>${lines.length} ${lines.length === 1 ?'item' : 'items'} in your basket</h2>
           <a class="section-head__link" href="${withBase('/shop')}" data-link>Continue shopping ${icons.arrowRight}</a>
         </div>
         <div class="cart-page-lines" id="cart-page-lines">
@@ -69,7 +70,7 @@ export function cartPage() {
         <div class="order-line"><span>Delivery</span><span>Calculated at checkout</span></div>
         <div class="order-total"><span>Total</span><span data-cart-total>${formatPrice(subtotal)}</span></div>
         <a class="btn btn--primary btn--block" href="${withBase('/checkout')}" data-link>Proceed to checkout</a>
-        <p class="field__hint">Pickup is free. Local delivery is $4 and is selected at checkout.</p>
+        <p class="field__hint">Pickup is free. Local delivery is ${formatPrice(site.deliveryFee)} and is selected at checkout.</p>
       </aside>
     </div>
   </div>`;
@@ -91,7 +92,7 @@ export function mountCartPage() {
     wrap.querySelector('[data-cart-subtotal]').textContent = formatPrice(subtotal);
     wrap.querySelector('[data-cart-total]').textContent = formatPrice(subtotal);
     wrap.querySelector('.cart-page-head h2').textContent =
-      `${lines.length} ${lines.length === 1 ? 'item' : 'items'} in your basket`;
+      `${lines.length} ${lines.length === 1 ?'item' : 'items'} in your basket`;
   }
 
   wrap.addEventListener('click', (event) => {

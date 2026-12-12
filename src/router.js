@@ -94,7 +94,16 @@ function interceptLinks() {
 
     event.preventDefault();
     const url = new URL(link.href, window.location.origin);
-    navigate(toInternalPath(url.pathname));
+    const internal = toInternalPath(url.pathname);
+    navigate(internal);
+    if (url.hash) {
+      const target = document.getElementById(decodeURIComponent(url.hash.slice(1)));
+      if (target) {
+        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        target.scrollIntoView({ behavior: reduced ? 'auto' : 'smooth', block: 'start' });
+        window.history.replaceState({}, '', `${toFullPath(internal)}${url.hash}`);
+      }
+    }
   });
 }
 

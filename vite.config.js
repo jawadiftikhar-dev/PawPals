@@ -19,8 +19,8 @@ export default defineConfig({
         short_name: 'PawPals',
         description:
           'Neighbourhood pet clinic and shop: services, appointments and essentials, even offline.',
-        theme_color: '#f7f8f7',
-        background_color: '#f7f8f7',
+        theme_color: '#f6f1e8',
+        background_color: '#f6f1e8',
         display: 'standalone',
         start_url: base,
         scope: base,

@@ -15,6 +15,7 @@
   min-height: var(--header-height);
   padding: 10px clamp(1rem, 2vw, 1.5rem);
   background: var(--panel);
+  border-bottom: 1px solid rgb(28 43 35 / 0.12);
   border-radius: var(--radius-xl) var(--radius-xl) 0 0;
   position: relative;
   z-index: 80;
@@ -33,12 +34,13 @@
   width: 38px;
   height: 38px;
   flex: none;
-  border-radius: 50%;
-  background: var(--ink);
-  color: #ffffff;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fffdf6;
   display: grid;
   place-items: center;
   padding: 8px;
+  transform: rotate(-4deg);
 }
 
 .brand__mark svg {
@@ -178,7 +180,7 @@
   min-height: 42px;
   padding: 0 17px;
   border: 1px solid transparent;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-btn);
   background: transparent;
   color: var(--ink);
   font-family: var(--font-body);
@@ -250,7 +252,7 @@
   min-height: 42px;
   padding: 0 14px;
   border: 1px solid rgb(17 20 19 / 0.24);
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-btn);
   background: rgb(255 255 255 / 0.28);
   color: var(--ink);
   font-size: 0.75rem;
@@ -294,7 +296,7 @@
   min-height: 46px;
   padding: 12px 22px;
   border: 1px solid transparent;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-btn);
   background: transparent;
   color: var(--ink);
   font-family: var(--font-body);
@@ -1627,7 +1629,7 @@
   }
 }
 
-@media (max-width: 1080px) {
+@media (max-width: 920px) {
   .site-header {
     column-gap: 0;
   }

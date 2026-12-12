@@ -7,9 +7,8 @@ import { homePage, mountHome } from './pages/home.js';
 import { servicesPage } from './pages/services.js';
 import { shopPage, mountShop } from './pages/shop.js';
 import { productPage, mountProduct } from './pages/product.js';
-import { appointmentPage, mountAppointment } from './pages/appointment.js';
 import { aboutPage } from './pages/about.js';
-import { contactPage, mountContact } from './pages/contact.js';
+import { contactPage, mountContactPage } from './pages/contact.js';
 import { faqPage } from './pages/faq.js';
 import { checkoutPage, mountCheckout } from './pages/checkout.js';
 import { privacyPage } from './pages/privacy.js';
@@ -20,13 +19,18 @@ import { journalPage, journalPostPage } from './pages/journal.js';
 import { wishlistPage, mountWishlistPage } from './pages/wishlist.js';
 import { cartPage, mountCartPage } from './pages/cart.js';
 import { collectionsPage } from './pages/collections.js';
+import { collectionPage } from './pages/collection.js';
 import { visitPage } from './pages/visit.js';
 import { groomingPage } from './pages/grooming.js';
 import { deliveryPage } from './pages/delivery.js';
 import { giftCardsPage } from './pages/giftCards.js';
+import { passesPage } from './pages/passes.js';
+import { passPage } from './pages/pass.js';
 import { notFoundPage } from './pages/notFound.js';
 import { findProduct, products } from './data/products.js';
 import { findPost, journalPosts } from './data/journal.js';
+import { collections, findCollection } from './data/collections.js';
+import { findPass, passes } from './data/passes.js';
 
 export const routes = [
   {
@@ -45,7 +49,7 @@ export const routes = [
     meta: {
       title: 'Services',
       description:
-        'Wellness exams, vaccinations, dental care, surgery, grooming and urgent care under one roof.',
+        'Wellness, dental, senior, training and gifting services at PawPals, each with an illustrated pass and a clear price.',
     },
   },
   {
@@ -55,7 +59,7 @@ export const routes = [
     meta: {
       title: 'Shop',
       description:
-        'A curated shelf of 16 beds, bowls, toys, food, grooming, walk gear and daily care, chosen by the PawPals clinic team.',
+        'A curated shelf of 18 beds, bowls, toys, food, grooming, walk gear and daily care, chosen by the PawPals clinic team.',
     },
   },
   {
@@ -108,6 +112,16 @@ export const routes = [
     },
   },
   {
+    path: '/collections/:slug',
+    view: collectionPage,
+    meta: (params) => {
+      const collection = findCollection(params.slug);
+      return collection
+        ? { title: collection.title, description: collection.intro }
+        : { title: 'Collection not found', description: 'That collection is no longer on the shelf.', noindex: true };
+    },
+  },
+  {
     path: '/visit',
     view: visitPage,
     meta: {
@@ -131,7 +145,7 @@ export const routes = [
     meta: {
       title: 'Delivery & returns',
       description:
-        'PawPals pickup, local delivery and returns: free clinic pickup, $4 local delivery around Maplewood and 30-day returns.',
+        'PawPals pickup, local delivery and returns: free clinic pickup, Rs 250 local delivery around Islamabad and 30-day returns.',
     },
   },
   {
@@ -140,7 +154,26 @@ export const routes = [
     meta: {
       title: 'Gift cards',
       description:
-        'PawPals gift cards for clinic visits, grooming and the shop. Choose $25, $50, $100 or a custom amount at the front desk.',
+        'PawPals gift cards for clinic visits, grooming and the shop. Choose Rs 5,000, Rs 10,000, Rs 20,000 or a custom amount at the front desk.',
+    },
+  },
+  {
+    path: '/passes',
+    view: passesPage,
+    meta: {
+      title: 'Passes & cards',
+      description:
+        'Eight illustrated PawPals passes: puppy first visit, dental care, senior wellness, walk and train, annual wellness, and three gift cards.',
+    },
+  },
+  {
+    path: '/passes/:slug',
+    view: passPage,
+    meta: (params) => {
+      const pass = findPass(params.slug);
+      return pass
+        ? { title: pass.title, description: pass.note }
+        : { title: 'Pass not found', description: 'That pass is no longer in the collection.', noindex: true };
     },
   },
   {
@@ -164,12 +197,13 @@ export const routes = [
   },
   {
     path: '/appointment',
-    view: appointmentPage,
-    mount: mountAppointment,
+    view: contactPage,
+    mount: mountContactPage,
     meta: {
       title: 'Book a visit',
       description:
-        'Request an appointment at PawPals in under a minute. Choose a service, a date and a time that suits you.',
+        'Request an appointment at PawPals and find the clinic, hours and contact details on the same page.',
+      noindex: true,
     },
   },
   {
@@ -178,17 +212,17 @@ export const routes = [
     meta: {
       title: 'About the clinic',
       description:
-        'The people, values and clinic cat behind PawPals Pet Clinic on Willow Lane.',
+        'The people, values and clinic cat behind PawPals Pet Clinic in Islamabad.',
     },
   },
   {
     path: '/contact',
     view: contactPage,
-    mount: mountContact,
+    mount: mountContactPage,
     meta: {
-      title: 'Contact & hours',
+      title: 'Book a visit & contact',
       description:
-        'Find PawPals on Willow Lane: address, opening hours, phone, emergency line and a contact form.',
+        'Request an appointment, send a message, or find PawPals in F-7/1, Islamabad and the Karachi grooming studio.',
     },
   },
   {
@@ -276,5 +310,7 @@ export function prerenderPaths() {
     .map((route) => route.path);
   const productPaths = products.map((product) => `/shop/${product.slug}`);
   const journalPaths = journalPosts.map((post) => `/journal/${post.slug}`);
-  return [...staticPaths, ...productPaths, ...journalPaths];
+  const collectionPaths = collections.map((collection) => `/collections/${collection.slug}`);
+  const passPaths = passes.map((pass) => `/passes/${pass.slug}`);
+  return [...staticPaths, ...productPaths, ...journalPaths, ...collectionPaths, ...passPaths];
 }

@@ -7,7 +7,7 @@ export const journalPosts = [
     date: '12 November 2026',
     dateISO: '2026-11-12',
     readTime: '4 min read',
-    author: 'Dr. Maya Okafor',
+    author: 'Dr. Ayesha Siddiqui',
     cover: '/journal/first-visit.webp',
     coverAlt: 'A veterinarian gently examining a golden puppy in a bright clinic room',
     excerpt:
@@ -46,7 +46,7 @@ export const journalPosts = [
     date: '28 October 2026',
     dateISO: '2026-10-28',
     readTime: '5 min read',
-    author: 'Dr. Leo Marchetti',
+    author: 'Dr. Bilal Khan',
     cover: '/journal/dental-care.webp',
     coverAlt: 'A happy dog beside a bamboo toothbrush and pet toothpaste on a cream towel',
     excerpt:
@@ -85,9 +85,9 @@ export const journalPosts = [
     date: '9 October 2026',
     dateISO: '2026-10-09',
     readTime: '4 min read',
-    author: 'Priya Nair',
+    author: 'Sana Raza',
     cover: '/journal/calm-visits.webp',
-    coverAlt: 'A grey tabby cat resting in a soft carrier with a cream blanket',
+    coverAlt: 'A grey tabby cat resting inside a cream canvas carrier with a knitted blanket in a sunlit clinic waiting room',
     excerpt:
       'A vet visit is a big day for a small animal. These five habits make the appointment easier before anyone reaches the clinic door.',
     quote: 'Calm is not something a pet owes us. It is something we can make room for.',
@@ -133,7 +133,7 @@ export const journalPosts = [
     date: '21 September 2026',
     dateISO: '2026-09-21',
     readTime: '4 min read',
-    author: 'Dr. Maya Okafor',
+    author: 'Dr. Ayesha Siddiqui',
     cover: '/journal/nutrition.webp',
     coverAlt: 'A cream bowl of kibble on a wooden floor with a golden retriever waiting behind',
     excerpt:
@@ -171,7 +171,7 @@ export const journalPosts = [
     date: '2 September 2026',
     dateISO: '2026-09-02',
     readTime: '5 min read',
-    author: 'Dr. Leo Marchetti',
+    author: 'Dr. Bilal Khan',
     cover: '/journal/senior-care.webp',
     coverAlt: 'A senior dog with a grey muzzle walking in warm afternoon light',
     excerpt:
@@ -209,7 +209,7 @@ export const journalPosts = [
     date: '18 August 2026',
     dateISO: '2026-08-18',
     readTime: '4 min read',
-    author: 'Priya Nair',
+    author: 'Sana Raza',
     cover: '/journal/grooming.webp',
     coverAlt: 'A small fluffy dog being gently brushed on a cream towel',
     excerpt:
@@ -247,7 +247,7 @@ export const journalPosts = [
     date: '4 August 2026',
     dateISO: '2026-08-04',
     readTime: '3 min read',
-    author: 'Priya Nair',
+    author: 'Sana Raza',
     cover: '/journal/play-enrichment.webp',
     coverAlt: 'A tabby cat reaching for a feather wand toy in a sunlit room',
     excerpt:

@@ -23,13 +23,13 @@ export function collectionsPage() {
     title: 'Collections',
     lede: 'Shop by the way your pet lives: the soft corners, the long walks, the toys that survive and the small daily rituals. Four edits, one considered shelf.',
     crumbs: [{ label: 'Collections' }],
-    aside: '<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">16 essentials · Chosen by the clinic team</p>',
+    aside: '<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">18 essentials · Chosen by the clinic team</p>',
   })}
 
   <div class="container">
     <div class="collection-feature">
       <div class="collection-feature__media">
-        <img src="${withBase('/products/carrier.webp')}" alt="Cream canvas PawPals pet carrier with leather handles" width="900" height="900" fetchpriority="high" decoding="async" />
+        <img src="${withBase('/collections/dogs-cats.webp')}" alt="A golden retriever and a tabby cat resting together on a cream rug in warm afternoon light" width="900" height="900" fetchpriority="high" decoding="async" />
         <span class="collection-feature__tag">Start here</span>
       </div>
       <div class="collection-feature__copy">
@@ -37,8 +37,8 @@ export function collectionsPage() {
         <h2>Everything for the everyday.</h2>
         <p>Beds, bowls, walk gear and the small things that make a day easier. Every item is chosen by the people who will use it, not by a catalogue.</p>
         <div class="collection-feature__actions">
-          <a class="btn btn--primary" href="${withBase('/shop')}" data-link>Shop everything</a>
-          <a class="btn btn--ghost" href="${withBase('/template')}" data-link>About the template</a>
+          <a class="btn btn--primary" href="${withBase('/collections/dogs-cats')}" data-link>Explore the collection</a>
+          <a class="btn btn--ghost" href="${withBase('/shop')}" data-link>Shop everything</a>
         </div>
       </div>
     </div>
@@ -57,7 +57,7 @@ export function collectionsPage() {
       <div class="section-head">
         <div class="section-head__copy">
           <h2>Shop by category</h2>
-          <p class="section-head__sub">In a hurry? Go straight to the shelf you need.</p>
+          <p class="section-head__sub">In a hurry?Go straight to the shelf you need.</p>
         </div>
       </div>
       <div class="collection-categories">
@@ -75,7 +75,10 @@ export function collectionsPage() {
         <h2>Gift cards for the pet people.</h2>
         <p>For a new puppy, a helpful cat sitter or the neighbour who always has a spare treat. Choose an amount and ask at the front desk.</p>
       </div>
-      <a class="btn btn--primary" href="${withBase('/gift-cards')}" data-link>Explore gift cards ${icons.arrow}</a>
+      <div class="collection-promo__actions">
+        <a class="btn btn--primary" href="${withBase('/gift-cards')}" data-link>Explore gift cards ${icons.arrow}</a>
+        <a class="btn btn--ghost" href="${withBase('/passes')}" data-link>All passes</a>
+      </div>
     </div>
   </div>
 

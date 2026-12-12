@@ -4,7 +4,7 @@ import { withBase } from '../lib/paths.js';
 export function aboutPage() {
   return `
   ${pageIntro({
-    title: 'The clinic on Willow Lane',
+    title: 'The clinic in Islamabad',
     lede: 'PawPals started in 2016 as one vet, one nurse and a very opinionated waiting-room cat. We still keep the same promise: honest advice, gentle hands and no rushed appointments.',
     crumbs: [{ label: 'About' }],
     aside: `<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Three clinicians · One in-house lab · A clinic cat named Miso</p>`,
@@ -17,17 +17,18 @@ export function aboutPage() {
         <p>A clinic visit is a big day for a small animal. We keep appointments long enough to go slowly, we explain what we are doing before we do it, and we tell you when the best option is to wait and watch instead of treat.</p>
         <p>Our lab is in-house, so most answers come back the same day. Our records are shared between everyone who works here, so nobody has to repeat their story at the front desk.</p>
         <p>The shop grew out of the same idea: a small shelf of things we actually recommend, rather than an aisle of things to upsell. If we would not use it on our own pets, it does not make the shelf.</p>
-      </div>
-
-      <div class="about-media">
-        <figure class="about-photo">
-          <img src="${withBase('/journal/first-visit.webp')}" alt="A veterinarian gently examining a golden puppy in a bright clinic room" width="1200" height="780" loading="lazy" decoding="async" />
-        </figure>
         <div class="about-note">
           <h2>Miso, front desk supervisor</h2>
           <p>${clinicCat.bio}</p>
           <p>He has been with us since 2021, weighs exactly one dental chew too many, and has never once apologised for the paperwork on his tail.</p>
         </div>
+      </div>
+
+      <div class="about-media">
+        <figure class="about-photo">
+          <img src="${withBase('/collections/clinic-edit.webp')}" alt="A veterinarian in olive scrubs gently examining a small brown dog in a warm consultation room" width="900" height="900" loading="lazy" decoding="async" />
+          <figcaption class="about-photo__caption">Dr. Ayesha Siddiqui with a patient at the F-7 clinic.</figcaption>
+        </figure>
       </div>
     </div>
 

@@ -5,7 +5,7 @@ import {
   productCard,
   sectionHead,
 } from '../components/templates.js';
-import { products } from '../data/products.js';
+import { formatPrice, products } from '../data/products.js';
 import { withBase } from '../lib/paths.js';
 
 const groomingProducts = ['oatmeal-shampoo', 'bristle-brush', 'dental-kit']
@@ -13,12 +13,12 @@ const groomingProducts = ['oatmeal-shampoo', 'bristle-brush', 'dental-kit']
   .filter(Boolean);
 
 const menu = [
-  { name: 'Bath & brush', note: 'Warm bath, coat-appropriate shampoo and a proper dry', price: 'from $45' },
-  { name: 'Nail trim', note: 'Quick, calm trims with treats and no wrestling', price: '$15' },
-  { name: 'Ear clean', note: 'Gentle clean and a check for irritation', price: '$12' },
-  { name: 'De-shed treatment', note: 'For the coats that are already everywhere', price: 'from $55' },
-  { name: 'Full groom', note: 'Bath, trim, nails and ears with a style note', price: 'from $75' },
-  { name: 'Puppy first groom', note: 'A short, positive introduction to the table', price: '$35' },
+  { name: 'Bath & brush', note: 'Warm bath, coat-appropriate shampoo and a proper dry', price: `from ${formatPrice(6500)}` },
+  { name: 'Nail trim', note: 'Quick, calm trims with treats and no wrestling', price: formatPrice(2200) },
+  { name: 'Ear clean', note: 'Gentle clean and a check for irritation', price: formatPrice(1800) },
+  { name: 'De-shed treatment', note: 'For the coats that are already everywhere', price: `from ${formatPrice(8000)}` },
+  { name: 'Full groom', note: 'Bath, trim, nails and ears with a style note', price: `from ${formatPrice(11000)}` },
+  { name: 'Puppy first groom', note: 'A short, positive introduction to the table', price: formatPrice(5000) },
 ];
 
 export function groomingPage() {
@@ -44,17 +44,17 @@ export function groomingPage() {
             .join('')}
         </ul>
         <div class="grooming-hero__actions">
-          <a class="btn btn--primary" href="${withBase('/appointment')}" data-link>Book a groom</a>
+          <a class="btn btn--primary" href="${withBase('/contact#book')}" data-link>Book a groom</a>
           <a class="btn btn--ghost" href="${withBase('/services#grooming')}" data-link>All services</a>
         </div>
-        <p class="field__hint">Demo prices. Confirm the final quote when you book.</p>
+        <p class="field__hint">Demo prices. Confirm the final quote when you book. <a href="${withBase('/passes')}" data-link>See the clinic passes</a>.</p>
       </div>
       <div class="grooming-collage">
         <div class="grooming-collage__tall">
-          <img src="${withBase('/products/shampoo.webp')}" alt="Amber glass PawPals pet shampoo bottle with a sage pump" width="900" height="900" loading="lazy" />
+          <img src="${withBase('/collections/grooming-hero.webp')}" alt="A groomer gently towel-drying a small cream dog on a wooden grooming table" width="900" height="1158" loading="lazy" />
         </div>
         <div class="grooming-collage__small">
-          <img src="${withBase('/products/brush.webp')}" alt="Wooden-handled PawPals grooming brush with cream bristles" width="900" height="900" loading="lazy" />
+          <img src="${withBase('/collections/grooming-care.webp')}" alt="A cream terrier being brushed on a wooden grooming table" width="900" height="900" loading="lazy" />
         </div>
         <span class="grooming-collage__tag">Coat care, not a conveyor belt</span>
       </div>
@@ -88,7 +88,7 @@ export function groomingPage() {
   ${ctaBand({
     title: 'A calmer groom starts here.',
     text: 'Tell us what your pet tolerates, what they hate and the treat that changes everything.',
-    primaryHref: '/appointment',
+    primaryHref: '/contact#book',
     primaryLabel: 'Book a groom',
   })}
   `;

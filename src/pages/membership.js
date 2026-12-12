@@ -1,11 +1,21 @@
 import { icons } from '../components/icons.js';
-import { ctaBand, pageIntro, sectionHead } from '../components/templates.js';
+import {
+  ctaBand,
+  pageIntro,
+  passRail,
+  planCardVisual,
+  sectionHead,
+} from '../components/templates.js';
+import { passes } from '../data/passes.js';
+import { formatPrice } from '../data/products.js';
 import { withBase } from '../lib/paths.js';
+
+const clinicPasses = passes.filter((pass) => pass.type !== 'Gift pass');
 
 const plans = [
   {
     name: 'Essential',
-    price: 18,
+    price: 2500,
     summary: 'The yearly basics, with a familiar face on call.',
     features: [
       'One wellness exam a year',
@@ -16,7 +26,7 @@ const plans = [
   },
   {
     name: 'Complete',
-    price: 32,
+    price: 4500,
     featured: true,
     summary: 'The one most families choose for everyday care.',
     features: [
@@ -29,7 +39,7 @@ const plans = [
   },
   {
     name: 'Senior',
-    price: 45,
+    price: 6500,
     summary: 'More time and more checks for the older companion.',
     features: [
       'Two wellness exams a year',
@@ -42,15 +52,15 @@ const plans = [
 ];
 
 function planCard(plan) {
-  return `<article class="plan-option${plan.featured ? ' plan-option--featured' : ''}">
-    ${plan.featured ? '<span class="tag tag--sage">Most popular</span>' : '<span class="plan-option__spacer" aria-hidden="true"></span>'}
+  return `<article class="plan-option${plan.featured ?' plan-option--featured' : ''}">
+    ${plan.featured ?'<span class="tag tag--sage">Most popular</span>' : '<span class="plan-option__spacer" aria-hidden="true"></span>'}
     <h3>${plan.name}</h3>
-    <p class="plan-option__price"><strong>$${plan.price}</strong><span>/ month</span></p>
+    <p class="plan-option__price"><strong>${formatPrice(plan.price)}</strong><span>/ month</span></p>
     <p class="plan-option__summary">${plan.summary}</p>
     <ul>
       ${plan.features.map((feature) => `<li>${icons.check}<span>${feature}</span></li>`).join('')}
     </ul>
-    <a class="btn ${plan.featured ? 'btn--primary' : 'btn--ghost'}" href="${withBase('/appointment')}" data-link>Ask about ${plan.name}</a>
+    <a class="btn ${plan.featured ?'btn--primary' : 'btn--ghost'}" href="${withBase('/contact#book')}" data-link>Ask about ${plan.name}</a>
   </article>`;
 }
 
@@ -75,24 +85,12 @@ export function membershipPage() {
           <li>${icons.check} A clear schedule you can actually keep</li>
         </ul>
         <div class="membership-actions">
-          <a class="btn btn--primary" href="${withBase('/appointment')}" data-link>Talk to the clinic</a>
+          <a class="btn btn--primary" href="${withBase('/contact#book')}" data-link>Talk to the clinic</a>
           <a class="btn btn--ghost" href="${withBase('/contact')}" data-link>Ask a question</a>
         </div>
       </div>
 
-      <div class="plan-visual">
-        <div class="plan-card">
-          <div class="plan-card__top">
-            <span class="plan-card__brand">PawPals</span>
-            <span class="plan-card__label">Care Plan</span>
-          </div>
-          <span class="plan-card__paw" aria-hidden="true">${icons.paw}</span>
-          <div class="plan-card__meta"><span>No. 026</span><span>2026</span></div>
-          <div class="plan-card__foot"><span>FOR EVERY PAW</span><span>MAPLEWOOD, OR</span></div>
-        </div>
-        <span class="plan-chip plan-chip--a">2 wellness exams</span>
-        <span class="plan-chip plan-chip--b">10% off the shelf</span>
-      </div>
+      ${planCardVisual()}
     </div>
 
     <section class="section">
@@ -104,7 +102,20 @@ export function membershipPage() {
       <div class="plan-grid">
         ${plans.map(planCard).join('')}
       </div>
-      <p class="plan-note">All plans are billed monthly. Unused visits do not roll over. The plan covers routine care, not emergencies or procedures; those are quoted before treatment as usual.</p>
+      <p class="plan-note">All plans are billed monthly in Pakistani rupees. Unused visits do not roll over. The plan covers routine care, not emergencies or procedures; those are quoted before treatment as usual.</p>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="member-passes-heading">
+      ${sectionHead({
+        title: 'The passes behind the plan',
+        subtitle: 'Each routine moment has its own card. Keep the artwork; we keep the record.',
+        href: '/passes',
+        label: 'All eight passes',
+        id: 'member-passes-heading',
+      })}
+      <div class="pass-set pass-set--four">
+        ${passRail(clinicPasses, { compact: false })}
+      </div>
     </section>
 
     <section class="section">

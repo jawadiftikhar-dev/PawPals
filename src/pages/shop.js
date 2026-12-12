@@ -1,6 +1,7 @@
 import { icons } from '../components/icons.js';
 import { pageIntro, productCard } from '../components/templates.js';
-import { categories, products } from '../data/products.js';
+import { categories, formatPrice, products } from '../data/products.js';
+import { site } from '../data/site.js';
 import { savedCount, savedSlugs, subscribe as subscribeWishlist } from '../lib/wishlist.js';
 import { syncWishlist } from '../ui/wishlist.js';
 import { watchReveals } from '../lib/dom.js';
@@ -18,7 +19,7 @@ export function shopPage() {
     title: 'The shop shelf',
     lede: 'A small, considered shelf. Every item is chosen by the clinic team — nothing we would not use on our own pets. Pickup at the front desk is free.',
     crumbs: [{ label: 'Shop' }],
-    aside: `<p style="margin-top: 10px; font-size: 0.78125rem;">Free local pickup · $4 delivery · 30-day returns</p>`,
+    aside: `<p style="margin-top: 10px; font-size: 0.78125rem;">Free local pickup · ${formatPrice(site.deliveryFee)} delivery · 30-day returns</p>`,
   })}
 
   <div class="shop-toolbar">
@@ -81,7 +82,7 @@ export function mountShop() {
     if (state.sort !== 'featured') next.set('sort', state.sort);
     if (state.saved) next.set('saved', '1');
     const qs = next.toString();
-    window.history.replaceState({}, '', `${window.location.pathname}${qs ? `?${qs}` : ''}`);
+    window.history.replaceState({}, '', `${window.location.pathname}${qs ?`?${qs}` : ''}`);
   }
 
   function render() {
@@ -108,8 +109,8 @@ export function mountShop() {
     savedCountEl.textContent = String(saved.size);
 
     count.textContent = state.saved
-      ? `${list.length} saved ${list.length === 1 ? 'item' : 'items'}`
-      : `${list.length} ${list.length === 1 ? 'item' : 'items'} on the shelf`;
+      ?`${list.length} saved ${list.length === 1 ?'item' : 'items'}`
+      : `${list.length} ${list.length === 1 ?'item' : 'items'} on the shelf`;
 
     if (list.length) {
       grid.innerHTML = list.map(productCard).join('');

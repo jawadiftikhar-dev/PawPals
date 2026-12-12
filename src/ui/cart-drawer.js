@@ -1,6 +1,7 @@
 /** Global basket drawer: markup, rendering, focus handling. */
 import { icons } from '../components/icons.js';
 import { formatPrice } from '../data/products.js';
+import { site } from '../data/site.js';
 import { withBase } from '../lib/paths.js';
 import {
   cartCount,
@@ -25,7 +26,7 @@ function lineTemplate(line) {
       <span class="cart-line__price">${formatPrice(line.product.price)} each</span>
     </span>
     <span class="cart-line__actions">
-      <button class="qty-btn" type="button" data-cart-qty="${line.slug}" data-delta="-1" aria-label="One fewer ${line.product.name}">−</button>
+      <button class="qty-btn" type="button" data-cart-qty="${line.slug}" data-delta="-1" aria-label="One fewer ${line.product.name}">-</button>
       <span class="qty-value" aria-label="Quantity">${line.qty}</span>
       <button class="qty-btn" type="button" data-cart-qty="${line.slug}" data-delta="1" aria-label="One more ${line.product.name}">+</button>
       <button class="cart-line__remove" type="button" data-cart-remove="${line.slug}">Remove</button>
@@ -60,7 +61,7 @@ function render() {
     <div class="cart-total"><span>Total</span><span>${cartTotalLabel()}</span></div>
     <a class="btn btn--primary btn--block" href="${withBase('/checkout')}" data-link>Checkout</a>
     <a class="btn btn--ghost btn--block" href="${withBase('/cart')}" data-link>View basket</a>
-    <p class="field__hint">Pickup at the clinic is free. Local delivery is $4.</p>`;
+    <p class="field__hint">Pickup at the clinic is free. Local delivery is ${formatPrice(site.deliveryFee)}.</p>`;
 }
 
 export function openCart() {

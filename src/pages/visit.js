@@ -9,31 +9,30 @@ import {
 import { site } from '../data/site.js';
 import { withBase } from '../lib/paths.js';
 
-const mapHref =
-  'https://www.openstreetmap.org/search?query=Willow%20Lane%20Maplewood%20Oregon';
-
 export function visitPage() {
+  const main = site.locations[0];
+
   return `
   ${pageIntro({
     title: 'Plan your visit',
     lede: 'A first appointment is easier when you know what to expect. Here is the practical side: where to park, what to bring and how we keep the room calm.',
     crumbs: [{ label: 'Plan your visit' }],
-    aside: '<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">Step-free entrance · Two parking spaces · Space for large dogs</p>',
+    aside: `<p style="margin-top: 14px; font-size: 0.75rem; font-weight: 600;">${main.note}</p>`,
   })}
 
   <div class="container">
     <div class="visit-page-grid">
       <figure class="visit-page-photo">
-        <img src="${withBase('/journal/calm-visits.webp')}" alt="A grey tabby cat resting in a soft carrier with a cream blanket" width="1200" height="780" fetchpriority="high" decoding="async" />
+        <img src="${withBase('/journal/calm-visits.webp')}" alt="A grey tabby cat resting inside a cream canvas carrier with a knitted blanket in a sunlit clinic waiting room" width="1400" height="800" fetchpriority="high" decoding="async" />
       </figure>
       <div class="visit-page-info">
         <span class="care-band__kicker">The short version</span>
-        <h2>48 Willow Lane, Maplewood.</h2>
-        <p>Two spaces directly outside and free street parking on Willow Lane. The entrance is step-free and the waiting room has space for large dogs.</p>
+        <h2>${main.line1}.</h2>
+        <p>Two spaces directly outside on Street 32, with free street parking nearby. The entrance is step-free and the waiting room has space for large dogs.</p>
         ${hoursList()}
         <div class="visit-page-info__actions">
-          <a class="btn btn--primary" href="${withBase('/appointment')}" data-link>Book a visit</a>
-          <a class="btn btn--ghost" href="${mapHref}" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn btn--primary" href="${withBase('/contact#book')}" data-link>Book a visit</a>
+          <a class="btn btn--ghost" href="${main.mapHref}" target="_blank" rel="noopener">Get directions</a>
         </div>
       </div>
     </div>
@@ -70,20 +69,36 @@ export function visitPage() {
       </div>
     </section>
 
-    <section class="section section--tight">
-      <div class="visit-map-layout">
-        <figure class="map-card visit-map">
-          <span class="map-card__pin" aria-hidden="true">${icons.pin}</span>
-          <span class="find-us__map-label">Maplewood, OR<br /><strong>48 Willow Lane</strong></span>
-          <figcaption>Two parking spaces · <a href="${mapHref}" target="_blank" rel="noopener">Open map</a></figcaption>
-        </figure>
-        <div class="visit-map-copy">
-          <span class="care-band__kicker">Getting here</span>
-          <h2>Easy to find. Easy to leave.</h2>
-          <p>We are on the quiet end of Willow Lane, a few minutes from the Maplewood shops. The entrance is step-free, the waiting room is calm and the front desk can help with carriers or leads.</p>
-          <p>If you are running late, call <a href="${site.phoneHref}">${site.phone}</a>. We will do our best to keep the slot.</p>
-          <a class="section-head__link" href="${withBase('/contact')}" data-link>Contact &amp; hours ${icons.arrow}</a>
-        </div>
+    <section class="section section--tight" aria-labelledby="locations-heading">
+      ${sectionHead({
+        title: 'Two doors, both yours',
+        subtitle: 'The clinic and shop are in Islamabad. The grooming studio is in Karachi.',
+        id: 'locations-heading',
+      })}
+      <div class="location-grid">
+        ${site.locations
+          .map(
+            (location) => `<article class="location-card">
+              <div class="location-card__copy">
+                <span class="care-band__kicker">${location.label}</span>
+                <h2>${location.name}</h2>
+                <p>${location.line1}<br />${location.line2}</p>
+                <p><a href="${location.phoneHref}">${location.phone}</a></p>
+                <p class="location-card__note">${location.note}</p>
+                <a class="section-head__link" href="${location.mapHref}" target="_blank" rel="noopener">Open in Google Maps ${icons.arrow}</a>
+              </div>
+              <div class="map-frame location-card__map">
+                <iframe
+                  src="${location.mapEmbed}"
+                  title="Google map showing ${location.name}"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            </article>`
+          )
+          .join('')}
       </div>
     </section>
   </div>

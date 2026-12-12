@@ -54,7 +54,7 @@ export function mountWishlistPage() {
       <button class="btn btn--primary" type="button" data-wishlist-add-all>Add all to basket</button>
       <button class="btn btn--ghost" type="button" data-wishlist-clear>Clear saved</button>`;
 
-    container.innerHTML = `<p class="shop-count">${products.length} saved ${products.length === 1 ? 'item' : 'items'}</p>
+    container.innerHTML = `<p class="shop-count">${products.length} saved ${products.length === 1 ?'item' : 'items'}</p>
       <div class="product-grid">${products.map(productCard).join('')}</div>`;
     syncWishlist(container);
   }

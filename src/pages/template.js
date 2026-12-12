@@ -7,12 +7,12 @@ const features = [
   {
     num: '01',
     title: 'Complete multi-page site',
-    text: 'Home, shop, product detail, services, collections, plan your visit, grooming, delivery, gift cards, appointment, membership, journal, journal articles, basket, checkout, saved items, about, contact, FAQ, legal and a real 404 — all designed and connected.',
+    text: 'Home, shop, product detail, services, collections, passes, plan your visit, grooming, delivery, gift cards, appointment, membership, journal, journal articles, basket, checkout, saved items, about, contact, FAQ, legal and a real 404 — all designed and connected.',
   },
   {
     num: '02',
     title: 'Commerce that works',
-    text: 'URL-addressable filters, search and sort, a wishlist drawer and page, a basket drawer and page, quantity controls, 16 products and a validated checkout flow.',
+    text: 'URL-addressable filters, search and sort, a wishlist drawer and page, a basket drawer and page, quantity controls, 18 products and a validated checkout flow.',
   },
   {
     num: '03',

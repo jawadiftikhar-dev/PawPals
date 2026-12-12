@@ -1,29 +1,29 @@
 /** The people (and cat) behind the clinic. Demo content. */
 export const team = [
   {
-    name: 'Dr. Maya Okafor',
+    name: 'Dr. Ayesha Siddiqui',
     role: 'Veterinarian & clinic owner',
-    initials: 'MO',
-    bio: 'Fifteen years in general practice, and still the person who sits on the floor with the nervous ones.',
+    initials: 'AS',
+    bio: 'Fifteen years in general practice in Islamabad, and still the person who sits on the floor with the nervous ones.',
   },
   {
-    name: 'Dr. Leo Marchetti',
+    name: 'Dr. Bilal Khan',
     role: 'Veterinary surgeon',
-    initials: 'LM',
-    bio: 'Soft-tissue surgery and dental work, with the calmest hands in the building.',
+    initials: 'BK',
+    bio: 'Soft-tissue surgery and dental work, with the calmest hands in the clinic.',
   },
   {
-    name: 'Priya Nair',
+    name: 'Sana Raza',
     role: 'Veterinary nurse',
-    initials: 'PN',
-    bio: 'Dentals, lab work, and the clinic treat economy. Ask her anything about nail trims.',
+    initials: 'SR',
+    bio: 'Dentals, lab work and the clinic treat economy. Ask her anything about nail trims.',
   },
 ];
 
 export const clinicCat = {
   name: 'Miso',
   role: 'Front desk supervisor',
-  bio: 'Found in a storm drain in 2021 and now runs the waiting room with a firm paw. Do not let him near your sandwich.',
+  bio: 'Found near a storm drain in F-7 in 2021 and now runs the waiting room with a firm paw. Do not let him near your sandwich.',
 };
 
 /** FAQs, grouped for the FAQ page. */
@@ -42,15 +42,15 @@ export const faqGroups = [
       },
       {
         q: 'Is there parking at the clinic?',
-        a: 'Yes: two spaces directly outside and free street parking on Willow Lane. The entrance is step-free and the waiting room has space for large dogs.',
+        a: 'Yes: two spaces directly outside on Street 32 and free street parking nearby. The entrance is step-free and the waiting room has space for large dogs.',
       },
       {
         q: 'What happens if it is an emergency?',
-        a: 'Call our emergency line, answered 24/7 at (555) 014-9111. If the clinic is closed, the on-call vet will advise you and meet you at the clinic when the case cannot wait.',
+        a: 'Call our emergency line, answered 24/7 at +92 300 844 9111. If the clinic is closed, the on-call vet will advise you and meet you at the clinic when the case cannot wait.',
       },
       {
         q: 'When are you open?',
-        a: 'Monday to Friday 8:00–18:00, Saturday 9:00–14:00, closed Sunday. The emergency line runs around the clock every day of the year.',
+        a: 'Monday to Saturday 9:00–20:00, closed Sunday. The emergency line runs around the clock every day of the year.',
       },
     ],
   },
@@ -68,7 +68,7 @@ export const faqGroups = [
       },
       {
         q: 'How much does a visit cost?',
-        a: 'An exam starts at $65 and every treatment plan is quoted before we begin. If something can safely wait, we will tell you that too.',
+        a: 'An exam starts at Rs 6,500 and every treatment plan is quoted before we begin. If something can safely wait, we will tell you that too.',
       },
       {
         q: 'Can you board or groom my pet while I travel?',

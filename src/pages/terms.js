@@ -24,8 +24,8 @@ export function termsPage() {
 
         <h2>Shop orders</h2>
         <ul>
-          <li>Prices are shown in US dollars and may change without notice.</li>
-          <li>Pickup is free; local delivery costs $4.</li>
+          <li>Prices are shown in Pakistani rupees and may change without notice.</li>
+          <li>Pickup is free; local delivery costs Rs 250.</li>
           <li>Unopened products can be returned within 30 days with a receipt. Chews are final sale.</li>
           <li>Gift cards are valid for 12 months from purchase and can be used for clinic visits or shop items.</li>
           <li>Orders are confirmed by email. If an item is out of stock we will offer an alternative or refund it.</li>

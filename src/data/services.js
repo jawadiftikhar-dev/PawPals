@@ -1,4 +1,4 @@
-/** Service catalogue, grouped the way the clinic's day is organised. */
+/** The eight core services, grouped the way the clinic's day is organised. */
 export const serviceGroups = [
   {
     id: 'wellness',
@@ -6,134 +6,81 @@ export const serviceGroups = [
     summary: 'The routine visits that keep small problems small.',
     services: [
       {
-        name: 'Wellness exams',
-        desc: 'A full nose-to-tail check, weight and dental screening, and a plan for the year ahead.',
-        note: '30 min',
-      },
-      {
-        name: 'Vaccinations',
-        desc: 'Core and lifestyle vaccines for dogs, cats and rabbits, with a reminder when the next one is due.',
-        note: '15 min',
-      },
-      {
-        name: 'Parasite prevention',
-        desc: 'Flea, tick, worm and heartworm planning tailored to your pet and your neighbourhood.',
-        note: '15 min',
-      },
-      {
-        name: 'Microchipping',
-        desc: 'A quick chip and registry update so a lost pet finds its way home.',
-        note: '10 min',
-      },
-      {
-        name: 'Nutrition plans',
-        desc: 'Practical feeding and weight guidance for puppies, seniors and everyone in between.',
-        note: '30 min',
-      },
-    ],
-  },
-  {
-    id: 'dental',
-    title: 'Dental care',
-    summary: 'Most pets show dental pain late. We look early.',
-    services: [
-      {
-        name: 'Dental check',
-        desc: 'Charting, gum assessment and an honest conversation about what can wait.',
-        note: '20 min',
-      },
-      {
-        name: 'Cleaning & polishing',
-        desc: 'Ultrasonic cleaning under sedation with monitoring throughout.',
-        note: 'Half day',
-      },
-      {
-        name: 'Extractions',
-        desc: 'Gentle removal of damaged teeth with pain relief and a soft-diet plan.',
-        note: 'Half day',
-      },
-    ],
-  },
-  {
-    id: 'diagnostics',
-    title: 'Diagnostics',
-    summary: 'Answers from our own lab, usually the same day.',
-    services: [
-      {
-        name: 'In-house lab',
-        desc: 'Bloodwork, urine and cytology processed in the clinic while you wait.',
-        note: 'Same day',
-      },
-      {
-        name: 'Digital X-ray',
-        desc: 'Low-dose imaging for bones, chest and abdomen, reviewed on the spot.',
-        note: '20 min',
-      },
-      {
-        name: 'Ultrasound',
-        desc: 'Soft-tissue imaging for hearts, pregnancies and mysterious tummy aches.',
-        note: '30 min',
-      },
-    ],
-  },
-  {
-    id: 'surgery',
-    title: 'Surgery',
-    summary: 'Careful, monitored procedures with a clear recovery plan.',
-    services: [
-      {
-        name: 'Spay & neuter',
-        desc: 'Routine sterilisation with pain management and a same-week check-in.',
-        note: 'Half day',
-      },
-      {
-        name: 'Soft-tissue surgery',
-        desc: 'Lumps, hernias and abdominal procedures with dedicated anaesthetic monitoring.',
-        note: 'Half day',
-      },
-      {
-        name: 'Orthopaedic consults',
-        desc: 'Limp, joint and injury assessment, with surgical referral when it is the right call.',
-        note: '30 min',
-      },
-    ],
-  },
-  {
-    id: 'grooming',
-    title: 'Grooming & extras',
-    summary: 'The part your pet secretly enjoys.',
-    services: [
-      {
-        name: 'Bath & brush',
-        desc: 'Warm bath, coat-appropriate shampoo and a proper dry.',
+        name: 'Puppy first visit',
+        desc: 'A gentle first exam, the vaccine and worming plan, and a room full of treats for the newest member of the family.',
         note: '45 min',
+        price: 5000,
+        passSlug: 'puppy-first-visit',
       },
       {
-        name: 'Nail trims',
-        desc: 'Quick, calm trims with treats and no wrestling.',
-        note: '15 min',
-      },
-      {
-        name: 'Ear cleaning',
-        desc: 'Gentle cleaning and a check for irritation or infection.',
-        note: '15 min',
+        name: 'Annual wellness',
+        desc: 'The yearly nose-to-tail check, vaccine review, weight check and a written plan for the year ahead.',
+        note: '30 min',
+        price: 6500,
+        passSlug: 'annual-wellness',
       },
     ],
   },
   {
-    id: 'urgent',
-    title: 'Urgent care',
-    summary: 'When it cannot wait until Monday.',
+    id: 'dental-senior',
+    title: 'Dental & senior care',
+    summary: 'The checks that matter more as the years go on.',
     services: [
       {
-        name: 'Same-day urgent visits',
-        desc: 'Vomiting, limping, wounds, not-eating and every worried in-between. Call first so we can prepare.',
-        note: 'Same day',
+        name: 'Dental care plan',
+        desc: 'A dental chart, gum assessment, scale and polish plan, plus the two-minute home routine that actually works.',
+        note: '45 min',
+        price: 8000,
+        passSlug: 'dental-care-plan',
       },
       {
-        name: 'After-hours line',
-        desc: 'A vet answers our emergency line around the clock and will tell you what to do next.',
-        note: '24/7',
+        name: 'Senior wellness',
+        desc: 'More time for the older companion: mobility, bloodwork, comfort and the small changes worth noticing.',
+        note: '45 min',
+        price: 7500,
+        passSlug: 'senior-wellness',
+      },
+    ],
+  },
+  {
+    id: 'outdoors',
+    title: 'Outdoors & training',
+    summary: 'Lead skills for the everyday walk.',
+    services: [
+      {
+        name: 'Walk & train',
+        desc: 'Loose-lead basics, recall games and confidence around the ordinary distractions of an Islamabad street.',
+        note: '45 min',
+        price: 5500,
+        passSlug: 'walk-and-train',
+      },
+    ],
+  },
+  {
+    id: 'gifting',
+    title: 'Gifting',
+    summary: 'For the pet person who already has everything.',
+    services: [
+      {
+        name: 'Gift a visit',
+        desc: 'A flexible gift card from Rs 5,000, ready to use on a visit, a groom or the shelf.',
+        note: '12 months',
+        price: 'Rs 5,000+',
+        passSlug: 'gift-card',
+      },
+      {
+        name: 'Gift a year',
+        desc: 'A Rs 10,000 gift card for a proper dental clean, a groom and a small shelf haul.',
+        note: '12 months',
+        price: 'Rs 10,000',
+        passSlug: 'gift-card-10000',
+      },
+      {
+        name: 'Gift the big stuff',
+        desc: 'A Rs 20,000 gift card for the big year: dental, senior care, grooming and the everyday shelf.',
+        note: '12 months',
+        price: 'Rs 20,000',
+        passSlug: 'gift-card-20000',
       },
     ],
   },

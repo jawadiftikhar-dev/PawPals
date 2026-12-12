@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="PawPals annual wellness pass with a twelve month calendar grid on terracotta">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#1c2b23" opacity="0.1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#1c2b23" flood-opacity="0.22"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="1000" fill="#f1e6d7"/>
+  <rect width="1000" height="1000" fill="url(#dots)"/>
+  <ellipse cx="270" cy="170" rx="430" ry="260" fill="#ffffff" opacity="0.35" filter="url(#soft)"/>
+  <text x="500" y="955" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="2.4" fill="#1c2b23" opacity="0.65">FOR EVERY PAW &#183; ISLAMABAD, PK</text>
+
+  <g filter="url(#shadow)">
+    <rect x="155" y="135" width="690" height="730" rx="28" fill="#fffdf8"/>
+  </g>
+  <rect x="155" y="135" width="690" height="730" rx="28" fill="none" stroke="#cbbda8" stroke-width="2"/>
+
+  <!-- brand -->
+  <circle cx="205" cy="190" r="19" fill="#1c2b23"/>
+  <g transform="translate(195 180) scale(0.48)" fill="#f7f2e7"><ellipse cx="12.4" cy="17.2" rx="2.6" ry="3.4" transform="rotate(-20 12.4 17.2)"/><ellipse cx="17.6" cy="12.7" rx="2.6" ry="3.7"/><ellipse cx="22.4" cy="12.7" rx="2.6" ry="3.7"/><ellipse cx="27.6" cy="17.2" rx="2.6" ry="3.4" transform="rotate(20 27.6 17.2)"/><path d="M20 21.6c-4.4 0-8 3.2-8 6.8 0 3 2.3 5 5.2 5 1.5 0 2.1-.8 2.8-.8s1.3.8 2.8.8c2.9 0 5.2-2 5.2-5 0-3.6-3.6-6.8-8-6.8Z"/></g>
+  <text x="233" y="186" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" letter-spacing="1" fill="#1c2b23">PAWPALS</text>
+  <text x="233" y="201" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" letter-spacing="1.8" fill="#1c2b23" opacity="0.55">PET CLINIC &amp; SHOP</text>
+
+  <g transform="translate(686 170)">
+    <rect width="108" height="30" rx="15" fill="#1c2b23"/>
+    <text x="54" y="19.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" letter-spacing="1.4" fill="#f7f2e7">12 MONTHS</text>
+  </g>
+
+  <text x="205" y="345" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="800" letter-spacing="-2" fill="#1c2b23">ANNUAL</text>
+  <text x="205" y="422" font-family="Arial, Helvetica, sans-serif" font-size="78" font-weight="800" letter-spacing="-2" fill="#1c2b23">WELLNESS</text>
+  <text x="208" y="460" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2.6" fill="#1c2b23" opacity="0.55">CLINIC &#183; 45 MIN</text>
+
+  <!-- 12 month calendar grid -->
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="700" text-anchor="middle">
+    <g fill="#dbe5d2" stroke="#1c2b23" stroke-width="1">
+      <circle cx="265" cy="565" r="27"/><circle cx="395" cy="565" r="27"/><circle cx="525" cy="565" r="27"/><circle cx="655" cy="565" r="27"/>
+      <circle cx="265" cy="645" r="27"/><circle cx="395" cy="645" r="27"/><circle cx="525" cy="645" r="27"/><circle cx="655" cy="645" r="27"/>
+      <circle cx="265" cy="725" r="27"/><circle cx="395" cy="725" r="27"/><circle cx="525" cy="725" r="27"/><circle cx="655" cy="725" r="27"/>
+    </g>
+    <g fill="#1c2b23">
+      <text x="265" y="569">01</text><text x="395" y="569">02</text><text x="525" y="569">03</text><text x="655" y="569">04</text>
+      <text x="265" y="649">05</text><text x="395" y="649">06</text><text x="525" y="649">07</text><text x="655" y="649">08</text>
+      <text x="265" y="729">09</text><text x="395" y="729">10</text><text x="525" y="729">11</text><text x="655" y="729">12</text>
+    </g>
+  </g>
+  <text x="205" y="800" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="2.2" fill="#1c2b23" opacity="0.68">ONE CHECK A YEAR &#183; A PLAN FOR THE OTHER ELEVEN MONTHS</text>
+</svg>

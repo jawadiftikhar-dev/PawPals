@@ -1,12 +1,13 @@
 import { icons } from '../components/icons.js';
 import { ctaBand, pageIntro, sectionHead } from '../components/templates.js';
+import { formatPrice } from '../data/products.js';
 import { site } from '../data/site.js';
 import { withBase } from '../lib/paths.js';
 
 const amounts = [
-  { amount: '$25', image: '/artwork/gift-card.svg', note: 'A small thank you' },
-  { amount: '$50', image: '/artwork/gift-card-50.svg', note: 'A useful upgrade' },
-  { amount: '$100', image: '/artwork/gift-card-100.svg', note: 'A very good year' },
+  { amount: formatPrice(5000), image: '/artwork/gift-card.svg', note: 'A small thank you' },
+  { amount: formatPrice(10000), image: '/artwork/gift-card-50.svg', note: 'A useful upgrade' },
+  { amount: formatPrice(20000), image: '/artwork/gift-card-100.svg', note: 'A very good year' },
 ];
 
 export function giftCardsPage() {
@@ -60,9 +61,11 @@ export function giftCardsPage() {
       ${sectionHead({
         title: 'How it works',
         subtitle: 'Simple, human and arranged by the clinic team.',
+        href: '/passes',
+        label: 'See all eight passes',
       })}
       <div class="gift-steps">
-        <div><span aria-hidden="true">01</span><h3>Choose an amount</h3><p>Pick $25, $50, $100 or ask for a custom amount.</p></div>
+        <div><span aria-hidden="true">01</span><h3>Choose an amount</h3><p>Pick ${formatPrice(5000)}, ${formatPrice(10000)}, ${formatPrice(20000)} or ask for a custom amount.</p></div>
         <div><span aria-hidden="true">02</span><h3>Tell us who it is for</h3><p>We will prepare a printed card or email a digital one.</p></div>
         <div><span aria-hidden="true">03</span><h3>Use it in clinic or shop</h3><p>Valid for 12 months for visits, grooming and the shelf.</p></div>
       </div>
@@ -71,7 +74,7 @@ export function giftCardsPage() {
 
   ${ctaBand({
     title: 'A gift that knows their name.',
-    text: 'Not sure which amount? Tell us about the pet and we will suggest something useful.',
+    text: 'Not sure which amount?Tell us about the pet and we will suggest something useful.',
     primaryHref: '/contact',
     primaryLabel: 'Ask the clinic',
   })}

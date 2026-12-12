@@ -7,8 +7,9 @@ PawPals is a fictional demo clinic and shop. The site is prerendered static HTML
 ## Main pages
 
 - [Home](https://jawadiftikhar-dev.github.io/PawPals/): the clinic, the shop, opening hours and the booking action.
-- [Services](https://jawadiftikhar-dev.github.io/PawPals/services): wellness, dental, diagnostics, surgery, grooming and urgent care.
-- [Shop](https://jawadiftikhar-dev.github.io/PawPals/shop): 16 products across beds, bowls, toys, food, grooming, walk gear and daily care, with filters, saved items and a basket.
+- [Services](https://jawadiftikhar-dev.github.io/PawPals/services): eight core services across wellness, dental, senior care, training and gifting, each with a matching pass.
+- [Shop](https://jawadiftikhar-dev.github.io/PawPals/shop): 18 products across beds, bowls, toys, food, grooming, walk gear and daily care, with filters, saved items and a basket.
+- [Passes & cards](https://jawadiftikhar-dev.github.io/PawPals/passes): eight illustrated passes for first visits, dental care, senior wellness, annual wellness, training and gifts, each with its own page.
 - [Collections](https://jawadiftikhar-dev.github.io/PawPals/collections): curated edits for dogs and cats, toys, home and grooming.
 - [Grooming](https://jawadiftikhar-dev.github.io/PawPals/grooming): grooming services, prices and the products used at home.
 - [Plan your visit](https://jawadiftikhar-dev.github.io/PawPals/visit): what to expect, parking, accessibility and what to bring.
@@ -18,7 +19,8 @@ PawPals is a fictional demo clinic and shop. The site is prerendered static HTML
 - [Journal](https://jawadiftikhar-dev.github.io/PawPals/journal): practical pet-care notes from the clinic team.
 - [Basket](https://jawadiftikhar-dev.github.io/PawPals/cart) and [saved items](https://jawadiftikhar-dev.github.io/PawPals/wishlist): local-first shopping pages.
 - [Free website template](https://jawadiftikhar-dev.github.io/PawPals/template): what is included, download links and custom-build contact details.
-- [Book a visit](https://jawadiftikhar-dev.github.io/PawPals/appointment): appointment request form.
+- [Book a visit & contact](https://jawadiftikhar-dev.github.io/PawPals/contact): appointment request form and clinic contact details.
+- [Plan your visit](https://jawadiftikhar-dev.github.io/PawPals/visit): maps, parking and both locations.
 - [About](https://jawadiftikhar-dev.github.io/PawPals/about): the clinic, its values and the team.
 - [Contact](https://jawadiftikhar-dev.github.io/PawPals/contact): address, hours, phone and a contact form.
 - [FAQ](https://jawadiftikhar-dev.github.io/PawPals/faq): answers to common questions.
@@ -38,13 +40,15 @@ PawPals is a fictional demo clinic and shop. The site is prerendered static HTML
 
 ## Contact
 
-- Clinic phone: (555) 014-2288
-- Emergency line, answered 24/7: (555) 014-9111
-- Clinic email: hello@pawpals.clinic
-- Address: 48 Willow Lane, Maplewood, OR 97040
+- Clinic phone: +92 51 844 2200
+- Grooming studio phone: +92 21 3584 6600
+- Emergency line, answered 24/7: +92 300 844 9111
+- Clinic email: hello@pawpals.pk
+- Address: House 14, Street 32, F-7/1, Islamabad 44000, Pakistan
+- Grooming studio: 24-C, Lane 5, Bukhari Commercial, DHA Phase VI, Karachi
 
 ## Notes
 
 - Every appointment request is a request, not a confirmed booking; the clinic confirms by email.
-- Shop pickup is free; local delivery is $4.
+- Shop pickup is free; local delivery is Rs 250.
 - This site is a demo and the clinic, address and prices are fictional.

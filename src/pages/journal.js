@@ -57,7 +57,7 @@ export function journalPage() {
   ${ctaBand({
     title: 'A question the journal did not answer?',
     text: 'Send it to the clinic. A real person reads every message, and the fastest answer is often a short visit.',
-    primaryHref: '/appointment',
+    primaryHref: '/contact#book',
     primaryLabel: 'Book a visit',
   })}
   `;
@@ -90,7 +90,7 @@ export function journalPostPage(params) {
             (section, index) => `<section>
               <h2>${section.heading}</h2>
               ${section.paragraphs.map((paragraph) => `<p>${paragraph}</p>`).join('')}
-              ${index === 0 ? `<blockquote class="article-quote">${post.quote}</blockquote>` : ''}
+              ${index === 0 ?`<blockquote class="article-quote">${post.quote}</blockquote>` : ''}
             </section>`
           )
           .join('')}
@@ -102,7 +102,7 @@ export function journalPostPage(params) {
         <div class="aside-card">
           <h2>Need a real answer?</h2>
           <p>A short visit is often the fastest way to sort out a worry. Same-day urgent visits are available.</p>
-          <a class="btn btn--primary" href="${withBase('/appointment')}" data-link>Book a visit</a>
+          <a class="btn btn--primary" href="${withBase('/contact#book')}" data-link>Book a visit</a>
         </div>
         <div class="aside-card">
           <h2>More from the journal</h2>
