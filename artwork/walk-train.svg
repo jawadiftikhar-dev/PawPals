@@ -1,49 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="PawPals walk and train pass as a tilted cream ticket on a warm paper background">
   <defs>
-    <radialGradient id="bg" cx="42%" cy="34%" r="78%">
-      <stop offset="0" stop-color="#f5f1e8"/>
-      <stop offset="0.62" stop-color="#eee8dc"/>
-      <stop offset="1" stop-color="#e5ded1"/>
-    </radialGradient>
-    <linearGradient id="face" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f5f1e8"/>
-      <stop offset="1" stop-color="#e5ded1"/>
-    </linearGradient>
-    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
-    <filter id="tiny" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.4" fill="#1c2b23" opacity="0.1"/>
+    </pattern>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#1c2b23" flood-opacity="0.24"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="24"/>
+    </filter>
   </defs>
-  <rect width="1000" height="1000" fill="url(#bg)"/>
-  <ellipse cx="260" cy="170" rx="460" ry="280" fill="#ffffff" opacity="0.22" filter="url(#soft)"/>
-  <ellipse cx="510" cy="800" rx="260" ry="42" fill="#b7a88d" opacity="0.4" filter="url(#soft)"/>
-  
-  <g transform="rotate(-6 500 500)">
-    <rect x="232" y="186" width="580" height="660" rx="36" fill="#111413" opacity="0.16"/>
-    <rect x="210" y="170" width="580" height="660" rx="36" fill="url(#face)" stroke="#111413" stroke-opacity="0.12" stroke-width="1.5"/>
-    
-    <g transform="translate(260 220)">
-      <circle cx="22" cy="22" r="22" fill="#111413"/>
-      <g transform="translate(10 10) scale(0.62)" fill="#ffffff"><ellipse cx="12.4" cy="17.2" rx="2.6" ry="3.4" transform="rotate(-20 12.4 17.2)"/><ellipse cx="17.6" cy="12.7" rx="2.6" ry="3.7"/><ellipse cx="22.4" cy="12.7" rx="2.6" ry="3.7"/><ellipse cx="27.6" cy="17.2" rx="2.6" ry="3.4" transform="rotate(20 27.6 17.2)"/><path d="M20 21.6c-4.4 0-8 3.2-8 6.8 0 3 2.3 5 5.2 5 1.5 0 2.1-.8 2.8-.8s1.3.8 2.8.8c2.9 0 5.2-2 5.2-5 0-3.6-3.6-6.8-8-6.8Z"/></g>
-      <text x="56" y="21" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" letter-spacing="1" fill="#111413">PAWPALS</text>
-      <text x="56" y="38" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" letter-spacing="2" fill="#111413" opacity="0.55">PET CLINIC &amp; SHOP</text>
-    </g>
-    <g transform="translate(622 224)"><rect width="116" height="34" rx="17" fill="#ffffff"/><text x="58" y="22" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.6" fill="#111413">OUTDOORS</text></g>
-    <text x="260" y="405" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="800" letter-spacing="-1.5" fill="#111413">WALK</text>
-    <text x="260" y="468" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="800" letter-spacing="-1.5" fill="#111413">&amp; TRAIN</text>
-    <text x="260" y="512" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2.4" fill="#111413" opacity="0.6">CLINIC · 45 MIN</text>
-    <g fill="#111413" opacity="0.22">
-    <rect x="260" y="555" width="150" height="7" rx="3.5"/>
-    <rect x="260" y="573" width="190" height="7" rx="3.5"/>
-    <rect x="260" y="591" width="120" height="7" rx="3.5"/>
+  <rect width="1000" height="1000" fill="#f1e6d7"/>
+  <rect width="1000" height="1000" fill="url(#dots)"/>
+  <ellipse cx="270" cy="170" rx="430" ry="260" fill="#ffffff" opacity="0.35" filter="url(#soft)"/>
+
+  <circle cx="830" cy="205" r="135" fill="#f1e2c2"/>
+  <circle cx="830" cy="205" r="108" fill="none" stroke="#1c2b23" stroke-width="1" stroke-dasharray="4 7" opacity="0.35"/>
+  <text x="830" y="215" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="800" fill="#1c2b23">04</text>
+  <text x="830" y="242" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" letter-spacing="2.2" fill="#a94b2e">OUTDOORS</text>
+
+  <g transform="rotate(-5 500 500)" filter="url(#shadow)">
+    <rect x="165" y="205" width="670" height="590" rx="26" fill="#fffdf8"/>
+    <rect x="165" y="205" width="670" height="590" rx="26" fill="none" stroke="#cbbda8" stroke-width="2"/>
   </g>
-    <g transform="translate(664 376)">
-      <circle cx="0" cy="0" r="58" fill="none" stroke="#111413" stroke-opacity="0.22" stroke-width="1.5"/>
-      <g transform="translate(-24 -24) scale(2)" fill="none" stroke="#111413" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.8"><path d="M5 19c0-7 5-12 12-12l2 2M17 5l2 2-2 2"/><circle cx="5" cy="19" r="2"/></g>
+
+  <g transform="rotate(-5 500 500)">
+    <circle cx="218" cy="258" r="19" fill="#1c2b23"/>
+    <g transform="translate(208 248) scale(0.48)" fill="#fffdf8"><ellipse cx="12.4" cy="17.2" rx="2.6" ry="3.4" transform="rotate(-20 12.4 17.2)"/><ellipse cx="17.6" cy="12.7" rx="2.6" ry="3.7"/><ellipse cx="22.4" cy="12.7" rx="2.6" ry="3.7"/><ellipse cx="27.6" cy="17.2" rx="2.6" ry="3.4" transform="rotate(20 27.6 17.2)"/><path d="M20 21.6c-4.4 0-8 3.2-8 6.8 0 3 2.3 5 5.2 5 1.5 0 2.1-.8 2.8-.8s1.3.8 2.8.8c2.9 0 5.2-2 5.2-5 0-3.6-3.6-6.8-8-6.8Z"/></g>
+    <text x="246" y="254" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" letter-spacing="1" fill="#1c2b23">PAWPALS</text>
+    <text x="246" y="269" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" letter-spacing="1.8" fill="#1c2b23" opacity="0.55">PET CLINIC &amp; SHOP</text>
+
+    <g transform="translate(690 232)">
+      <rect width="96" height="30" rx="15" fill="#a94b2e"/>
+      <text x="48" y="19.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" letter-spacing="1.6" fill="#fffdf6">OUTDOORS</text>
     </g>
-    <path d="M246 700 H754" stroke="#111413" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="5 8"/>
-    <rect x="210" y="724" width="580" height="106" fill="#111413"/>
-    <text x="260" y="780" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="2" fill="#e6ede9" opacity="0.85">FOR EVERY PAW · MAPLEWOOD</text>
-    <text x="260" y="800" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="600" letter-spacing="1.5" fill="#e6ede9" opacity="0.55">CARE, COMFORT &amp; JOY</text>
-    <circle cx="706" cy="777" r="22" fill="none" stroke="#e6ede9" stroke-opacity="0.35" stroke-width="1"/>
-    <g transform="translate(692 763) scale(0.58)" fill="#e6ede9" opacity="0.8"><ellipse cx="12.4" cy="17.2" rx="2.6" ry="3.4" transform="rotate(-20 12.4 17.2)"/><ellipse cx="17.6" cy="12.7" rx="2.6" ry="3.7"/><ellipse cx="22.4" cy="12.7" rx="2.6" ry="3.7"/><ellipse cx="27.6" cy="17.2" rx="2.6" ry="3.4" transform="rotate(20 27.6 17.2)"/><path d="M20 21.6c-4.4 0-8 3.2-8 6.8 0 3 2.3 5 5.2 5 1.5 0 2.1-.8 2.8-.8s1.3.8 2.8.8c2.9 0 5.2-2 5.2-5 0-3.6-3.6-6.8-8-6.8Z"/></g>
+
+    <text x="215" y="420" font-family="Arial, Helvetica, sans-serif" font-size="100" font-weight="800" letter-spacing="-3" fill="#1c2b23">WALK</text>
+    <text x="215" y="515" font-family="Arial, Helvetica, sans-serif" font-size="100" font-weight="800" letter-spacing="-3" fill="#a94b2e">&amp; TRAIN</text>
+    <text x="218" y="550" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2.6" fill="#1c2b23" opacity="0.55">CLINIC &#183; 45 MIN</text>
+
+    <path d="M220 635h440" fill="none" stroke="#cbbda8" stroke-width="2" stroke-dasharray="5 8"/>
+    <circle cx="220" cy="635" r="9" fill="#fffdf8" stroke="#a94b2e" stroke-width="3"/>
+    <circle cx="380" cy="635" r="9" fill="#fffdf8" stroke="#a94b2e" stroke-width="3"/>
+    <circle cx="540" cy="635" r="9" fill="#fffdf8" stroke="#a94b2e" stroke-width="3"/>
+    <path d="M660 655l-14-20 4 18-18 4 20 14" fill="#a94b2e"/>
+    <text x="220" y="680" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" letter-spacing="1.8" fill="#1c2b23" opacity="0.55">FRONT DESK &#183; STREET &#183; HOME</text>
+
+    <line x1="215" y1="720" x2="785" y2="720" stroke="#cbbda8" stroke-width="1" stroke-dasharray="4 6"/>
+    <text x="215" y="748" font-family="Arial, Helvetica, sans-serif" font-size="8.5" font-weight="700" letter-spacing="2.2" fill="#1c2b23" opacity="0.7">FOR EVERY PAW &#183; ISLAMABAD, PK</text>
+    <g transform="translate(704 735)" fill="#1c2b23" opacity="0.5">
+      <rect width="4" height="22"/><rect x="7" width="2" height="22"/><rect x="12" width="5" height="22"/><rect x="21" width="2" height="22"/><rect x="27" width="4" height="22"/><rect x="35" width="2" height="22"/><rect x="40" width="6" height="22"/><rect x="50" width="2" height="22"/><rect x="56" width="4" height="22"/>
+    </g>
   </g>
 </svg>
