@@ -1627,9 +1627,17 @@
   }
 }
 
-@media (max-width: 920px) {
+@media (max-width: 1080px) {
+  .site-header {
+    column-gap: 0;
+  }
+
   .nav-toggle {
     display: inline-flex;
+  }
+
+  .site-header__actions {
+    margin-left: auto;
   }
 
   .site-nav {

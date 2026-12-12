@@ -4,7 +4,7 @@ export function initNav() {
   const menu = document.getElementById('site-menu');
   if (!toggle || !menu) return;
 
-  const desktop = window.matchMedia('(min-width: 921px)');
+  const desktop = window.matchMedia('(min-width: 1081px)');
   let open = false;
 
   function setOpen(next, { restoreFocus = false } = {}) {
