@@ -8,7 +8,7 @@ export const site = {
   tagline: 'Pet clinic & shop',
   description:
     'A free, open-source multipage pet clinic and shop website template built with Vite, vanilla JavaScript and PWA. Live demo, source download and custom development.',
-  url: 'https://jawadiftikhar-dev.github.io/PawPals',
+  url: 'https://pawpals.jawadiftikhar.com',
   repo: 'https://github.com/jawadiftikhar-dev/PawPals',
   repoZip: 'https://github.com/jawadiftikhar-dev/PawPals/archive/refs/heads/main.zip',
   license: 'MIT',

@@ -1,12 +1,12 @@
 /**
  * GitHub Pages project site base path.
  *
- * The repository is deployed at https://jawadiftikhar-dev.github.io/PawPals/
- * so every internal link and public asset must include this prefix. Keeping
- * the prefix in one place makes the project easy to move to a custom domain
- * later: change basePath here and `base` in vite.config.js.
+ * The site is deployed on the custom domain https://pawpals.jawadiftikhar.com/
+ * so every internal link and public asset resolves from the domain root.
+ * Keeping the prefix in one place makes the project easy to move again later:
+ * change basePath here and `base` in vite.config.js.
  */
-export const basePath = '/PawPals/';
+export const basePath = '/';
 
 export function withBase(path = '') {
   if (!path) return basePath;

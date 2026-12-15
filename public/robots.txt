@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jawadiftikhar-dev.github.io/PawPals/sitemap.xml
+Sitemap: https://pawpals.jawadiftikhar.com/sitemap.xml

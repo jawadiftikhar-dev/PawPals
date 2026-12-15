@@ -2,14 +2,14 @@
 
 A complete, open-source **multipage website template for a pet clinic or pet shop**, built with Vite, vanilla JavaScript and a PWA. Download it, change the brand, and ship a fast, accessible, SEO-ready site.
 
-[**Live demo**](https://jawadiftikhar-dev.github.io/PawPals/) · [**Template details**](https://jawadiftikhar-dev.github.io/PawPals/template) · [**Download ZIP**](https://github.com/jawadiftikhar-dev/PawPals/archive/refs/heads/main.zip) · [**GitHub**](https://github.com/jawadiftikhar-dev/PawPals)
+[**Live demo**](https://pawpals.jawadiftikhar.com/) · [**Template details**](https://pawpals.jawadiftikhar.com/template) · [**Download ZIP**](https://github.com/jawadiftikhar-dev/PawPals/archive/refs/heads/main.zip) · [**GitHub**](https://github.com/jawadiftikhar-dev/PawPals)
 
 ![PawPals website template preview](./public/og-pawpals.png)
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-111413?style=flat-square)](https://jawadiftikhar-dev.github.io/PawPals/)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-live-111413?style=flat-square)](https://pawpals.jawadiftikhar.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-111413?style=flat-square)](./LICENSE)
 [![Vite](https://img.shields.io/badge/Vite-8-111413?style=flat-square)](https://vite.dev/)
-[![PWA](https://img.shields.io/badge/PWA-offline--ready-111413?style=flat-square)](https://jawadiftikhar-dev.github.io/PawPals/)
+[![PWA](https://img.shields.io/badge/PWA-offline--ready-111413?style=flat-square)](https://pawpals.jawadiftikhar.com/)
 
 > The clinic, address, prices and people in this demo are fictional. Replace them with real details before launch.
 >
@@ -27,8 +27,8 @@ A complete, open-source **multipage website template for a pet clinic or pet sho
 
 ## Live demo & download
 
-- **Live site**: https://jawadiftikhar-dev.github.io/PawPals/
-- **Template landing page**: https://jawadiftikhar-dev.github.io/PawPals/template
+- **Live site**: https://pawpals.jawadiftikhar.com/
+- **Template landing page**: https://pawpals.jawadiftikhar.com/template
 - **Source code**: https://github.com/jawadiftikhar-dev/PawPals
 - **Download ZIP**: https://github.com/jawadiftikhar-dev/PawPals/archive/refs/heads/main.zip
 
@@ -55,16 +55,16 @@ npm run dev
 Open the printed local URL. The project is configured for the GitHub Pages project path, so the dev URL is:
 
 ```text
-http://localhost:5173/PawPals/
+http://localhost:5173/
 ```
 
 ## Scripts
 
 | Command | What it does |
 | --- | --- |
-| `npm run dev` | Start the Vite dev server at `/PawPals/` |
+| `npm run dev` | Start the Vite dev server at `/` |
 | `npm run build` | Build, prerender every route, write the sitemap and generate the service worker |
-| `npm run preview` | Serve the production build locally at `/PawPals/` |
+| `npm run preview` | Serve the production build locally at `/` |
 | `npm run lint` | ESLint over the source |
 | `npm test` | Zero-dependency unit tests with `node --test` |
 | `npm run deploy` | Build and publish `dist` to the `gh-pages` branch |
@@ -164,7 +164,7 @@ Forms go through `src/lib/form-queue.js`. With `VITE_FORM_ENDPOINT` set, submiss
 `npm run deploy` builds the site and publishes the `dist` folder to the `gh-pages` branch. GitHub Pages is configured to serve that branch at:
 
 ```text
-https://jawadiftikhar-dev.github.io/PawPals/
+https://pawpals.jawadiftikhar.com/
 ```
 
 The Vite `base` and the `basePath` helper keep every asset and internal link working under the project path. For a custom domain, change both to `/` and add a `CNAME` file to `public/`.

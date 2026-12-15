@@ -6,26 +6,26 @@ PawPals is a fictional demo clinic and shop. The site is prerendered static HTML
 
 ## Main pages
 
-- [Home](https://jawadiftikhar-dev.github.io/PawPals/): the clinic, the shop, opening hours and the booking action.
-- [Services](https://jawadiftikhar-dev.github.io/PawPals/services): eight core services across wellness, dental, senior care, training and gifting, each with a matching pass.
-- [Shop](https://jawadiftikhar-dev.github.io/PawPals/shop): 18 products across beds, bowls, toys, food, grooming, walk gear and daily care, with filters, saved items and a basket.
-- [Passes & cards](https://jawadiftikhar-dev.github.io/PawPals/passes): eight illustrated passes for first visits, dental care, senior wellness, annual wellness, training and gifts, each with its own page.
-- [Collections](https://jawadiftikhar-dev.github.io/PawPals/collections): curated edits for dogs and cats, toys, home and grooming.
-- [Grooming](https://jawadiftikhar-dev.github.io/PawPals/grooming): grooming services, prices and the products used at home.
-- [Plan your visit](https://jawadiftikhar-dev.github.io/PawPals/visit): what to expect, parking, accessibility and what to bring.
-- [Delivery & returns](https://jawadiftikhar-dev.github.io/PawPals/delivery): pickup, local delivery and returns.
-- [Gift cards](https://jawadiftikhar-dev.github.io/PawPals/gift-cards): amounts, how it works and how to arrange one.
-- [Care plan](https://jawadiftikhar-dev.github.io/PawPals/membership): a monthly plan for routine exams, vaccines and dental care.
-- [Journal](https://jawadiftikhar-dev.github.io/PawPals/journal): practical pet-care notes from the clinic team.
-- [Basket](https://jawadiftikhar-dev.github.io/PawPals/cart) and [saved items](https://jawadiftikhar-dev.github.io/PawPals/wishlist): local-first shopping pages.
-- [Free website template](https://jawadiftikhar-dev.github.io/PawPals/template): what is included, download links and custom-build contact details.
-- [Book a visit & contact](https://jawadiftikhar-dev.github.io/PawPals/contact): appointment request form and clinic contact details.
-- [Plan your visit](https://jawadiftikhar-dev.github.io/PawPals/visit): maps, parking and both locations.
-- [About](https://jawadiftikhar-dev.github.io/PawPals/about): the clinic, its values and the team.
-- [Contact](https://jawadiftikhar-dev.github.io/PawPals/contact): address, hours, phone and a contact form.
-- [FAQ](https://jawadiftikhar-dev.github.io/PawPals/faq): answers to common questions.
-- [Privacy](https://jawadiftikhar-dev.github.io/PawPals/privacy) and [Terms](https://jawadiftikhar-dev.github.io/PawPals/terms).
-- [Sitemap](https://jawadiftikhar-dev.github.io/PawPals/sitemap.xml)
+- [Home](https://pawpals.jawadiftikhar.com/): the clinic, the shop, opening hours and the booking action.
+- [Services](https://pawpals.jawadiftikhar.com/services): eight core services across wellness, dental, senior care, training and gifting, each with a matching pass.
+- [Shop](https://pawpals.jawadiftikhar.com/shop): 18 products across beds, bowls, toys, food, grooming, walk gear and daily care, with filters, saved items and a basket.
+- [Passes & cards](https://pawpals.jawadiftikhar.com/passes): eight illustrated passes for first visits, dental care, senior wellness, annual wellness, training and gifts, each with its own page.
+- [Collections](https://pawpals.jawadiftikhar.com/collections): curated edits for dogs and cats, toys, home and grooming.
+- [Grooming](https://pawpals.jawadiftikhar.com/grooming): grooming services, prices and the products used at home.
+- [Plan your visit](https://pawpals.jawadiftikhar.com/visit): what to expect, parking, accessibility and what to bring.
+- [Delivery & returns](https://pawpals.jawadiftikhar.com/delivery): pickup, local delivery and returns.
+- [Gift cards](https://pawpals.jawadiftikhar.com/gift-cards): amounts, how it works and how to arrange one.
+- [Care plan](https://pawpals.jawadiftikhar.com/membership): a monthly plan for routine exams, vaccines and dental care.
+- [Journal](https://pawpals.jawadiftikhar.com/journal): practical pet-care notes from the clinic team.
+- [Basket](https://pawpals.jawadiftikhar.com/cart) and [saved items](https://pawpals.jawadiftikhar.com/wishlist): local-first shopping pages.
+- [Free website template](https://pawpals.jawadiftikhar.com/template): what is included, download links and custom-build contact details.
+- [Book a visit & contact](https://pawpals.jawadiftikhar.com/contact): appointment request form and clinic contact details.
+- [Plan your visit](https://pawpals.jawadiftikhar.com/visit): maps, parking and both locations.
+- [About](https://pawpals.jawadiftikhar.com/about): the clinic, its values and the team.
+- [Contact](https://pawpals.jawadiftikhar.com/contact): address, hours, phone and a contact form.
+- [FAQ](https://pawpals.jawadiftikhar.com/faq): answers to common questions.
+- [Privacy](https://pawpals.jawadiftikhar.com/privacy) and [Terms](https://pawpals.jawadiftikhar.com/terms).
+- [Sitemap](https://pawpals.jawadiftikhar.com/sitemap.xml)
 
 ## Source & customization
 

@@ -2,8 +2,8 @@ import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import { pawpalsPrerender } from './scripts/prerender.mjs';
 
-// GitHub Pages project site: https://jawadiftikhar-dev.github.io/PawPals/
-const base = '/PawPals/';
+// Custom domain on GitHub Pages: https://pawpals.jawadiftikhar.com/
+const base = '/';
 
 export default defineConfig({
   base,
