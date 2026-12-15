@@ -76,7 +76,7 @@ export function templatePage() {
           <li>${icons.check} Deployed with GitHub Pages, ready to fork</li>
         </ul>
         <div class="template-actions">
-          <a class="btn btn--primary btn--large" href="${site.repoZip}" target="_blank" rel="noopener">Download the source</a>
+          <a class="btn btn--primary btn--large" href="${site.repo}" target="_blank" rel="noopener">View the source</a>
           <a class="btn btn--ghost" href="${site.repo}" target="_blank" rel="noopener">${icons.arrowUpRight} View on GitHub</a>
         </div>
         <p class="template-hint">Free for personal and commercial use under the MIT license. Attribution is appreciated but not required.</p>

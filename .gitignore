@@ -27,3 +27,11 @@ dist-ssr
 .tmp*
 
 dev-dist
+
+# --- standard ignores ---
+out/
+.next/
+.env
+.playwright-mcp/
+.git__nested_bak/
+*.tsbuildinfo

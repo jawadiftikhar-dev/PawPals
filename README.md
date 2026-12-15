@@ -1,8 +1,11 @@
 # PawPals — Free Pet Clinic & Shop Website Template
 
+[![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadiftikhar-dev/PawPals/archive/refs/heads/main.zip)
+Prefer to browse the code? [Open the repository](https://github.com/jawadiftikhar-dev/PawPals).
+
 A complete, open-source **multipage website template for a pet clinic or pet shop**, built with Vite, vanilla JavaScript and a PWA. Download it, change the brand, and ship a fast, accessible, SEO-ready site.
 
-[**Live demo**](https://pawpals.jawadiftikhar.com/) · [**Template details**](https://pawpals.jawadiftikhar.com/template) · [**Download ZIP**](https://github.com/jawadiftikhar-dev/PawPals/archive/refs/heads/main.zip) · [**GitHub**](https://github.com/jawadiftikhar-dev/PawPals)
+[**Live demo**](https://pawpals.jawadiftikhar.com/) · [**Template details**](https://pawpals.jawadiftikhar.com/template) · [**Download ZIP**](https://github.com/jawadiftikhar-dev/PawPals) · [**GitHub**](https://github.com/jawadiftikhar-dev/PawPals)
 
 ![PawPals website template preview](./public/og-pawpals.png)
 
@@ -13,7 +16,7 @@ A complete, open-source **multipage website template for a pet clinic or pet sho
 
 > The clinic, address, prices and people in this demo are fictional. Replace them with real details before launch.
 >
-> Product and journal photography is original AI-generated demo imagery. Replace it with real product photos before selling anything.
+> Product and journal photography is original demo imagery created for this project by Jawad Iftikhar. Replace it with real product photos before selling anything.
 
 ## Why this template
 
@@ -30,7 +33,7 @@ A complete, open-source **multipage website template for a pet clinic or pet sho
 - **Live site**: https://pawpals.jawadiftikhar.com/
 - **Template landing page**: https://pawpals.jawadiftikhar.com/template
 - **Source code**: https://github.com/jawadiftikhar-dev/PawPals
-- **Download ZIP**: https://github.com/jawadiftikhar-dev/PawPals/archive/refs/heads/main.zip
+- **Download ZIP**: https://github.com/jawadiftikhar-dev/PawPals
 
 If you use this template, a link back to [jawadiftikhar.com](https://www.jawadiftikhar.com) or a star on the repo is appreciated.
 
@@ -176,3 +179,11 @@ MIT. See [LICENSE](./LICENSE).
 ---
 
 Built with care by [Jawad Iftikhar](https://www.jawadiftikhar.com). If this template helps you, share it or get in touch for a custom build.
+
+---
+
+## License and asset ownership
+
+The source code is MIT licensed - see [LICENSE](LICENSE).
+
+All custom resources - imagery, brand marks, editorial content and other original assets - are the property of PawPals and are licensed by [Jawad Iftikhar](https://www.jawadiftikhar.com). They are not covered by the MIT license and may not be reused without written permission.
