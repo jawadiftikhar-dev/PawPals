@@ -30,7 +30,7 @@ PawPals is a fictional demo clinic and shop. The site is prerendered static HTML
 ## Source & customization
 
 - GitHub repository: https://github.com/jawadiftikhar-dev/PawPals
-- Download ZIP: https://github.com/jawadiftikhar-dev/PawPals/archive/refs/heads/main.zip
+- Source code: https://github.com/jawadiftikhar-dev/PawPals
 - License: MIT
 - Built by Jawad Iftikhar: https://www.jawadiftikhar.com
 - Hire for a custom website: https://www.jawadiftikhar.com#contact
