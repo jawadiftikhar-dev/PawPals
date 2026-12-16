@@ -2,6 +2,7 @@
 
 [![Download the complete source](https://img.shields.io/badge/Download-Complete_Source_Code-111111?style=flat-square&logo=github)](https://github.com/jawadiftikhar-dev/PawPals/archive/refs/heads/main.zip)
 Prefer to browse the code? [Open the repository](https://github.com/jawadiftikhar-dev/PawPals).
+> **Full documentation:** [docs.jawadiftikhar.com/docs/pawpals.html](https://docs.jawadiftikhar.com/docs/pawpals.html) - setup, customisation, deployment and connecting real data.
 
 A complete, open-source **multipage website template for a pet clinic or pet shop**, built with Vite, vanilla JavaScript and a PWA. Download it, change the brand, and ship a fast, accessible, SEO-ready site.
 
